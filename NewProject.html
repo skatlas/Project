@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vodafone Ireland — Enterprise Architecture — Architecture Wiki</title>
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="canonical" href="NewProject.html">
+</head>
+<body class="wiki-body">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="site-wrap wiki-site-wrap">
+    <header class="site-header wiki-site-header">
+      <div class="brand wiki-brand">
+        <a class="brand-link" href="NewProject.html">
+          <span class="wiki-brand-title">Architecture Wiki</span>
+          <span class="wiki-brand-sub">Vodafone Ireland</span>
+        </a>
+      </div>
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="NewProject.html" aria-current="page">Overview</a></li>
+          <li><a href="vfie/map.html">Repository map</a></li>
+          <li><a href="vfie/library.html">Document library</a></li>
+          <li><a href="#repository-structure">Areas</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main" class="site-main wiki-main">
+      <article class="wiki-article" lang="en">
+        <p class="wiki-hatnote" role="note">
+          This hub is backed by your EQX Design folder on OneDrive. The <a href="vfie/library.html">document library</a> indexes <strong>12,384</strong> files (regenerate after moves). Detailed technical statements remain in the cited Word, Excel, and Visio originals — this article orients readers and links into that tree.
+        </p>
+
+        <header class="wiki-title-block">
+          <h1 class="wiki-title">Vodafone Ireland enterprise architecture</h1>
+          <p class="wiki-subtitle">High-level technical and process reference (internal)</p>
+        </header>
+
+        <aside class="wiki-infobox" aria-label="Summary">
+          <table>
+            <caption class="wiki-infobox-caption">Vodafone Ireland</caption>
+            <tbody>
+              <tr><th scope="row">Scope</th><td>Republic of Ireland operations</td></tr>
+              <tr><th scope="row">Article type</th><td>Architecture overview</td></tr>
+              <tr><th scope="row">Maintained from</th><td>See <a href="#document-input">source documents</a></td></tr>
+              <tr><th scope="row">Indexed files</th><td><a href="vfie/library.html">12,384</a> in library</td></tr>
+              <tr><th scope="row">Last reviewed</th><td><time datetime="2026-04-21">21 April 2026</time></td></tr>
+            </tbody>
+          </table>
+        </aside>
+
+        <section class="wiki-lead" aria-label="Introduction">
+          <p>
+            <strong>Vodafone Ireland enterprise architecture</strong> describes how major capabilities, applications, integrations, and business processes fit together to deliver products and services in Ireland. This article summarises interfaces, core processes, and design intent so engineers and partners can navigate the landscape from one place.
+          </p>
+          <p>
+            Use the <a href="vfie/map.html">repository map</a> for a guided tour of top-level folders, or the <a href="vfie/library.html">searchable library</a> to open any file via local <code>file://</code> links. Governance and commercial context sit under <strong>Contracts and RACI</strong>; solution intent under <strong>HLDs</strong>, <strong>HLS</strong>, and <strong>SDD</strong>.
+          </p>
+        </section>
+
+        <section id="document-input" class="wiki-doc-source" aria-labelledby="document-input-heading">
+          <h2 id="document-input-heading">Source document location</h2>
+          <p>
+            When you have the folder, SharePoint library, or repository path that holds your interfaces register, business process models, and high-level design documents, paste it here (edit the HTML, or replace the sample path). Relative paths work if you keep this HTML next to exported PDFs or markdown.
+          </p>
+          <figure class="wiki-pre-figure">
+            <pre class="wiki-path-block" id="doc-root-path"><code>C:\Users\satishk\OneDrive - AMDOCS\AD CRs Management\EQX Design</code></pre>
+            <figcaption>Primary document root — interfaces, business process, and high-level design materials for this article.</figcaption>
+          </figure>
+          <ul class="wiki-doc-checklist">
+            <li><strong>Interfaces / IML:</strong> Source workbook <cite>AML_IML_SMC v068-New.xlsm</cite> and related artefacts under <a href="vfie/library.html?q=E2E%20-%20Documents%20%26%20IML/">E2E - Documents &amp; IML</a>.</li>
+            <li><strong>Business processes:</strong> <a href="vfie/library.html?q=Processes/">Processes</a>, <a href="vfie/library.html?q=BPs/">BPs</a>, and <a href="vfie/library.html?q=E2E/">E2E</a> artefacts; AD operational flows under <a href="vfie/library.html?q=AD%2FProcess%20and%20Manual/">AD/Process and Manual</a>.</li>
+            <li><strong>High-level design:</strong> <a href="vfie/library.html?q=HLDs/">HLDs</a>, <a href="vfie/library.html?q=HLS/">HLS</a>, <a href="vfie/library.html?q=CRs%20-%20HLIAs/">CRs - HLIAs</a>, and root <cite>VFIE High Level Architectural Design Document - Amdocs v1.1.docx</cite>.</li>
+          </ul>
+        </section>
+
+        <section id="repository-structure" class="wiki-section">
+          <h2>Repository structure</h2>
+          <p>
+            The EQX Design share is organised by workstream. Counts are approximate snapshot values; the live <a href="vfie/library.html">library</a> reflects the full index.
+          </p>
+          <div class="wiki-table-wrap">
+            <table class="wikitable">
+              <caption>Top-level folders</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Folder</th>
+                  <th scope="col">Role</th>
+                  <th scope="col">~Files</th>
+                  <th scope="col">Browse</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>HLDs</td><td>High-level design packages</td><td>2,470</td><td><a href="vfie/library.html?q=HLDs/">Library</a></td></tr>
+                <tr><td>SDD</td><td>Software design documents</td><td>3,194</td><td><a href="vfie/library.html?q=SDD/">Library</a></td></tr>
+                <tr><td>CRs - HLIAs</td><td>CRs and HLIA packs</td><td>1,398</td><td><a href="vfie/library.html?q=CRs%20-%20HLIAs/">Library</a></td></tr>
+                <tr><td>EBU</td><td>EBU / programme collateral</td><td>966</td><td><a href="vfie/library.html?q=EBU/">Library</a></td></tr>
+                <tr><td>E2E - Documents &amp; IML</td><td>E2E and interface mapping</td><td>232</td><td><a href="vfie/library.html?q=E2E%20-%20Documents%20%26%20IML/">Library</a></td></tr>
+                <tr><td>HLS</td><td>High-level solution summaries</td><td>254</td><td><a href="vfie/library.html?q=HLS/">Library</a></td></tr>
+                <tr><td>Contracts and RACI</td><td>Schedules, RACI, commercials</td><td>90</td><td><a href="vfie/library.html?q=Contracts%20and%20RACI/">Library</a></td></tr>
+                <tr><td>Processes / BPs</td><td>Process definitions</td><td>28</td><td><a href="vfie/library.html?q=Processes/">Processes</a>, <a href="vfie/library.html?q=BPs/">BPs</a></td></tr>
+                <tr><td>CI-CD Journey</td><td>Delivery pipeline and training</td><td>964</td><td><a href="vfie/library.html?q=CI-CD%20Journey/">Library</a></td></tr>
+                <tr><td>VFIE - On boarding</td><td>Onboarding material</td><td>370</td><td><a href="vfie/library.html?q=VFIE%20-%20On%20boarding/">Library</a></td></tr>
+                <tr><td>Confluence</td><td>Exported strategy decks</td><td>10</td><td><a href="vfie/library.html?q=Confluence/">Library</a></td></tr>
+                <tr><td>PAYG</td><td>PAYG programme documents</td><td>198</td><td><a href="vfie/library.html?q=PAYG/">Library</a></td></tr>
+                <tr><td>Presales</td><td>Presales collateral</td><td>15</td><td><a href="vfie/library.html?q=Presales/">Library</a></td></tr>
+                <tr><td>_ARCHIVE</td><td>Historical archive</td><td>2,090</td><td><a href="vfie/library.html?q=_ARCHIVE/">Library</a></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <nav class="wiki-toc" aria-labelledby="toc-heading">
+          <h2 id="toc-heading">Contents</h2>
+          <ol>
+            <li><a href="#repository-structure">Repository structure</a></li>
+            <li><a href="#arch-principles">Architecture principles and constraints</a></li>
+            <li><a href="#context">Context and major domains</a></li>
+            <li><a href="#interfaces">Interfaces and integrations</a></li>
+            <li><a href="#business-processes">Business processes</a></li>
+            <li><a href="#data-platforms">Data and platforms</a></li>
+            <li><a href="#security-governance">Security and governance</a></li>
+            <li><a href="#references">References and document index</a></li>
+          </ol>
+        </nav>
+
+        <section id="arch-principles" class="wiki-section">
+          <h2>Architecture principles and constraints</h2>
+          <p>
+            Authoritative statements sit in the master HLD and solution outline. Start with the root <a href="vfie/library.html?q=VFIE%20High%20Level%20Architectural">VFIE High Level Architectural Design Document - Amdocs v1.1.docx</a> and <a href="vfie/library.html?q=Amdocs%20Solution%20Outline%20Vodafone">Amdocs Solution Outline Vodafone Ireland Enterprise V46.docx</a>, then deep-dive by CR in <strong>HLDs</strong> / <strong>CRs - HLIAs</strong>.
+          </p>
+          <ul>
+            <li>Equinox / Smart Facade / modernisation themes: search the library for <em>modernisation</em>, <em>facade</em>, or open <a href="vfie/library.html?q=Confluence/">Confluence</a> exports.</li>
+            <li>Delivery methodology and cadence: <a href="vfie/library.html?q=AD%2F">AD</a> process decks and governance packs.</li>
+          </ul>
+        </section>
+
+        <section id="context" class="wiki-section">
+          <h2>Context and major domains</h2>
+          <p>
+            Treat <strong>HLS</strong> and programme-level <strong>EBU</strong> material as the narrative layer, <strong>HLDs</strong> and <strong>SDD</strong> as the specification layer, and <strong>E2E - Documents &amp; IML</strong> as the cross-system wiring view. Environment topology is captured in <cite>VFIE-Master_AD_ENV_Sheet.xlsx</cite> at repository root (search in the <a href="vfie/library.html">library</a>).
+          </p>
+          <figure class="wiki-figure-placeholder">
+            <div class="wiki-diagram-slot" role="img" aria-label="Diagrams in source documents">
+              Export context or C4 diagrams from HLD / Confluence packs and drop images next to this site if you want them inlined; until then, open diagrams from <strong>HLDs</strong> via the library.
+            </div>
+            <figcaption>Figures remain in source documents to avoid stale copies.</figcaption>
+          </figure>
+        </section>
+
+        <section id="interfaces" class="wiki-section">
+          <h2>Interfaces and integrations</h2>
+          <p>
+            There is no single merged interface table in this static site; instead, the library indexes every Visio, Word, Excel, and PDF path so you can search by system code, CR id, or keyword (<em>OSB</em>, <em>API</em>, <em>IML</em>, <em>HLIA</em>, etc.).
+          </p>
+          <ul>
+            <li><a href="vfie/library.html?q=E2E%20-%20Documents%20%26%20IML/">E2E - Documents &amp; IML</a> — end-to-end and interface mapping library.</li>
+            <li><a href="vfie/library.html?q=OSB%20CRs/">OSB CRs</a> — OSB-related change records.</li>
+            <li>Search <code>.vsd</code> or <code>.vsdx</code> in the library for legacy integration drawings under AD and project folders.</li>
+          </ul>
+        </section>
+
+        <section id="business-processes" class="wiki-section">
+          <h2>Business processes</h2>
+          <p>
+            Operational and E2E flows are spread across <strong>Processes</strong>, <strong>BPs</strong>, <strong>AD/Process and Manual</strong> (including <cite>ASSC-VFIE-AD-E2E processes.vsd</cite> and operational manuals), and project-specific BRDs under <strong>AD/Projects</strong>.
+          </p>
+          <h3>Where to look</h3>
+          <ul class="wiki-process-list">
+            <li><a href="vfie/library.html?q=Processes/">Processes</a> — folder-level process artefacts.</li>
+            <li><a href="vfie/library.html?q=AD%2FProcess%20and%20Manual/">AD/Process and Manual</a> — E2E flow presentations and manuals.</li>
+            <li><a href="vfie/library.html?q=BRD">BRD</a> or <a href="vfie/library.html?q=IEEQXCR">IEEQXCR</a> — search by project code in the library.</li>
+          </ul>
+        </section>
+
+        <section id="data-platforms" class="wiki-section">
+          <h2>Data and platforms</h2>
+          <p>
+            Data governance and audits: <a href="vfie/library.html?q=Data%20Audit/">Data Audit</a>. Technical data models usually live next to their CR or capability folder inside <strong>HLDs</strong> / <strong>SDD</strong>; use the library search by entity or system name.
+          </p>
+        </section>
+
+        <section id="security-governance" class="wiki-section">
+          <h2>Security and governance</h2>
+          <p>
+            Contractual baselines, RACI matrices, and Vodafone responsibilities appear under <a href="vfie/library.html?q=Contracts%20and%20RACI/">Contracts and RACI</a> (including Schedule 18 RACI and related schedules). Change and delivery governance spreadsheets live at repository root (for example <cite>VF-AD - Work Plan v.01.xlsx</cite>, <cite>VFIE - Change-Requests.xlsx</cite>) — locate them instantly via the <a href="vfie/library.html">library</a>.
+          </p>
+        </section>
+
+        <section id="references" class="wiki-section">
+          <h2>References and document index</h2>
+          <p class="wiki-ref-intro">Primary artefacts at EQX Design root (open via library search by filename).</p>
+          <ol class="wiki-references">
+            <li id="cite-hld"><span class="wiki-ref-backlink"><a href="#arch-principles" aria-label="Jump back to principles">↑</a></span> <cite>VFIE High Level Architectural Design Document - Amdocs v1.1.docx</cite></li>
+            <li id="cite-so"><span class="wiki-ref-backlink"><a href="#context" aria-label="Jump back to context">↑</a></span> <cite>Amdocs Solution Outline Vodafone Ireland Enterprise V46.docx</cite></li>
+            <li id="cite-if"><span class="wiki-ref-backlink"><a href="#interfaces" aria-label="Jump back to interfaces">↑</a></span> <cite>E2E - Documents &amp; IML</cite> (folder)</li>
+            <li id="cite-bp"><span class="wiki-ref-backlink"><a href="#business-processes" aria-label="Jump back to processes">↑</a></span> <cite>AD/Process and Manual</cite> (E2E and operational manuals)</li>
+            <li id="cite-deliver"><span class="wiki-ref-backlink"><a href="#document-input" aria-label="Jump back to source">↑</a></span> <cite>_Deliverables Location.xlsx</cite></li>
+          </ol>
+        </section>
+
+        <footer class="wiki-categories" aria-label="Categories">
+          <p>Categories: <span class="wiki-cat-links">Vodafone Ireland · VFIE · EQX Design · Enterprise architecture · HLD · SDD</span></p>
+        </footer>
+      </article>
+    </main>
+
+    <footer class="site-footer wiki-footer">
+      <p>VFIE architecture hub — document index regenerated with <code>scripts\Export-VfieCatalog.ps1</code>.</p>
+    </footer>
+  </div>
+</body>
+</html>

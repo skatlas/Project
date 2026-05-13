@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300" role="img" aria-label="Stylized night landscape">
+  <defs>
+    <linearGradient id="n" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#0c4a6e"/>
+      <stop offset="100%" style="stop-color:#020617"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#n)"/>
+  <circle cx="320" cy="70" r="36" fill="#fef9c3" opacity="0.9"/>
+  <path d="M0 200 L80 140 L140 180 L220 110 L320 190 L400 150 L400 300 L0 300 Z" fill="#14532d"/>
+  <path d="M0 230 L100 170 L200 220 L300 160 L400 200 L400 300 L0 300 Z" fill="#166534"/>
+</svg>

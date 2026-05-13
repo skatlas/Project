@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300" role="img" aria-label="Geometric lines">
+  <rect width="400" height="300" fill="#fafafa"/>
+  <g stroke="#2563eb" stroke-width="3" fill="none" opacity="0.85">
+    <line x1="40" y1="40" x2="360" y2="260"/>
+    <line x1="360" y1="40" x2="40" y2="260"/>
+    <rect x="120" y="90" width="160" height="120" rx="8"/>
+  </g>
+  <circle cx="200" cy="150" r="28" fill="#7c3aed" opacity="0.25"/>
+</svg>

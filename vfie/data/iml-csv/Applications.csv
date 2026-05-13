@@ -1,0 +1,1132 @@
+﻿Application/Modules,,,,,,,,,,,Application SI,,Application Vendor,,Inserted : Aug '23 (AML Refresh),Inserted : Aug '23 (AML Refresh),Inserted : June '23 (AML Refresh),Inserted : June '23 (AML Refresh),Inserted : June '23 (AML Refresh),Inserted : June '23 (AML Refresh),Inserted : June '23 (AML Refresh),Inserted : June '23 (AML Refresh),Inserted : June '23 (AML Refresh),Inserted : June '23 (AML Refresh),Inserted : June '23 (AML Refresh),Inserted : June '23 (AML Refresh),Inserted : June '23 (AML Refresh),Inserted : June '23 (AML Refresh),Inserted : June '23 (AML Refresh),Inserted : June '23 (AML Refresh),Inserted : June '23 (AML Refresh),Inserted : Sept '23 (AML Refresh),,,
+Module Short Name,Module Long Name,Main Application,Application ID,Description,Application Type,"Application 
+Classification","Equinox
+Scope",Phase,COBRA Domain,Multiple Domains,SI Short Name,SI Long Name,AV Short Name,AV Long Name,Business Service: Name,Business Service: Owner,Team,Application Owner,PII Data,PCI-DSS/ SOX Data,C3/C4 Data,Mission Critical,Externally Facing,Security,Criteria Critical Summary,FRR,Platinum,Flagship Website,VFIE Critical ,Alternate Name(s),V-ODA: L2,Technical Implementation,Comment,Target for decommissioning candidates systems functionality,Last date changed
+1741 Top Up IVR,1741 Top Up IVR,Avaya,AI-215,"The 1741 IVR is an IVR which offers pure self-care to Prepaid customers (i.e. it does not have the ability to route customers to the contact centre). It’s primary purpose is to offer Top Up functionality (voucher/credit card) to Prepaid customers.
+We wish to decommission Nortel’s Avaya platform – we would have to migrate 1741 functionality to Genesys GVP",Deleted,BI,No,PAYG,03.01 Customer Contact Management,,Eloyalty,eLoyalty,Nortel,Nortel,,,,,,,,,,,,,,,,,L1: Party,,"13.09.2017 Jenny, Sven: Deleted with implementation of CR039 that consolidates IVR platforms into GVP-IVR
+04.04.2017 Lior, Sven: Added phase",,9/13/2017
+1SF,Salesforce.com,Enterprise Overlay,AG-045,"System used for enterprise sale leads, prospects and contracts - manual integration to Equinox",Legacy (Retained),E,No,Enterprise,"03.05 Partner Relationship Management
+03.11 Customer Profile Management
+16.01 Lead Management","03.05 Partner Relationship Management
+03.11 Customer Profile Management
+16.01 Lead Management",Big Machines,Big Machines,Oracle,Oracle,,,,,,,,,,,,,,,,,"L2: Party Relationship Management
+COBRA: 03.11 Customer Profile Management
+L2: Lead Management",,"04.10.2016 Bredan: Update Application SI Vendor
+Identified in Solution Overview v25 (Baseline)
+Enterprise",,10/4/2016
+A&C-OCI,Audit & Control,,AI-001,This is an amdocs module that is used to control mainly batch processes across the amdocs BSS suite and provides auditing facilities about those tasks,New Amdocs BSS/OSS,A,Yes,,01.12 Revenue Assurance,,Amdocs Core,Amdocs Core Delivery,Amdocs Core,Amdocs Core Delivery,,,,,Yes,No,Yes,Yes,No,,,No,Yes,No,Yes,,L2: Payment Management,,Identified in Solution Overview v25 (Baseline),,
+A&C,Audit & Control,,AI-001,This is an amdocs module that is used to control mainly batch processes across the amdocs BSS suite and provides auditing facilities about those tasks,New Amdocs BSS/OSS,A,Yes,,01.12 Revenue Assurance,,Amdocs Core,Amdocs Core Delivery,Amdocs Core,Amdocs Core Delivery,,,,,Yes,No,Yes,Yes,No,,,No,Yes,No,Yes,,L2: Payment Management,,Identified in Solution Overview v25 (Baseline),,
+AbuseHQ,AbuseHQ,,AI-381,"Security and abuse orchestration platform that identifies and neutralizes the abuse and nefarious use of service provider networks in real time.
+UPDATE AML REFRESH: Externally hosted on AWS cloud in Germany and integrated with VF-IE Care portal - Abusix is a 3rd party, and it queries an exposed API in VFIE (API exposed by NPT to query Radius and CRM)",External,A,Yes,,13.05 Service & Customer Monitoring,,Abusix,Abusix,Abusix,Abusix,,,Fixed Product,Yvonne Rooney,Yes,No,Yes,No,Yes,,,,,No,Yes,Abusix,L2: Service Test & Problem Management (+),,"28/08/2023: AML REFRESH - updates as per input from Fintan Maher
+20.02.2020 Added as part of ITR-2586 3 strikes IRMA",,8/28/2023
+ACD,Automatic Call Distribution,Meridian,AI-062,"The current Meridian ACD, I think they’re known as CP1 and CP2 (but now being replaced by CP3 – internal networks project I think), is the Nortel switch that provides normal desktop phone functions for non-contact centre operations. I believe some numbers still terminate on that switch and are then transferred to the Cisco MGW (CP4) for IPT. It may also be routing calls to the Top-up IVR from the MSS",Deleted,E,No,,03.01 Customer Contact Management,,Meridian ACD,Meridian ACD,Meridian ACD,Meridian ACD,,,,,,,,,,,,,,,,,L1: Party,,ACD was changed to OCS,,
+ACS,Auto Config Server,,AI-063,Auto Config  Server – Brendan: I think this is a duplicate if HDM,Deleted,N/A,No,,,,N/A,Not Applicable,N/A,Not Applicable,,,,,,,,,,,,,,,,,,,,,
+Active Directory,Legacy identity management system (mobile),,AI-259,Legacy identity management system (mobile). VF_Root/ LDAP,Legacy (Retained),BI,Yes,,"04.12 Identity & Access Management
+17.05 Identification and Authentication","04.12 Identity & Access Management
+17.05 Identification and Authentication",Vodafone Global,Vodafone Global,Vodafone Global,Vodafone Global,,,,,Yes,No,Yes,Yes,No,Y,,No,Yes,No,Yes,Azure AD,"L2: Identity & Access Management
+L2: Identification and Authentication",,"28/08/2023: AML REFRESH - updates as per session input
+23.08.2016 Satish, Colin, Sven: updated application class and categorization
+Brendan 14/7: Active Directory - Legacy CIAM/WIAM Application",,8/28/2023
+ACV,ACV,,AI-064,"ACV is part of the CUR functionality which is used to provide content filters using mobile data services. Each service is given a CAPG group based on criteria such as age, per or post paid etc.  The CAPG group defines a set of CAP profiles that can be selected.",Deleted,D,No,,"03.11 Customer Profile Management
+05.23 Content Management","03.11 Customer Profile Management
+05.23 Content Management",IBM ADM,IBM ADM,IBM ADM,IBM ADM,,,,,,,,,,,,,,,,,"L2: Party Account & Information Management
+L2: Content Management",,"28/08/2023: AML REFRESH - Flagged as Deleted - no longer active as CUR is updated from CRM now - Access Control & Validation made updateds to the CUR , which is now updated from EQX stack via CRM
+Identified in Solution Overview v25 (Baseline)",,8/28/2023
+Adobe Analytics,Adobe Analytics,,AI-238,"Net Promoter Score. . Implemented on Tealium
+Essentially, Tealium tags will be used for NPS.  Adobe Analytics (SiteCatalyst) will be used by the Digital team to analyse the portal usage (based on Tealium tags).",Legacy (Retained),C,Yes,,05.14 User Feedback,,Adobe,Adobe,Adobe,Adobe,,,,,,,,,,,,,,,,Adobe SiteCatalyst,L2: User Feedback,,"28/06/2023: AML REFRESH - renamed from ""Adobe SiteCatalyst"" to ""Adobe Analytics"", as per input from Barry Kinnear
+05.10.2016 Prakasha: Elaborated system description
+04.10.2016 Bredan: Update Application Vendor
+Identified in Solution Overview v25 (Baseline) 
+11.09.2018 JD: Changed SI to Adobe, classification to C",,6/28/2023
+Adobe Search,Adobe Search,,AI-206,Search engine integrated into the online portal,Deleted,BI,No,,05.06 Search,,Celfocus Portal,Celfocus Portal,Adobe,Adobe,,,,,,,,,,,,,,,,,L2: Search,,"28/06/2023: AML REFRESH - Set as deleted as no longer used based on input from Barry Kinnear
+Identified in Solution Overview v25 (Baseline)",,6/28/2023
+Adobe Social ,Adobe Social - Social Media,,AI-197,Vodafone to provide description and confirmation regarding EQX scope,Deleted,BI,No,,05.14 User Feedback,,Celfocus Portal,Celfocus Portal,Adobe,Adobe,,,,,,,,,,,,,,,,,L2: User Feedback,,"28/08/2023: AML REFRESH - flagged as deleted as per input from Barry Kinnear & Leo Fogarty
+04.10.2016 Bredan: Update Application SI Vendor",,8/28/2023
+Adobe Target,Adobe Target,,AI-425,"Adobe Target is the Adobe Experience Cloud solution that provides everything you need to tailor and personalize your customers’ experiences. Target helps you maximize revenue on your web and mobile sites, apps, social media, and other digital channels.",New business systems,,Yes,,,,Celfocus Portal,Celfocus Portal,Adobe,Adobe,,,,,,,,,,,,,,,,,,,"28/06/2023: AML REFRESH added ""Adobe Target"" as per input from Barry Kinnear",,6/28/2023
+AEM,Amdocs Error Manager,,AI-323,,New Amdocs BSS/OSS,A,Yes,,"01.02 Billing Calculation
+18 Convergent Charging","01.02 Billing Calculation
+18 Convergent Charging",Amdocs Core,Amdocs Core Delivery,Amdocs Core,Amdocs Core Delivery,,,,,No,No,No,Yes,No,No,No,No,Yes,No,Yes,,"L2: Bill Calculation
+COBRA: 01.04 Convergent Charging",,28/08/2023: AML REFRESH - updated as per session input,,8/28/2023
+AEM Forms (SP8),AEM Forms Service Pack 8,Adobe AEM,AI-424,Forms add-on package for Adobe AEM 6.5.8.0,New business systems,,Yes,,05.10 Portal Framework / WEM (Web Experience Management),,Adobe,Adobe,Adobe,Adobe,,,,Digital Operations,,,,,,,,,,,,,,,"28/06/2023: AML REFRESH - Added ""AEM Forms Service Pack 8"" as per input from Barry Kinnear",,6/28/2023
+AGW,Access Gateway,,AI-335,Network element,Deleted,C,Yes,,12.01 Service Order Management,,Vodafone Networks,Vodafone Networks,Vodafone Networks,Vodafone Networks,,,,,,,,,,,,,,,,,L2: Service Lifecycle Management,,"28/08/2023: AML REFRESH - flagged as ""Deleted"", as per session input",,8/28/2023
+AIB,Allied Irish Bank,,AE-027,One of the banks used by VFEI for handling Payments,External,C,Yes,,01.03 Payments & Collections,,AIB,Allied Irish Bank,AIB,Allied Irish Bank,,,,,,,,,,,,,,,,,L2: Payment Management,,"28/08/2023: AML REFRESH - flagged as ""External"", as per session input
+Identified in Solution Overview v25 (Baseline)",,8/28/2023
+AIR,Account and Information Refill,,AI-066,"Part of CS3/ASCS/VS/AIR (Ericsson) Current realtime prepay voucher server, refill, rating & charging platform.",Deleted,D,No,,01.04 Convergent Charging,,Ericsson,Ericsson,Ericsson,Ericsson,,,,,,,,,,,,,,,,,COBRA: 01.04 Convergent Charging,,"28/08/2023: AML REFRESH - flagged as ""Deleted"", as per session input
+Identified in Solution Overview v25 (Baseline)",,8/28/2023
+Alexis,Alexis,,AI-067,"ASCII to XML Protocol converter that sits between ICCS and Doc1. 
+AML REFRESH: Due for D'Comm, along with DOC1 D'Comm",Legacy (Retired),D,No,,01.01 Bill Formatting,,IBM ADM,IBM ADM,Alexis,Alexis,,,,,No,No,Yes,Yes,No,No,No,No,No,No,No,,L2: Bill Formatting and Distribution,,28/08/2023: AML REFRESH - updated as per session input,,8/28/2023
+AMDD,Amdocs Document Designer,Amdocs Billing,AI-002,"Used to format large volumes of (mainly) financial documents e.g. monthly bills in multiple formats such as PDF, XML, CSV etc.",New Amdocs BSS/OSS,A,Yes,,"01.01 Bill Formatting
+03.18 Customer Document Management","01.01 Bill Formatting
+03.18 Customer Document Management",Amdocs Core,Amdocs Core Delivery,Amdocs Core,Amdocs Core Delivery,,,,,Yes,No,Yes,Yes,No,Yes,Yes,No,Yes,No,Yes,,"L2: Bill Formatting and Distribution
+L2: Party Document Management",,"28/08/2023: AML REFRESH - updated as per session input
+Identified in Solution Overview v25 (Baseline)",,8/28/2023
+An Post,An Post,,AE-283,"An Post is a major commercial organisation providing a wide range of services which encompass postal, communication, retail and financial services.
+It is one of Ireland's largest companies directly employing over 10,000 people through its national network of retail, processing and delivery points.
+PostPoint is the Retail payment channel of An Post. You will find  payment options in shops, garages, convenience stores etc. All payments – whether made through An Post ( eg giro) or via Postpoint, will come through the same file….but there will be an identifier within that file that show the source of payment eg An Post / Postpoint etc
+ 
+",External,BI,Yes,,01.03 Payments & Collections,,AnPost,An Post,AnPost,An Post,,,,,,,,,,,,,,,,,L2: Payment Management,,"28/08/2023: AML REFRESH - flagged as ""External"", as per session input
+02.11.2016 Alcock, Colette, Vodafone Ireland: Consolidated from Postpoint",,8/28/2023
+ANM,Amdocs Notification Manager,,AI-248,Outbound Communicationm module of the Amdocs suite,New Amdocs BSS/OSS,A,Yes,,03.01 Customer Contact Management,,Amdocs Core,Amdocs Core Delivery,Amdocs Core,Amdocs Core Delivery,,,,,Yes,No,Yes,Yes,No,Yes,Yes,No,Yes,No,Yes,,L1: Party,,"28/08/2023 AML REFRESH: Updated as per session input
+Not in vendorlist",,8/28/2023
+APIX,API eXposure,,AI-393,"APIX (API eXposure) is an API Management Platform which exposes Vodafone capabilities as RESTful APIs 
+Part of DXL and other elements",Interface/Service,A,Yes,,07.10 Service Gateway,,Vodafone Global,Vodafone Global,Vodafone Global,Vodafone Global,,,,,No,No,No,Yes,Yes,Yes,Yes,No,No,No,Yes,,L2: Identity & Access Management,,28/08/2023 AML REFRESH: Updated as per session input,,8/28/2023
+Apple B2B SFTP,Apple B2B SFTP Drop Site,Apple B2B SFTP drop site,AE-458,Apple B2B SFTP drop site for report transfers (ref: ITR-7033),External,A,No,,03.05 Partner Relationship Management,,Apple B2B,Apple B2B SFTP,Apple,Apple,,,Devices,rebecca.diggin@vodafone.com,No,No,Yes,No,No,,,,,,No,,L2: Party Relationship Management,,23/11/2023: B.TIGHE - Added as per Fintan Maher request re: ITR-7033,,11/23/2023
+APRM,Amdoc Partner Relationship Manager,,AI-199,Only used for revenue sharing,Deleted,E,No,,"01.02 Billing Calculation
+01.06 Partner Billing","01.02 Billing Calculation
+01.06 Partner Billing",Amdocs,Amdocs,Amdocs,Amdocs,,,,,,,,,,,,,,,,,"L2: Bill Calculation
+L2: Party Charging (TBD)",,"28/08/2023: AML REFRESH - flagged as ""Deleted"", as per session input
+Not in EQX scope, but needs to get records for revenue sharing, Not in vendorlist",,8/28/2023
+AR,Amdocs Accounts Receivable,Amdocs Billing,AI-003,"Maintains customer account balances by responding to actions originated in the billing products, and by handling payments, adjustments, back outs, fund transfers and other financial activities.",New Amdocs BSS/OSS,A,Yes,,01.03 Payments & Collections,,Amdocs Core,Amdocs Core Delivery,Amdocs Core,Amdocs Core Delivery,,,,,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,,L2: Payment Management,,"28/08/2023 AML REFRESH: Updated as per session input
+Identified in Solution Overview v25 (Baseline)",,8/28/2023
+Argyle,Argyle,,AI-285," This is a Fraud application, which analyses usage behaviour and customer profiles to spot potential fraud ",Deleted,C,No,,04.14 Fraud Management,,TBD,To Be Defined,TBD,To Be Defined,,,,,,,,,,,,,,,,,L2: Fraud Management,,"28/08/2023: AML REFRESH - flagged as ""Deleted"", as per session input",,8/28/2023
+Arise,Arise,,AE-298,External Call Centre for Fixed Line and Consumer ,Deleted,C,No,,02.10 Multi-Channel Campaign Management,,Arise,Arise,Arise,Arise,,,,,,,,,,,,,,,,,L2: Always on Marketing,,"28/08/2023: AML REFRESH - flagged as ""Deleted"", as per session input",,8/28/2023
+ARP DB,Roamware,,AI-152,The Alternate Roaming Provide Database (ARP). CoreNet database. Interfaced to – to establish if a subscriber has taken up an ARP offer.,Deleted,BI,No,,03.13 Customer Order Fulfilment Coordination,,Vodafone Networks,Vodafone Networks,Roamware,Roamware,,,,,,,,,,,,,,,,,L2: Party Order Orchestration,,"28/08/2023: AML REFRESH - flagged as ""Deleted"", as per session input
+Brendan provided details",,8/28/2023
+ARP operator,Alternate Roaming Provider Operator,,AE-275,Interfacing via Tibco Reverse Proxy,Deleted,C,No,,03.13 Customer Order Fulfilment Coordination,,IBM ADM,IBM ADM,IBM ADM,IBM ADM,,,,,,,,,,,,,,,,,L2: Party Order Orchestration,,"28/08/2023: AML REFRESH - flagged as ""Deleted"", as per session input",,8/28/2023
+Arvato,Arvato Collection Agency,,AE-272,"3rd party agencies then who we send the detail of customers eg 6 weeks or so after they have terminated 
+(Formerly Known as BCW)",Deleted,C,No,,01.03 Payments & Collections,,Arvato,Arvato,Arvato,Arvato,,,,,,,,,,,,,,,,,L2: Payment Management,,"28/08/2023 AML REFRESH: Flagged as ""Deleted"" as per input from Ray Casey/Dave Pursun
+Input QS session from Colette Alcock 30-Jun-15",,8/28/2023
+Asavie,Asavie SD,Asavie,AE-407,,External,BI,Yes,,,,Akamai Technologies,Akamai Technologies,Akamai Technologies,Akamai Technologies,,,,,,,,,,,,,,,,,,,"28/08/2023 AML REFRESH: Flagged as ""External"", as per session input
+30.08.2021 - Added as part of VBU PI4",,8/28/2023
+ASCS,ASCS,,AI-068,"Part of CS3/ASCS/VS/AIR (Ericsson) Current realtime prepay voucher server, refill, rating & charging platform.",Deleted,D,No,,01.04 Convergent Charging,,IBM ADM,IBM ADM,Ericsson,Ericsson,,,,,,,,,,,,,,,,,COBRA: 01.04 Convergent Charging,,"28/08/2023: AML REFRESH - flagged as ""Deleted"", as per session input
+Identified in Solution Overview v25 (Baseline)",,8/28/2023
+AskOnline,AskOnline,,AI-069,Vodafone to provide description and confirmation regarding EQX scope,Deleted,BI,No,,05.22 Unified Knowledge Management,,Infosys,Infosys,Infosys,Infosys,,,,,,,,,,,,,,,,,L2: IT Knowledge Management,,"28/08/2023: AML REFRESH - flagged as ""Deleted"", as per session input (has been replaced by Genesys LiveChat or similar)",,8/28/2023
+ASM (ABP),Amdocs Security Manager,,AI-004,"Used to provide AAA services to the Amdocs suite of applications, this application can be integrated to enterprise AAA systems although in VFNL this has not been done",New Amdocs BSS/OSS,A,Yes,,"04.12 Identity & Access Management
+17.05 Identification and Authentication","04.12 Identity & Access Management
+17.05 Identification and Authentication",Amdocs Core,Amdocs Core Delivery,Amdocs Core,Amdocs Core Delivery,,,,,No,No,No,Yes,No,Yes,Yes,No,Yes,No,Yes,,"L2: Identity & Access Management
+L2: Identification and Authentication",,"28/08/2023: AML REFRESH - updated as per session input
+Identified in Solution Overview v25 (Baseline)",,8/28/2023
+ASRM,Amdocs Subscriber Resource Manager,ASRM,AI-005,This application is used to manage logical resources such as telephone numbers - allowing these to be reserved and consumed typically from an order system.,New Amdocs BSS/OSS,A,Yes,,"03.06 Customer Resource Management
+11.06 Resource Inventory
+12.02 Resource Order Management","03.06 Customer Resource Management
+11.06 Resource Inventory
+12.02 Resource Order Management",Amdocs Core,Amdocs Core Delivery,Amdocs Core,Amdocs Core Delivery,,,,,Yes,No,Yes,Yes,No,Yes,Yes,No,Yes,No,Yes,,"COBRA: 03.06 Customer Resource Management
+L2: Resource Inventory & Pool Management
+L2: Resource Lifecycle Management",,"28/08/2023: AML REFRESH - updated as per session input
+Identified in Solution Overview v25 (Baseline)",,8/28/2023
+Athena,Athena,,AI-198,An application used to guide an agent through a scripted Q&A path with the customer to identify the best resolution to help the customer with their enquiry,Deleted,E,No,,05.22 Unified Knowledge Management,,N/A,Not Applicable,N/A,Not Applicable,,,,,,,,,,,,,,,,"""eGain Knowledgebase""",L2: IT Knowledge Management,,"07/07/2023: AML REFRESH - Marked as deleted during AML REFRESH Session
+Identified in Solution Overview v25 (Baseline)",,7/7/2023
+ATS,ATS,,AI-070,Vodafone to provide description and confirmation regarding EQX scope,Deleted,N/A,No,,,,TBD,To Be Defined,TBD,To Be Defined,,,,,,,,,,,,,,,,,,,,,
+AUA,Amdocs Unified Activation,AUA,AI-071,Manage network activations,New Amdocs BSS/OSS,BA,Yes,,"03.13 Customer Order Fulfilment Coordination
+12.01 Service Order Management","03.13 Customer Order Fulfilment Coordination
+12.01 Service Order Management",Amdocs Core,Amdocs Core Delivery,Amdocs Core,Amdocs Core Delivery,,,,,Yes,No,Yes,Yes,No,Yes,Yes,No,Yes,No,Yes,,"L2: Party Order Orchestration
+L2: Service Lifecycle Management",,"28/08/2023: AML REFRESH - updated as per session input
+09/02/2022: Barry Tighe - Changed Application Classification from A to BA",,8/28/2023
+AWS Serverless,AWS Serverless Applications,AWS Serverless Applications,AE-401,"AWS Serverless applications refer to bespoke serverless applications built using AWS serverless components which all run in the same AWS workload and integrate with BSS via OSB CSM services. 
+Two of these AWS Serverless processes are used to process Billing Files from GDSP IoT APRM and MarketPlace to apply customer charges on BSS
+(https://confluence.sp.vodafone.com/pages/viewpage.action?pageId=239698818)",External,A,Yes,Enterprise,07.10 Service Gateway,07.10 Service Gateway,Vodafone PCS,Vodafone PCS,Vodafone PCS,Vodafone PCS,,,,,,,,,,,,No,No,No,No,"VBU Serverless, ACA, Automatic Charge Applicator",L2: API Manager,,"31/07/2023: AML REFRESH - added ""VBU Serverless"" as AKA
+8.06.2021 - Added as part of EQX VBU Transformation",,7/31/2023
+BazaarVoice,BazaarVoice,,AI-203,BazaarVoice - Product R&R - part of the online portal,Deleted,BI,No,,05.14 User Feedback,,Celfocus Portal,Celfocus Portal,Celfocus Portal,Celfocus Portal,,,,,,,,,,,,,,,,,L2: User Feedback,,"26/06/2023: AML REFRESH - Marked as deleted during AML REFRESH Session. BazaarVoice got dropped before it even went into dev or test so guess we can remove that from list. VF-UK were supposed to start using it for device reviews online but then they canned it so VFIE business case didn't stack up
+Identified in Solution Overview v25 (Baseline)",,6/26/2023
+BDP,BDP,BDP,AG-372,Big Data Platform - Vodafone Analytics platform,Deleted,A,Yes,PAYG,02 Business Intelligence,,Vodafone,Vodafone,Vodafone,Vodafone,,,,,,,,,,,,,,,,,L1: Data Analytics & Machine Learning,,"11/07/2023: Set as Deleted based on input from Jason Conroy ""BDP was the old group Big Data platform which has been replaced by GCP Neuron now""
+11.09.2018 JD: Added as part of PEGA new interfaces meeting with Marius.",,7/11/2023
+BI Teradata  (DWH),BI Terradata  (DWH),,AI-072,"This is the DWH application used in the Equinox solution.
+A Datawarehouse that is used as central repository for MIS. The Business Intelligence and Management information Systems Domain for Ireland consist of only one core data warehouse system called MIS/Teradata. This Data warehouse receives information from many sources systems and stores this for information purposes to provide up-to-date business information from a single point of reference to different user groups at Vodafone. The DWH is also used to drive the tactival Single View of the Customer (SVOC)",Legacy (Retained),BA,Yes,,02 Business Intelligence,,Avnet,Avnet - Client Solutions,Teradata,Teradata,,,,robert.kenny@vodafone.com,Yes,Yes,No,Yes,No,No,Yes,Yes,No,No,Yes,Teradata,L1: Data Analytics & Machine Learning,,"28/07/2023: AML REFRESH - updated as per session input
+04.10.2016 Bredan: Update Application SI Vendor and Application Vendor
+Identified in Solution Overview v25 (Baseline)",,7/28/2023
+BOI,Bank of Ireland,,AE-073,One of the banks used by VFEI for handling Payments,External,C,Yes,,01.03 Payments & Collections,,BOI,Bank of Ireland,BOI,Bank of Ireland,,,,,Yes,No,No,Yes,No,No,Yes,,,,,"BOI Payments, BOI Blast",L2: Payment Management,,"28/08/2023: AML REFRESH - updated as per session input
+Identified in Solution Overview v25 (Baseline)",,8/28/2023
+BoldChat,BoldChat,,AI-352,Chat platform replacing Live Chat,Deleted,A,Yes,,05.16 Online Assistance,,Vodafone IT,Vodafone IT,Vodafone IT,Vodafone IT,,,,,,,,,,,,,,,,,L2: Interaction Lifecycle and Journey Management,,26/06/2023: AML REFRESH - Marked as deleted during AML REFRESH Session as per input from Shay Sweeney,,6/26/2023
+Bonkers,Bonkers,,AE-385,Price comparison site which collects leads,External,C,Yes,,16.01 Lead Management,,Bonkers,Bonkers,Bonkers,Bonkers,,,,,,,,,,,,,,,,,L2: Lead Management,,19.03.2020 Added for ITR-2810,,3/19/2020
+BriteBill,BriteBill,,AI-284,eBilling replacing aBPA,Tooling,A,Yes,,05.04 eBill Presentment & Analysis,,BriteBill,BriteBill,BriteBill,BriteBill,,,,,Yes,No,No,No,No,No,Yes,No,No,No,No,"BBA, Bill Analytics",L2: Bill Format and Distribution,,"27/06/2023: AML REFRESH - Updated ""Application Types"" from ""New Business Systems"" to ""Tooling"" (as per input from AML REFRESH session)",,6/27/2023
+Broadworks,Broadworks,,AI-016,"The Broadsoft platform is the network-centric application which makes the virtual PBX functions in One Net Enterprise work. Vodafone acquired this service as the result of buying a company called ""teleSpectrum"" in rotterdam. 
+",OSS Application,C,Yes,Enterprise,12.02 Resource Order Management,,Broadsoft,Broadsoft,Broadsoft,Broadsoft,,,,,,,,,,,,,,,,,L2: Resource Lifecycle Management,,"Identified in Solution Overview v25 (Baseline)
+Enterprise",,
+BSR,Business Systems Reconciliation (Cartesian),,AI-025,Used to reconcile service status between the BSS systems and network elements,Deleted,BI,No,,"01.12 Revenue Assurance
+04.14 Fraud Management","01.12 Revenue Assurance
+04.14 Fraud Management",Cartesian,Cartesian,Broadsoft,Broadsoft,,,,,,,,,,,,,,,,,"L2: Payment Management
+L1: Functional Applications",,"27/06/2023: AML REFRESH - Marked as deleted as per input from John Prudhoe for the AML REFRESH exercise
+04.10.2016 Bredan: Update Application Vendor
+Identified in Solution Overview v25 (Baseline)",,10/4/2016
+BSS DataBases,BSS DataBases,,AI-006,This is a special entry in the application list to avoid having to separately identify each and every database in the Amdocs suite of applications. It is used ONLY to be able to represent the interface(s) (via goldengate),Database,A,Yes,,N/A,,Amdocs Core,Amdocs Core Delivery,Amdocs Core,Amdocs Core Delivery,,,,,,,,,,,,,,,,,,,"28/08/2023: AML REFRESH - updated as per session input - Added ""Database"" as new 'Application Type' and updated as such
+Identified in Solution Overview v25 (Baseline)",,8/28/2023
+BT NOG,BT Wholesale Access Gateway,,AE-189,Fixed/IP Network Provider,External,C,Yes,,03.13 Customer Order Fulfilment Coordination,,BT,BT,BT,BT,,,,,,,,,,,,,,,,,L2: Party Order Orchestration,,"28/08/2023: AML REFRESH - updated as per session input - Flagged as ""External""",,8/28/2023
+BW-AS,BW-AS,,AI-310,Network element,Deleted,BI,No,,12.01 Service Order Management,,Vodafone Networks,Vodafone Networks,Vodafone Networks,Vodafone Networks,,,,,,,,,,,,,,,,,L2: Service Lifecycle Management,,"28/08/2023: AML REFRESH - flagged as ""Deleted"", as per session input
+23.08.2016 Satish, Colin, Sven: Changed application categorization from C to BI",,8/28/2023
+Callidus,Callidus TrueComp,,AI-019,Dealer Commision  system,New business systems,A,Yes,,03.02 Commissions Management,,Celfocus Callidus,Celfocus Callidus,Celfocus Callidus,Celfocus Callidus,,,,,,,,Yes,,,Yes,Yes,No,No,Yes,,L2: Commissions Management,,"07/07/2023: AML REFRESH Update - ITR currenlty inflight to replace this with ""Commissions Lite""
+Identified in Solution Overview v25 (Baseline)",,7/7/2023
+Capita,Capita (formerly South Western),,AE-021,Outsource collections partner,External,BI,Yes,,01.03 Payments & Collections,,Southwestern,Southwestern,Southwestern,Southwestern,,,,,,,,,,,,,,,,South Western,L2: Payment Management,,12/09/2023: AML REFRESH - updated as per session input,,9/12/2023
+Capita Diallers,Capita Diallers (formerly South Western Diallers),,AE-169,Outsource collections partner,External,BI,Yes,,01.03 Payments & Collections,,Southwestern,Southwestern,Southwestern,Southwestern,,,,,,,,,,,,,,,,South Western diallers,L2: Payment Management,,"12/09/2023: AML REFRESH - updated as per session input
+Organisation identified in Solution Overview v25 (Baseline), but application is CRM (Citrix)?",,9/12/2023
+CASTLEROCK,CASTLEROCK,,AI-453,,Network Application,,Yes,,,,,,,,,,,David Byrne (david.byrne2@vodafone.com),Yes,No,No,No,Yes,No,Yes,No,No,No,No,,,,"01/08/2023: AML REFRESH - Added to AML, as per session input",,8/1/2023
+CCH Batch,Customer Communication Hub Batch,CCH,AI-355,"New module introduced as part of CR114 for SMS notification management
+Corresponds to CCH Outbound Framework that receives batch requests from different channels, processes them and triggers SMS or Email to the customers.",New business systems,A,Yes,,03.01 Customer Contact Management,,Celfocus CCH,Celfocus CCH,Celfocus CCH,Celfocus CCH,,,,,Yes,No,Yes,Yes,No,No,Yes,No,Yes,No,Yes,,L1: Party,,"28/08/2023: AML REFRESH - updated as per session input
+14.02.2017 Ines Marinho: Updated System Description",,8/28/2023
+CCH BPM,Customer Communication Hub Business Process Manager,CCH,AI-362,"BPM module to Support CCH Sync. Contains BPM processes that support request from other channels and independent from CCH Sync. e.g. 
+  CR150, a BPM process will be exposed on SAL to UFE or Portal and CCH Sync will not be part of this flow
+  CR170, 2 APIs will be exposed on SAL to allow Portal to communicate with Jinny without CCH Sync being part of the flow.",Deleted,A,Yes,,03.01 Customer Contact Management,,Celfocus CCH,Celfocus CCH,Celfocus CCH,Celfocus CCH,,,,,,,,,,,,,,,,,L1: Party,,"07.06.2017 Brendan: Removed as only a layer within Channel architecture.
+14.02.2017 Ines Marinho: Added",,6/7/2017
+CCH Sync,Customer Communication Hub Synch,CCH,AI-354,"New module introduced as part of CR114 for SMS notification management
+Corresponds to CCH Inbound Framework that is responsible to receive requests from the customer to opt-in/opt-out/purchase products",New business systems,A,Yes,,03.01 Customer Contact Management,,Celfocus CCH,Celfocus CCH,Celfocus CCH,Celfocus CCH,,,,,Yes,No,Yes,Yes,No,No,Yes,No,Yes,No,Yes,,L1: Party,,"28/08/2023: AML REFRESH - updated as per session input
+14.02.2017 Ines Marinho: Updated System Description",,8/28/2023
+CCS - Surepay,Converged Charging System (Surepay),,AI-173,The platform that rates all events before sending to the Billling plataforms,Legacy (Retained),BA,Yes,,"01.04 Convergent Charging
+01.11 Offline Rating","01.04 Convergent Charging
+01.11 Offline Rating",Nokia,Nokia,Nokia,Nokia,,,,,,,,Yes,,,Yes,Yes,Yes,No,Yes,"IE_SUREPAY, CCS, Surepay","COBRA: 01.04 Convergent Charging
+L2: Service Guiding,Charging & Balance Management  ",,"26/07/2023: AML REFRESH - updated as per session inputs
+Identified in Solution Overview v25 (Baseline)",,7/26/2023
+CDR BI,CDR BI,,AI-279,UI to query IMEI on last CDR's,Interface/Service,BI,Yes,,03.03 Customer Service Management,,Vodafone BI,Vodafone BI,Vodafone BI,Vodafone BI,,,,,,,,,,,,No,No,No,No,,COBRA: 03.03 Customer Service Management,,"27/06/2023: AML REFRESH - updated Application Type to new ""Interface/Service"" From ""Legacy (Retained)"" as per session input",,6/27/2023
+CDS,Common Data Store,,AI-074,Common Data Store for OSS monitoring,Deleted,E,No,,14.01 Element Management,,CDS,CDS,CDS,CDS,,,,,,,,,,,,,,,,,"L2: Resource Inventory & Pool Management
+L2: Resource Trouble Management Resource Configuration (+)",,"28/08/2023: AML REFRESH - flagged as ""Deleted"", as per session input
+Brendan: OOS",,8/28/2023
+CFS,Central File Transfer System,,AI-366,"Group File transfer system facilitating internal and external file transfers to third parties CFS supports all the common transfer protocols, including a manual up/download portal.
+There are internal and external facing frontends.
+",VF GROUP Application,C,Yes,,07.09 Managed File Transfer,,Vodafone Global - CFS,Vodafone Global - CFS,Vodafone Global - CFS,Vodafone Global - CFS,,,,,Yes,No,Yes,Yes,No,Yes,Yes,No,No,No,Yes,GROUP CFS,COBRA: 07.09 Managed File Transfer,,"28/08/2023: AML REFRESH - updated as per session input
+22.11.2017 Discovered during PAYG scoping - Addition requested by Marius - Details provided by Fintan",,8/28/2023
+CherryPoints,Siebel Loyalty System (Cherry points),,AI-075,This is the loyalty point system,Deleted,BI,No,BillPay & PAYG,03.07 Loyalty Management,,IBM ADM,IBM ADM,Oracle,Oracle,,,,,,,,,,,,,,,,,L2: Loyalty Scheme Management,,"01/08/2023: AML REFRESH - Flagged as Deleted, as per session input
+04.04.2017 Lior, Sven: Added phase
+Identified in Solution Overview v25 (Baseline)",,8/1/2023
+CherryPoints IVR,CherryPoints IVR,Genesys Voice Objects,AI-037,This is the IVR for handling cherrypoints. Integration via Tibco,Deleted,BI,No,PAYG,03.01 Customer Contact Management,,IBM ADM,IBM ADM,Nortel,Nortel,,,,,,,,,,,,,,,,,L1: Party,,"01/08/2023: AML REFRESH - Flagged as Deleted, as per session input
+04.04.2017 Lior, Sven: Added phase
+24.01.2017 Kevin Fitton, Pankaj Yelulkar: Changed Application SI from eLoyalty to IBM ADM
+04.10.2016 Bredan: Update Application Vendor
+Identified in Solution Overview v25 (Baseline)",,8/1/2023
+CIAM,Customer Identity & Access Management,,AI-076,Security management applications for handling customer authentication services,New Amdocs BSS/OSS,BA,Yes,,"04.12 Identity & Access Management
+17.05 Identification and Authentication","04.12 Identity & Access Management
+17.05 Identification and Authentication",Amdocs,Amdocs,Oracle,Oracle,,,,,Yes,No,Yes,Yes,No,Yes,Yes,No,Yes,No,Yes,,"L2: Identity & Access Management
+L2: Identification and Authentication",,"28/08/2023: AML REFRESH - updated as per session input
+04.10.2016 Bredan: Update Application Vendor
+09/02/2022: Barry Tighe - Changed Application Classification from A to BA
+",,8/28/2023
+Clarify,Clarify,,AI-324,Legacy CRM (AML REFRESH: Due for D'Comm),Legacy (Retired),D,No,,03.03 Customer Service Management,,Vodafone IT,Vodafone IT,Vodafone IT,Vodafone IT,,,,,Yes,Yes,Yes,No,No,No,Yes,No,No,No,No,,COBRA: 03.03 Customer Service Management,,"28/08/2023: AML REFRESH - updated as per session input
+22/05/2016 Amnon: Added according to Tamir's Legacy list",,8/28/2023
+ClearMobile,ClearMobile,ClearMobile,AI-441,Vodafone low cost second brand - using Amdocs core applications.,Interface/Service,,Yes,,03.12 Customer Order Capture & Validation,,Amdocs,Amdocs,Amdocs,Amdocs,,,,,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No,,,,"28/08/2023: AML REFRESH - Updated, as per session input
+28/07/2023: AML REFRESH - Added as new application, as per session input",,8/28/2023
+Clementine,Clementine,,AI-077,Data mining tool used by the customer insights team,Legacy (Retired),D,No,,02.02 Analytics,,Vodafone,Vodafone,Vodafone,Vodafone,,,,,,,,,,,,,,,,,L1: Data Analytics & Machine Learning,,Brendan; Decommissioned,,
+Client Browser,Client Browser,Adobe AEM,AE-057,Online presentation layer based on html5 techniques,Deleted,A,No,,05.10 Portal Framework / WEM (Web Experience Management),,N/A,Not Applicable,N/A,Not Applicable,,,,,,,,,,,,,,,,,"L2: Personalization of content
+L2: User Interface Orchestration",,"28/08/2023: AML REFRESH - flagged as ""Deleted"", as per session input
+Identified in Solution Overview v25 (Baseline)",,8/28/2023
+CM,Billing Customer Manager,,AI-270,"Amdocs Billing Customer Manager is responsible for creating and changing customer information, and for providing the necessary information to the other Amdocs Billing components. It features a progressive customer model, and consists of the Customer database and Application Programming Interfaces (APIs).",New Amdocs BSS/OSS,A,Yes,,01.02 Billing Calculation,,Amdocs Core,Amdocs Core Delivery,Amdocs Core,Amdocs Core Delivery,,,,,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,No,Yes,,L2: Bill Calculation,,"28/08/2023: AML REFRESH - Updated, as per session input
+28/07/2023: AML REFRESH - Added as new application, as per session input",,8/28/2023
+CMS (STB),CMS (STB-WIT),,AE-423,CMS app that sits alongside the new STB due to the market (WIT is the vendor),New business systems,A,No,,,,WIT,WIT,WIT,WIT,,,,,,,,,,,,No,No,No,No,,,,"27/06/2023: AML REFRESH - Added as new application ""AE-423"" as per guidance from AML REFRESH session",,6/27/2023
+CNPDB,CVPS Central Number Portability DB ,,AG-384,"Platform that aims to provide centralized Number Portability (NP) resolution capabilities for all central platforms (i.e. VMH, IVC, VoLTE, etc). 
+CNPDB acts as a single point of reference for NP resolution, consolidating internal and external NP information for fixed and mobile networks, across the different OpCos in the Vodafone footprint, as well as other non-Vodafone countries.
+01/08/2023: AML REFRESH - ""Authentiicates all Clear Mobile Users, planned to be used for SIRO""",New business systems,A,Yes,,04.25 Number Portability,,Vodafone Global,Vodafone Global,Vodafone Global,Vodafone Global,,,,,,,,,,,,,,,,,L2: Resource Inventory & Pool Management,,"01/08/2023: AML REFRESH - updated as per session input
+12.03.2020 Added as part of ITR-1547",,8/1/2023
+Cognito,Cognito,,AI-392,"Amazon cloud authentication service, used By ClearMobile",External,A,Yes,,04.02 Identity and Access Management,,Celfocus Portal,Celfocus Portal,Amazon,Amazon,,,,,Yes,No,Yes,Yes,No,Yes,Yes,No,No,No,No,,L2: Identity & Access Management,,28/08/2023: AML REFRESH - updated as per session input,,8/28/2023
+Collection Tool,Collection Tool,CRM,AI-056,A collection of CRM screens with added restrictions for use by the collection partners,Deleted,A,No,,01.03 Payments & Collections,,Amdocs Core,Amdocs Core Delivery,Amdocs Core,Amdocs Core Delivery,,,,,,,,Yes,,,Yes,Yes,Yes,No,Yes,,L2: Payment Management,,"28/08/2023: AML REFRESH - flagged as ""Deleted"", as per session input
+Not in vendorlist - is in scope Amdocs (VFNL reuse)",,8/28/2023
+Collections,Amdocs Collections,Amdocs Billing,AI-007,"This is the Amdocs module that facilitates the collection process. It provides collections paths that control the various steps in the process including sending reminders, suspending services and passing to external agencies.",New Amdocs BSS/OSS,A,Yes,,01.03 Payments & Collections,,Amdocs Core,Amdocs Core Delivery,Amdocs Core,Amdocs Core Delivery,,,,,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,,L2: Payment Management,,"28/08/2023: AML REFRESH - updated as per session input
+Identified in Solution Overview v25 (Baseline)",,8/28/2023
+COM,Customer Order Management,COM,AE-405,COM enables CSM service integration and customer order orchestration capability for the VBOL front-end bulk ordering solution (VBOL),New business systems,A,Yes,EQX VBU,05.03 eSales,,_VOIS,_VOIS,_VOIS,_VOIS,,,,,Yes,No,Yes,Yes,No,Yes,Yes,No,No,No,No,COMS,L2: Party Order Orchestration,,"28/08/2023: AML REFRESH - updated as per session input
+27.06.2021 Added as part of VBU VBOL project",,8/28/2023
+Connect Direct Secure Plus,Connect Direct Secure Plus,,AI-236,"Validates and formats the files from the Bank Of Ireland
+It’s a third party application provided by an affiliate of Bank of Ireland but is managed by IBM under the ADM contract.",Legacy (Retained),C,Yes,,01.03 Payments & Collections,,IBM ADM,IBM ADM,IBM ADM,IBM ADM,,,,,No,No,No,No,No, , ,No,No,No,No,"BOI Blast, Connect Direct With Secure Plus",L2: Payment Management,,"27/06/2023: AML REFRESH - Updated ""Alternate Names"" as per AML REFRESH session guidance
+21.09.2016 Shay: Elaborated Description based on feedback",,6/27/2023
+Content Management,Content Management,Portal,AI-079,Content platform for use within the online services,Deleted,A,No,,05.19 Online Optimisation,,Celfocus Portal,Celfocus Portal,Adobe,Adobe,,,,,,,,,,,,,,,,,"L2: 	Channels Optimisation",,"27/06/2023: AML REFRESH - Flagged as Deleted in AML REFRESH session indicated this was a duplicate of other Content Management entries
+Not in vendorlist",,6/27/2023
+Convergys,Convergys,,AE-299,"External Call Centre for Pay-As-You-Go, SOHO, Consumer Bill Pay, Vodafone At Home and Vodafone Office ",Deleted,C,No,,02.10 Multi-Channel Campaign Management,,Convergys,Convergys,Convergys,Convergys,,,,,,,,,,,,,,,,,L2: Always on Marketing,,"28/08/2023: AML REFRESH - flagged as ""Deleted"", as per session input",,8/28/2023
+Counterpath,Counterpath,,AI-082,Softfone Client - Not implemented,Deleted,N/A,No,,,,N/A,Not Applicable,N/A,Not Applicable,,,,,,,,,,,,,,,,,,,"Gareth: We were looking at this as a softphone client a while back, don’t think we did anything with it though ",,
+CPM,CPM P&P - Customer Preferences Manager - Permission and Preferences,,AI-083,A group based application for managing the permissions and preferences for a contact and/or subscription,Deleted,C,No,,03.03 Customer Service Management,,Vodafone Global - CPM,Vodafone Global - CPM,Vodafone Global - CPM,Vodafone Global - CPM,,,,,,,,,,,,,,,,,COBRA: 03.03 Customer Service Management,,"04.10.2016 Sven - Replaced with local Amdocs CRM solution
+04.07.2016 Sven - simplified module short name
+Identified in Solution Overview v25 (Baseline)
+",,10/4/2016
+CPQ,(CPQ) Configure Price Quote, Enterprise Overlay,AE-404,"Oracle Configure, Price, Quote (CPQ) guides customers through a step-by-step process of entering a correctly configured and fully detailed purchase order. Once a correctly configured order is entered, the CPQ solution responds with a price quote including all the proper discounts, terms, and conditions for this specific customer. If the customer accepts the quote, it then becomes an order. The solution improves order accuracy, shortens sales cycles, and lowers operational costs. ",Legacy (Retained),E,No,,16.08 Configure Price Quote Management,,Vodafone Global,Vodafone Global,Oracle,Oracle,,,,,,,,,,,,No,No,No,No,,L2: CPQ,,"14.06.2021 Marius Stefan Added as part of VBU, as per Padraig Muldoon request.",,6/14/2021
+CRM,Amdocs CRM,Amdocs CES,AI-008,Customer Relationship Module - stores the customer data and provides case management and workflow and integrates ordering and billing into a 360 view of the customer,New Amdocs BSS/OSS,A,Yes,,"03.01 Customer Contact Management
+03.02 Commissions Management
+03.03 Customer Service Management
+03.05 Partner Relationship Management
+03.11 Customer Profile Management
+04.23 Address Validation
+09.11 Retail Store UFE","03.01 Customer Contact Management
+03.02 Commissions Management
+03.03 Customer Service Management
+03.05 Partner Relationship Management
+03.11 Customer Profile Management
+04.23 Address Validation
+09.11 Retail Store UFE",Amdocs Core,Amdocs Core Delivery,Amdocs Core,Amdocs Core Delivery,,,,,yes,,,Yes,,,Yes,Yes,Yes,No,Yes,"CES_CRM, Smart Client","L1: Party
+L2: Commissions Management
+COBRA: 03.03 Customer Service Management
+L2: Party Relationship Management
+COBRA: Customer Profile Management
+L2: Party Account & Information Management
+COBRA: 09.11 Retail Store UFE",,"31/06/2023: AML REFRESH - Updated ""Alternate Names"" based on AML REFRESH session input
+27/06/2023: AML REFRESH - Updated ""Alternate Names"" based on AML REFRESH session input
+Identified in Solution Overview v25 (Baseline)",,31/06/2023
+CrystalASP,CrystalASP,,AI-085,Legacy Billing (enterprise ECS & CWW),Legacy (Retired),D,No,Enterprise,"01.01 Bill Formatting
+01.02 Bill Calculation","01.01 Bill Formatting
+01.02 Bill Calculation",Crystal,Crystal,Crystal,Crystal,,,,Declan McArdle (declan.mcardle@vodafone.com),Yes,Yes,No,Yes,No,No,Yes,Yes,No,No,Yes,,"L2: Bill Formatting and Distribution
+L2: Bill Calculation",,"27/06/2023: AML REFRESH - Added ""Declan McArdle"" as the App Owenr based on AML REFRESH session input
+Identified in Solution Overview v25 (Baseline)",,6/27/2023
+CS3,Charging System 3,,AI-086,"Part of CS3/ASCS/VS/AIR (Ericsson) Current realtime prepay voucher server, refill, rating & charging platform.",Deleted,D,No,,01.04 Convergent Charging,,IBM ADM,IBM ADM,Ericsson,Ericsson,,,,,,,,,,,,,,,,,COBRA: 01.04 Convergent Charging,,"27/06/2023: AML REFRESH - Flagged as ""Deleted"" based on AML REFRESH session input
+Identified in Solution Overview v25 (Baseline)",,6/27/2023
+CSDB,Common Subscriber Database,Common Subscriber DB,AI-018,"Replacement for the HLR, FNR, AUC",OSS Application,C,Yes,,12.02 Resource Order Management,,Ericsson,Ericsson,Ericsson,Ericsson,,,,,,,,,,,,,,,,,L2: Resource Lifecycle Management,,Identified in Solution Overview v25 (Baseline),,
+CUR,CUR,Common User Repository,AI-193,Controls access to content based on profiles which can be according to a number of criteria such as age,Legacy (Retained),BA,Yes,,"03.11 Customer Profile Management
+05.23 Content Management","03.11 Customer Profile Management
+05.23 Content Management",_VOIS,_VOIS,IBM,IBM,,,,,Yes,No,Yes,No,No,No,Yes,No,No,No,No,,"L2: Party Account & Information Management
+L2: Content Management",,"28/08/2023: AML REFRESH - updated as per session input
+04.10.2016 Brendan: Update Application SI Vendor and Application Vendor",,8/28/2023
+Customer SSO,Portal Single Sign On,,AI-214,Manages seamless login to the portal using CIAM services,Deleted,A,No,,"04.12 Identity & Access Management
+17.05 Identification and Authentication","04.12 Identity & Access Management
+17.05 Identification and Authentication",Amdocs Core,Amdocs Core Delivery,Amdocs Core,Amdocs Core Delivery,,,,,,,,,,,,,,,,,"L2: Identity & Access Management
+L2: Identification and Authentication",,"01.11.2016 Colin, Sven: Removed as not part of EQX architecture
+Identified in Solution Overview v25 (Baseline)
+Part of CIAM",,11/1/2016
+Customer Systems,Customer ERP System,,AE-024,Represents the customers own systems,Deleted,E,No,,01.01 Bill Formatting,,N/A,Not Applicable,N/A,Not Applicable,,,,,,,,,,,,,,,,,L2: Bill Formatting and Distribution,,"28/08/2023: AML REFRESH - flagged as ""Deleted"", as per session input",,8/28/2023
+CyberArc,CyberArc,,AI-087,IT Operations Security System,Legacy (Retained),BI,Yes,,17.09 Systems and Information Integrity,,CyberArc,CyberArc,CyberArc,CyberArc,,,,,No,No,No,No,No,Yes,No,No,No,No,No,CyberArk,L2: Systems and Information Integrity,,28/08/2023: AML REFRESH - updated as per session input,,8/28/2023
+Da Nagios,Da Nagios,Da Nagios,AI-426,Alarming tool for Non-Prod envs,Tooling,,Yes,,,,IBM,IBM,IBM,IBM,,,,aidan.byrne1@vodafone.com,No,No,No,No,No,No,No,No,No,No,No,,,,07/07/2023: AML REFRESH - Added as part of AML REFRESH,,7/7/2023
+DAM,DAM,,AI-088,IT Operations Security System,Legacy (Retained),BI,Yes,,17.09 Systems and Information Integrity,,Vodafone,Vodafone,DAM,DAM,,,,,,,,,,,,No,No,No,No,,L2: Systems and Information Integrity,,01/08/2023: AML REFRESH - updated as per session input,,8/1/2023
+Data Ireland,Data Ireland,,AE-292,"This application holds all the returned postal mail sent back to VF, for customers no longer at their address ",External,C,Yes,,04.23 Address Validation,,TBD,To Be Defined,TBD,To Be Defined,,,,,,,,,,,,,,,,,L2: Party Account & Information Management,,28/08/2023: AML REFRESH - updated as per session input,,8/28/2023
+DataSAN,Data Sanitisation,DataSAN,AI-376,Anonymise/deanonymise data to/from external vendors,Deleted,C,Yes,,02.02 Analytics,,Vodafone IT,Vodafone IT,,,,,,,,,,,,,,,,,,,L1: Data Analytics & Machine Learning,,"28/08/2023: AML REFRESH - flagged as ""Deleted"", as per session input
+15.10.2019 JD: Added as per TDA agreement to document existing interfaces with John P.",,8/28/2023
+DCH (Syniverse),Data Clearing House,Data Clearing House,AE-026,"Clearing house for exchange of Roaming Data files with other operators
+
+",Legacy (Retained),E,No,,01.06 Partner Billing,,IBM ADM,IBM ADM,IBM ADM,IBM ADM,,,,,Yes,No,Yes,No,No,No,Yes,No,No,No,No,Syniverse,L1: Party Charging & Revenue Share and Settlement,,31/07/2023: AML REFRESH - Updated as per session input,,7/31/2023
+Device Guides,DeviceGuides.Vodafone.ie,,AE-427,Hosted site for providing device information,Legacy (Retained),BI,No,,,,,,,,,,,,,,,,,,,No,No,No,No,,,,10/07/2023: AML REFRESH - Added as part of AML REFRESH,,7/10/2023
+DLS,Device Lifecycle Service,Group Device Lifecycle Service Platform,AG-459,Group platform that provides IE customers with handset trade-in service,VF GROUP Application,A,No,,,,VF Group DLS team,Vodafone Group DLS team,VF Group DLS team,Vodafone Group DLS team,,,,,Yes,n,Yes,n,Yes,No,No,No,No,No,No,Group DLS,,,28/11/2023: Added as new Application - Ref. Paul Kinsella - ITR-6802: Vodafone Ireland Flex Trade-In Light Integration,,11/28/2023
+DMaaP,DMaap,DMaap,AG-371,Vodafone Data Movement as a Platform - encompasses everything that the IE BigData team do,New business systems,A,Yes,PAYG,02 Business Intelligence,,Vodafone,Vodafone,Vodafone,Vodafone,,,,Miha.Rothl@vodafone.com,Yes,No,Yes,No,No,No,Yes,No,No,No,No,"Data Integration Hub, DMAAP Customer - Business, DMAAP Customer - Consumer, DMAAP IT, DMAAP Network",L1: Data Analytics & Machine Learning,,"10/07/2023: AML REFRESH - Alternate Names & New AML REFRESH Cols Updated
+11.09.2018 JD: Added as part of PEGA new interfaces meeting with Marius.",,7/10/2023
+DMaaS,Document Management as a Service,,AE-278,Document management system for storing copies of the contracts and identifying documents relating to the customer.,New Amdocs BSS/OSS,A,Yes,,03.18 Customer Document Management,,Amdocs,Amdocs,Amdocs,Amdocs,,,,,Yes,No,Yes,No,No,No,Yes,No,No,No,No,,L2: Party Document Management,,"10/07/2023: AML REFRESH - New AML REFRESH Cols Updated
+replaces Documentum proposal",,7/10/2023
+DNS Security Platform,DNS Security Platform,,AI-380,DNS Security Platform,External,C,Yes,,03.11 Customer Profile Management,,Infoblox,Infoblox,Infoblox,Infoblox,,,,kevin.dowling@vodafone.com,No,No,Yes,Yes,Yes,No,Yes,No,No,No,Yes,DNS,L2: Party Account & Information Management,,"10/07/2023: AML REFRESH - New AML REFRESH Cols Updated
+09.12.2019 Added as part of ITR-1694 Securenet converged",,7/10/2023
+DOAT,Device Operational Assurance Tool,,AI-428,Device Operational Assurance Tool,Network Application,C,Yes,,,,,,,,,,,paul.somers@vodafone.com,No,No,No,No,No,No,No,No,No,No,No,,,,11/07/2023: AML REFRESH - Added as part of AML REFRESH,,7/11/2023
+DOC1,NetCracker  DOC1,,AI-090,Used to produce DOC1 format invoices which are then store in E2Vault application. Note: Will this still be retained to access legacy bills as the DOC1 format is not supported anywhere else,Legacy (Retired),D,No,,01.01 Bill Formatting,,IBM ADM,IBM ADM,Netcracker,Netcracker,,,,robert.jones4@vodafone.com,Yes,No,No,No,No,No,Yes,No,No,No,No,,L2: Bill Formatting and Distribution,,10/07/2023: AML REFRESH - New AML REFRESH Cols Updated,,7/10/2023
+Documentum,Documentum,,AI-091,Document management system for storing copies of the contracts and identifying documents relating to the customer.,Deleted,A,No,,03.18 Customer Document Management,,Amdocs,Amdocs,EMC2,EMC2,,,,,,,,,,,,,,,,,L2: Party Document Management,,Identified in Solution Overview v25 (Baseline),,
+Documentum (OLD),Documentum,,AI-028,Does not exist,Deleted,N/A,No,,03.18 Customer Document Management,,TBD,To Be Defined,TBD,To Be Defined,,,,,,,,,,,,,,,,,L2: Party Document Management,,Gareth: We don’t have documentum deployed anywhere – perhaps you mean lotus note or indeed e2vault (doc1 Archive),,
+DPC,Digital Product Catalogue,OPC 3.9,AI-420,The Digital Product Catalogue provides product information to any and all channels using DXL,New business systems,A,Yes,,"03.09 Product Information Management
+11.02 Service Catalogue & Inventory","03.09 Product Information Management
+11.02 Service Catalogue & Inventory",Celfocus Portal,Celfocus Portal,Celfocus Portal,Celfocus Portal,,,,,No,No,No,Yes,No,No,No,No,No,No,Yes,,"L2: Unified Product Catalogue
+L2: Service Inventory Management (+) Service Lifecycle Management",,"28/08/2023: AML REFRESH - updated as per session input
+13.01.2023 | Added on request from Isaac Bello - Base Product (OPC 3.0) being supplied by Celfocus, however Vodafone IT are the SI",,8/28/2023
+DRA (SMS),Diameter Routing Agent,,AI-360,"Network system used to route SMS  diameter requests to the correct charging platform.
+DRA (Diameter Routing Agent) is a functional element in an LTE network that provides real time routing capabilities to ensure that messages are routed among the correct elements in the network
+",OSS Application,A,Yes,,01.04 Convergent Charging,,Mavenir,Mavenir,Mavenir,Mavenir,,,Core Network Support,sharon.hughes@vodafone.com,No,No,No,No,No,No,No,No,No,No,No,,COBRA: 01.04 Convergent Charging,,"10/07/2023: AML REFRESH - Upated based on AML REFRESH input
+07.11.2016 Colin: Added to support CR156",,7/10/2023
+DRN,Data Roaming Notifications,,AI-200,Current realtime data roaming notifications platform. ,Deleted,D,No,,01.04 Convergent Charging,,Ericsson,Ericsson,Ericsson,Ericsson,,,,,,,,,,,,,,,,,COBRA: 01.04 Convergent Charging,,"28/08/2023: AML REFRESH - flagged as ""Deleted"", as per session input",,8/28/2023
+E2Vault,E2Vault,,AI-092,Storage of historical invoices in DOC1 format,Legacy (Retained),BA,Yes,,01.01 Bill Formatting,,Netcracker,Netcracker,Pitney Bowes,Pitney Bowes,,,,robert.jones4@vodafone.com,Yes,No,Yes,No,No,No,Yes,No,No,No,No,DOC1 Archive,L2: Bill Formatting and Distribution,,"11/07/2023: AML REFRESH - Planned to be Upgraded & Retianed
+04.10.2016 Bredan: Update Application SI Vendor",,7/11/2023
+eBPA,eBPA Online Bill,,AI-093,eBPA (based on Oracle E-Billing),Deleted,BA,No,,05.04 eBill Presentment & Analysis,,Infosys,Infosys,Infosys,Infosys,,,,,,,,,,,,,,,,,L2: Bill Format and Distribution,,"11/07/2023: AML REFRESH - Deleted as part of AML REFRESH ""Decommissioned - was precursor to Brite:Bill""
+- Identified in Solution Overview v25 (Baseline)",,7/11/2023
+ECA,Enterprise Cost Analytics,,AI-387,Billing Analytics application provides fully integrated visibility and management reporting tools for all EQX fixed & mobile services and charges.,External,BA,Yes,,05.04 eBill Presentment & Analysis,,Soft Telecom,Soft Telecom,Soft Telecom,Soft Telecom,,,,,,,,,,,,No,No,No,No,Soft Telecom,L2: Bill Format and Distribution,,"31/07/2023: AML REFRESH - Added Alternate Name ""Soft Telecom""
+11/07/2023: Upated as part of AML REFRESH
+27.03.2020 Added for ITR-3499",,7/31/2023
+ECA CORPORATE,ECA CORPORATE,,AI-429,On-prem and dedicated corporate customer version - Hosted in 3rd Party DataCentre,External,BA,Yes,,05.04 eBill Presentment & Analysis,,Soft Telecom,Soft Telecom,Soft Telecom,Soft Telecom,,,,,,,,,,,,No,No,No,No,Soft Telecom,,,"31/07/2023: AML REFRESH - Added Alternate Name ""Soft Telecom""
+11/07/2023: Added as New Application as part of AML REFRESH",,7/31/2023
+eCAS,emergency Customer AS,,AE-042,System used by the emergency services to find a customers home address based on the service number,External,C,Yes,,03.01 Customer Contact Management,,Vodafone IT,Vodafone IT,BT,BT,,,,,,,,,,,,,,,,,L1: Party,,28/08/2023: AML REFRESH - updated as per session input,,8/28/2023
+ECS CORE,ECS CORE,ECS CORE,AG-430,Telco Appliance/Network Infrastructure,Network Application,,Yes,,,,Cisco,Cisco,Cisco,Cisco,,,Transport Support,mark.cordingley@vodafone.com,No,No,Yes,Yes,No,No,Yes,No,No,No,Yes,,,,11/07/2023: AML REFRESH - Added as New Application as part of AML REFRESH,,7/11/2023
+ECS NMC,ECS NMC,ECS NMC,AI-439,Project to scrutinise the IP Plan and 4 or 5 other apps,Network Application,BI,Yes,,,,,,,,,,,david.byrne2@vodafone.com,No,No,No,No,No,No,No,No,No,No,No,,,,26/07/2023: AML REFRESH - added as new app based on session input,,7/26/2023
+ECS SNMP Poller,ECS SNMP Poller,ECS SNMP Poller,AG-421,"Originally VFNL, now Celfocus BSP, owned PHP based application which performs SNMP polling on the ECS (Business Fixed Complex Products) customer CPE and reports response data to BSP (formerly known as BOP/Service Navigator)",New business systems,BA,Yes,,13.05 Service & Customer Monitoring,13.05 Service & Customer Monitoring,Celfocus BSP,Celfocus BSP,Celfocus BSP,Celfocus BSP,,,,,No,No,No,No,Yes,No,No,No,No,No,No,BSP Poller,L2: Service Test & Problem Management (+),,"28/08/2023: AML REFRESH - Updated with input frm Declan McArdle
+13.01.2023 | Added on request from Declan McArdle",,8/28/2023
+Efax,Enterprise product 3rd party system for eFAX,,AE-266,Enterprise product 3rd party system for eFAX,Deleted,C,No,Enterprise,03.13 Customer Order Fulfilment Coordination,,TBD,To Be Defined,TBD,To Be Defined,,,,,,,,,,,,,,,,,L2: Party Order Orchestration,,"11/07/2023: AML REFRESH - Deleted as part of AML REFRESH ""Has been Decommissioned""",,7/11/2023
+EIR,Equipment Identity Register,,AI-094,"Platform for maintain a blacklist for lost and stolen devices - The Equipment Identity Register (EIR) is a database that contains a record of the all the mobile stations (MS)that are allowed in a network as well as an database of all equipment that is banned
+Update: 11/07/2023 - ""Local App is still in use - Was supposed to be integrated with all other OpCos but never happened; does send to group""",OSS Application,C,Yes,,04.26 IMEI Blacklisting,,Mavenir,Mavenir,Mavenir,Mavenir,,,Transport Support,mark.cordingley@vodafone.com,No,No,No,No,No,No,No,No,No,No,No,,L2: Resource Inventory & Pool Management,,11/07/2023: AML REFRESH - Updated as as part of AML REFRESH,,7/11/2023
+Eircode,Eircode,,AE-218,Source of valid address in Ireland including post codes and geolocation data,External,C,Yes,,03.11 Customer Profile Management,,Eircodes.ie,Eircodes.ie,Eircodes.ie,Eircodes.ie,,,,,,,,,,,,,,,,,L2: Party Account & Information Management,,28/08/2023: AML REFRESH - updated as per session input,,8/28/2023
+Eircom UG,Eircom Unified Gateway,,AE-095,Fixed/IP Network Provider,External,C,Yes,,03.13 Customer Order Fulfilment Coordination,,Eircom,Eircom,Eircom,Eircom,,,,,,,,,,,,,,,,,L2: Party Order Orchestration,,28/08/2023: AML REFRESH - updated as per session input,,8/28/2023
+Eloqua,Eloqua,,AE-096,"The Lead Management system to capture when a customers contract with another supplier is due to finish - to allow VF to target that customer at an appropriate later date.
+
+Eloqua also allows VBU to target completely new leads.  Data is captured on-line or they can upload data from other sources, e.g. contact details collected at conferences etc. 
+
+- 10/03/23 (John Prudhoe) | ""Only VBU are using Eloqua nowadays and they are using it for general lead management rather than the specific use case documented - managed and run by VF-Group out of Hungary""",Legacy (Retained),BI,Yes,,16.01 Lead Management,,Sojourn Solutions,Sojourn Solutions,Oracle,Oracle,,,,,,,,,,,,No,No,No,No,,L2: Lead Management,,"11/07/2023: AML REFRESH - Updated as part of AML REFRESH
+10.03.2023 | Barry Tighe - as per input from John Prudhoe re: ""ITR-2742 Eloqua""
+- Updated SI from ""Astadia"" to ""Sojourn Solutions"" and extended Description text re: VBU
+04.10.2016 Bredan: Update Application Vendor, Identified in Solution Overview v25 (Baseline)",,7/11/2023
+email server,email server,,AI-097,General Purpose eMail Server,Legacy (Retained),C,Yes,,03.01 Customer Contact Management,,VTIS,Vodafone Technology Information Services,VTIS,Vodafone Technology Information Services,,,,,,,,,,,,,,,,,L1: Party,,,,
+EMM,Ericsson Multi Mediation,EMM,AI-373,A network node which writes CDRs based on diameter requests.,Deleted,C,No,,01.10 Mediation,,Vodafone Networks,Vodafone Networks,Ericsson,Ericsson,,,,,,,,,,,,,,,,,COBRA: 01.10 Mediation,,"28/08/2023: AML REFRESH - flagged as ""Deleted"", as per session input
+24.09.2019 JD: Added as per TDA agreement to document existing interfaces with John P.",,8/28/2023
+Enterprise BPM,Enterprise Businness Process Manager,,AI-210,Application for managinng Enterprise Business Processes,Deleted,BI,No,Enterprise,07.06 BPM & Workflow,,Vodafone Global,Vodafone Global,Vodafone Global,Vodafone Global,,,,,,,,,,,,,,,,,L2: BPM & Workflow (+),,"28/08/2023: AML REFRESH - flagged as ""Deleted"", as per session input",,8/28/2023
+Enterprise Portal,New/Retained enterprise portal for selfcare / byod (IBM),,AI-268,"New/Retained enterprise portal for selfcare / byod (IBM) 
+- 11/07/2023: AML Refresh - ""Due for Decom""",Legacy (Retained),E,No,Enterprise,"05.03 eSales
+05.04 eBill Presentment & Analysis
+05.10 Portal Framework / WEM (Web Experience Management)
+05.11 Online Self Care
+05.12 Online Targeting","05.03 eSales
+05.04 eBill Presentment & Analysis
+05.10 Portal Framework / WEM (Web Experience Management)
+05.11 Online Self Care
+05.12 Online Targeting",IBM ADM,IBM ADM,IBM ADM,IBM ADM,,,,,,,,,,,,No,No,No,No,Enterprise Portal 2,L2: Front-ends (UIs),,11/07/2023: AML REFRESH - Updated as part of AML REFRESH,,7/11/2023
+ePay,E-Pay,,AE-219,Payment files,Legacy (Retained),C,Yes,,01.03 Payments & Collections,,ePay,ePay,ePay,ePay,,,,,,,,,,,,No,No,No,No,,L2: Payment Management,,26/07/2023: AML REFRESH - Updated as per session input - Due for D'comm,,7/26/2023
+ePDG,ePDG,,AI-431,Cisco evolved Packet Data Gateway - Gateway for Voice over WiFi (allows subscriber connected on mobile device over WiFi to utilise Mobile Core Services),Network Application,C,Yes,,,,Cisco,Cisco,Cisco,Cisco,,,Data Core Support,kevin.dowling@vodafone.com,No,No,No,No,No,No,No,No,No,No,No,,,,11/07/2023: AML REFRESH - Added as part of AML REFRESH,,7/11/2023
+EPRS,EPRS,,AI-100,"A bespoke application for Mobile Top Ups. Used by the three main banks in Ireland (Allied Irish Bank , Bank of Ireland and Permanent Trustee Savings Bank)",Legacy (Retained),BA,Yes,PAYG,01.03 Payments & Collections,,IBM ADM,IBM ADM,IBM ADM,IBM ADM,,,IT Ops,joey.phelan@vodafone.com,No,No,No,Yes,No,No,Yes,No,Yes,No,Yes,,L2: Payment Management,,"11/07/2023: AML REFRESH - Updated as part of AML REFRESH
+04.04.2017 Lior, Sven: Added phase
+Identified in Solution Overview v25 (Baseline)",,7/11/2023
+EQUINOX BSS,Multiple,,AI-432,,,,Yes,,,,,,,,,,IT Ops,joey.phelan@vodafone.com,No,No,No,No,No,No,No,No,No,No,No,,,,11/07/2023: AML REFRESH - Added as part of AML REFRESH,,7/11/2023
+EQUINOX CONTINUOUS DEPLOYMENT,EQUINOX CONTINUOUS DEPLOYMENT,,AI-433,,,,Yes,,,,,,,,,,COE,aidan.byrne1@vodafone.com,No,No,No,No,No,No,No,No,No,No,No,,,,11/07/2023: AML REFRESH - Added as part of AML REFRESH,,7/11/2023
+EQUINOX IBM MIGRATION,EQUINOX IBM MIGRATION,,AI-434,,,,Yes,,,,,,,,,,,Joey Phelan (TEC - CIO - IT Operations),,,,,,,,No,No,No,No,,,,11/07/2023: AML REFRESH - Added as part of AML REFRESH,,7/11/2023
+EQUINOX INT1TEST,EQUINOX INT1TEST,,AI-435,,,,Yes,,,,,,,,,,,Frank Hoegel(.),,,,,,,,No,No,No,No,,,,11/07/2023: AML REFRESH - Added as part of AML REFRESH,,7/11/2023
+EQUINOX SHARED ORACLE,EQUINOX SHARED ORACLE,,AI-436,"Not an application, VCI manage Oracle DB Cluster capacity which supports multiple Equinox VF-IE Business Services.",,,Yes,,,,,,,,,,,Shared DB FARM,,,,,,,,No,No,No,No,,,,11/07/2023: AML REFRESH - Added as part of AML REFRESH,,7/11/2023
+ER Core,External Rater (Core),,AG-353,"Content Rating engine used for handling 3rd party charges such as parking fees and spotify subscriptions
+ER consists of a Core component in Vodafone Group and a local integration layer known as ER IF",Legacy (Retained),C,Yes,,"03.03 Customer Service Management
+03.13 Customer Order Fulfilment Coordination","03.03 Customer Service Management
+03.13 Customer Order Fulfilment Coordination",Vodafone Global - ER,Vodafone Global - ER,Vodafone Global - ER,Vodafone Global - ER,,,,,yes,No,Yes,No,No,No,No,No,No,No,No,,"COBRA: 03.03 Customer Service Management
+L2: Party Order Orchestration",,"28/08/2023: AML REFRESH - updated as per session input
+Identified in Solution Overview v25 (Baseline)",,8/28/2023
+ER IF,External Rater (Interface),,AI-030,"Content Rating engine used for handling 3rd party charges such as parking fees and spotify subscriptions
+ER consists of a Core component in Vodafone Group and a local integration layer known as ER IF
+31/07/2023 Update: AML REFRESH - ""PPE"" is a component of ER",Legacy (Retained),BA,Yes,,"03.03 Customer Service Management
+03.13 Customer Order Fulfilment Coordination","03.03 Customer Service Management
+03.13 Customer Order Fulfilment Coordination",SLA Mobile,SLA Mobile,SLA Mobile,SLA Mobile,,,IT Ops,joey.phelan@vodafone.com,Yes,No,Yes,No,No,No,Yes,No,No,No,No,,"COBRA: 03.03 Customer Service Management
+L2: Party Order Orchestration",,"31/07/2023: AML REFRESH - Added reference to ""PPE""  as an ER component in the description
+Identified in Solution Overview v25 (Baseline)",,7/31/2023
+ER Portal,ER Portal,,AG-058,Application used by CRS to view subscriptions in the ER platfrom,Legacy (Retained),C,Yes,,01.11 Offline Rating,,Vodafone Global - ER,Vodafone Global - ER,Vodafone Global - ER,Vodafone Global - ER,,,,,Yes,No,Yes,No,No,No,No,No,No,No,No,,"L2: Service Guiding,Charging & Balance Management  ",,"28/08/2023: AML REFRESH - updated as per session input
+25.08.2016 Sven: As per Lisa Cahill, changed vendor to Vodafone Global - ER",,8/28/2023
+ER-Local Integration platform,ER-Local Integration platform,,AI-121,Local platform used to interface to the global ER platform,Deleted,N/A,No,,,,Sogetti,Sogetti,Sogetti,Sogetti,,,,,,,,,,,,,,,,,,,,,
+eSign,eSign,,AI-437,COTS CelFocus product for managing digital signatures - 11/07/2023: currently in delivery,New business systems,A,Yes,,,,,,,,,,,,,,,,,,,No,No,No,No,,,,11/07/2023: AML REFRESH - Added as part of AML REFRESH,,7/11/2023
+External Charges,External Charges,,AE-032,Place Holder for systems that can send in external charges - this should be replaced by individual source for these charges,Deleted,BI,No,,01.11 Offline Rating,,N/A,Not Applicable,N/A,Not Applicable,,,,,,,,,,,,,,,,,"L2: Service Guiding,Charging & Balance Management  ",,"28/08/2023: AML REFRESH - flagged as ""Deleted"", as per session input",,8/28/2023
+FA Cache,FA Cache,,AI-344,,Deleted,A,No,,,,Celfocus FSL,Celfocus FSL,Celfocus FSL,Celfocus FSL,,,,,,,,,,,,,,,,,,,23.09.2016 Colin: FA Cache is no longer an application = solution uses FSL Orchestration and FSL Gateway instead,,9/23/2016
+faCache,Fixed Access Cache,,AI-339,,Deleted,A,Yes,,12.03 Configuration Management,,Celfocus FSL,Celfocus FSL,Celfocus FSL,Celfocus FSL,,,,,,,,,,,,,,,,,L2: Resource Configuration (+),,"28/08/2023: AML REFRESH - flagged as ""Deleted"", as per session input",,8/28/2023
+Fat Albert,Fat Albert,,AE-301,Application to unlock Apple device - Installed on some laptops in the back-office as Apple limit which PCs can access it,Legacy (Retained),C,Yes,,03.03 Customer Service Management,,Apple,Apple,Apple,Apple,,,,,,,,,,,,No,No,No,No,,COBRA: 03.03 Customer Service Management,,11/07/2023: AML REFRESH - Updated as part of AML REFRESH,,7/11/2023
+Femto / SureSignal,Femto / SureSignal,,AI-247,Small Cell platform - for boosting mobile coverage through broadband connection,Deleted,BI,No,,03.13 Customer Order Fulfilment Coordination,,Vodafone Networks,Vodafone Networks,Vodafone Networks,Vodafone Networks,,,,,,,,,,,,,,,,,L2: Party Order Orchestration,,"28/08/2023: AML REFRESH - flagged as ""Deleted"", as per session input",,8/28/2023
+File Splitter,Payment File Splitter,,AI-340,Dual run only component to split inbound payment files from various legacy sources into Legacy and Equinox transactions,Dual Run,D,Yes,,01.03 Payments & Collections,,Celfocus FileSplitter,Celfocus FileSplitter,Celfocus FileSplitter,Celfocus FileSplitter,,,,,Yes,Yes,Yes,No,No,No,Yes,No,No,No,No,Payment Bridge,L2: Payment Management,,"11/07/2023: AML REFRESH - Updated as part of AML REFRESH
+23.08.2016 Satish, Colin, Sven: Changed application owner from Vodafone Fixed IT to Celfocus
+Colin: Changed the application owner to Vodafone fixed IT based on email from Colm Power Thu 16/06/2016 12:16",,7/11/2023
+Fizzback,Fizzback,,AI-290,"This holds the Net Promoter Score, ie. customer surveys after they’ve contacted the helpdesk",Deleted,C,No,,02.05 Analytical Data Stores,,TBD,To Be Defined,TBD,To Be Defined,,,,,,,,,,,,,,,,,L1: Data Analytics & Machine Learning,,"11/07/2023: AML REFRESH - Flagged as Deleted (Decomm'd)
+04.10.2016 Bredan: Update Application SI Vendor",,7/11/2023
+FMNP Broker,FMNP Broker,,AI-391,"The FMNP broker application acts as a proxy server between Vodafone’s copy of the national mobile number portability database on VF1 (Ward database) and the billing system (Crystal in this case), which wants to understand the ported operator for a list of mobile numbers that are in call records it is currently to rate, fixed to mobile or mobile to fixed for inbound calls to non-geo numbers.",Legacy (Retained),C,Yes,,04.25 Number Portability,,Vodafone,Vodafone,Vodafone,Vodafone,,,,,,,,,,,,No,No,No,No,,L2: Resource Inventory & Pool Management,,11/07/2023: AML REFRESH - Updated as part of AML REFRESH,,7/11/2023
+FNR,FNR,,AI-311,Network element MSC Signalling Proxy,OSS Application,BI,Yes,,12.01 Service Order Management,,Vodafone Networks,Vodafone Networks,Vodafone Networks,Vodafone Networks,,,,,,,,,,,,,,,,,L2: Service Lifecycle Management,,"28/08/2023: AML REFRESH - No change as per ""Leave-As-Is"" session input
+23.08.2016 Satish, Colin, Sven: Changed classification from C to BI",,8/28/2023
+Fonua,Stock Levels / Logistics (Fonua),,AE-103,"Partner in charge of the hardware wharehousing and device shipping and logistics.
+There are two separate online portals maintained. 
+1. Specific to trade-in / buy back that is launched via static link with separate login
+2. Actual Fonua Portal that is LIC from UFE/CRM with SSO",Legacy (Retained),BI,Yes,,"09.02 Store Stock Inventory Management
+09.13 Customer Logistics
+10.05 Partner Logistics","09.02 Store Stock Inventory Management
+09.13 Customer Logistics
+10.05 Partner Logistics",Fonua,Fonua,Fonua,Fonua,,,,,Yes,,,,,,Yes,No,No,No,No,,"L2: Store Stock Inventory
+L2: Logistic Order Orchestration",,"11/07/2023: AML REFRESH - Updated as part of AML REFRESH
+03.10.2016 Sven: Elaborated Fonua application descrption based on Gerard McGrath input",,7/11/2023
+Frits,Frits,,AG-286,"This is owned by VF Group, and test calls are made by a team, and then CDRs are extracted from billing systems and sent to Frits, to confirm billing systems processing all calls as expected",VF GROUP Application,C,Yes,,"01.04 Convergent Charging
+13.07 Mobile Testing","01.04 Convergent Charging
+13.07 Mobile Testing",Vodafone Global,Vodafone Global,Vodafone Global,Vodafone Global,,,,,,,,,,,,,,,,,"COBRA: 01.04 Convergent Charging
+L2: Service Test & Problem Management",,28/08/2023: AML REFRESH - updated as per session input,,8/28/2023
+FRP (BI Financial Reporting),BI Financial Reporting System,,AI-265,BI Financial Reporting System,Legacy (Retained),E,No,,02.01 Reporting,,Vodafone BI,Vodafone BI,SAP,SAP,,,,,,,,,,,,No,No,No,No,,L1: Data Analytics & Machine Learning,,"26/07/2023: AML REFRESH - updated as per session input
+04.10.2016 Bredan: Update Application SI Vendor and Application Vendor",,7/26/2023
+F-Secure,F-Secure Security Application,F-Secure,AE-367,"Internet security application for mobile and desktop devices - includes anti-virus and family protection rules. 
+01/08/2023: AML REFRESH - Replaced by SecureNet - used to be sold via SingleServe - possibly for D'comm",External,A,Yes,,17.12 Personal Security,,F-Secure,F-Secure,F-Secure,F-Secure,,,,,,,,,,,,No,No,No,No,,L2: Personnel Security,,"26/07/2023: AML REFRESH - due for D'Comm
+22.11.2017 New system to support new product offerings (EQXCR 059)",,7/26/2023
+FSL,FSL,,AI-345,,Deleted,A,Yes,,,,Celfocus FSL,Celfocus FSL,Celfocus FSL,Celfocus FSL,,,,,,,,,,,,,,,,,,,"30.11.2016 Colin, Sven: Consolidaed into AI-343",,11/30/2016
+FSL Gateway,FSL Gateway,,AI-342,AML REFRESH: FAS being re-built now; Action to update as appropriate once that activity completes,OSS Application,A,Yes,,12.01 Service Order Management,,Celfocus FSL,Celfocus FSL,Celfocus FSL,Celfocus FSL,,,,,,,,,,,,,,,,,L2: Service Lifecycle Management,,28/08/2023: AML REFRESH - updated as per session input,,8/28/2023
+FSL Orchestration,FSL Orchestration,FSL,AI-343,AML REFRESH: FAS being re-built now; Action to update as appropriate once that activity completes,OSS Application,A,Yes,,12.01 Service Order Management,,Celfocus FSL,Celfocus FSL,Celfocus FSL,Celfocus FSL,,,,,,,,,,,,,,,,,L2: Service Lifecycle Management,,28/08/2023: AML REFRESH - updated as per session input,,8/28/2023
+GatewayDB,GatewayDB,,AI-347,"This is a temporay database used by the Equinox OSB to persist legacy notifications during the dual run period
+AML REFRESH: 28/08: ACTION - To be Reviewed as part of ""Dual-Run"" review once EQX migrations completed",Dual Run,D,Yes,,12.01 Service Order Management,,Amdocs,Amdocs,Amdocs,Amdocs,,,,,,,,,,,,,,,,,L2: Service Lifecycle Management,,"28/08/2023: AML REFRESH - updated as per session input
+23.08.2016 Colin, Yuri: changed Application and vendor to Amdocs
+22.06.2016 Colin, Sven: Added for dual run",,8/28/2023
+GDSP IoT-APRM,GDSP (Global Data Service Platform).,GDSP,AE-400,"The GDSP platform is a  Global M2M Service solution to help companies self-manage connected
+M2M deployments. The Global M2M Service Platform
+– a centrally hosted, secure self-service platform –
+delivers authentication and access control, and near
+real-time usage and management of any global SIM,
+on any Vodafone and Vodafone M2M Partner mobile
+network anywhere in the world.
+Amdocs APRM is the billing system used by GDSP.",VF GROUP Application,BI,Yes,Enterprise,01.06 Partner Billing,"
+05.04 eBill Presentment & Analysis
+05.10 Portal Framework / WEM (Web Experience Management)
+05.11 Online Self Care
+05.12 Online Targeting",Vodafone Global,Vodafone Global,Vodafone Global,Vodafone Global,,,,,,,,,,,,,,,,,"L2: Bill Formatting and Distribution
+L2: User Interface Orchestration
+L2: Party Account & Information Management
+L2: Always on Marketing",,"28/08/2023: AML REFRESH - updated as per session input
+8.06.2021 - Added as part of EQX VBU Transformation",,8/28/2023
+G-DXL,Group DXL,Group DXL,AG-456,Group DXL Implementation,New business systems,A,No,,,,Vodafone Global,Vodafone Global,Vodafone Global,Vodafone Global,,,,,,,,,,,,,,,,Group DXL,,,22/11/2023: B.TIGHE - Added as per Susan Dixon request re: ITR-7026,,11/22/2023
+"Genesys CTI  IVR, Multimedia"," Genesys CTI  IVR, Multimedia",,AI-163,Applications that handle inbound and outbound calls to/from Vodafone,Legacy (Retained),BI,Yes,,03.01 Customer Contact Management,,eLoyalty,eLoyalty,eLoyalty,eLoyalty,,,,,Yes,No,Yes,Yes,Yes,Yes,Yes,No,Yes,No,Yes,,L1: Party,,28/08/2023: AML REFRESH - updated as per session input,,8/28/2023
+Genesys INFOMART,Genesys INFOMART,,AI-237,Helpdesk Call info,Legacy (Retained),E,No,,03.03 Customer Service Management,,eLoyalty,eLoyalty,Genesys,Genesys,,,,,Yes,No,Yes,No,No,No,No,No,No,No,No,,COBRA: 03.03 Customer Service Management,,"12/09/2023: AML REFRESH - updated as per session input
+04.10.2016 Bredan: Update Application Vendor",,9/12/2023
+GeoSiteDB,Geographic site database,,AI-395,"Portal to Geographic Site Database on Group DxL Cluster for Store Locator.
+""Built by Digital Team - links stores with Geo-coords - DB for the ""Store Locator"" application/microservice""",New business systems,A,Yes,,04.23 Address Validation,,Vodafone Global,Vodafone Global,Vodafone Global,Vodafone Global,,,,,,,,,,,,No,No,No,No,,L2: Party Account & Information Management,,11/07/2023: AML REFRESH - Updated as part of AML REFRESH,,7/11/2023
+GIG,Group Integration Gateway,,AG-220,"Integration layer to the group applications (e.g. provisioning of SecureNet services, ER)",VF GROUP Application,BI,Yes,,07.01 EAI/ESB,,Vodafone Global - GIG,Vodafone Global - GIG,Vodafone Global - GIG,Vodafone Global - GIG,,,,,,,,,,,,,,,,,"L2: 	ESB",,,,
+GISMSH,GISMSH,,AI-356,SMS Inbound handler collect inbound SMS and handle together with TIBCO layer for Legacy or route to CCH Sync for Equinox,Legacy (Retained),BA,Yes,,07.10 Service Gateway,,IBM ADM,IBM ADM,IBM ADM,IBM ADM,,,,,,,,,,,,No,No,No,No,,L2: API Manager,,"26/07/2023: AML REFRESH - updated new cols
+14.02.2017 Brendan: Updated description to remove SAL
+11/08/2016 Colin: Added due to the introduction of CCH solution",,7/26/2023
+Global Remedy,Global Remedy,,AI-363,VF Group system for network problem management (tickets),Legacy (Retained),BI,Yes,,"03.03 Customer Service Management
+13.09 Fault Management","03.03 Customer Service Management
+13.09 Fault Management",Vodafone Global,Vodafone Global,Vodafone Global,Vodafone Global,,,,,Yes,,,,,,Yes,No,No,No,No,,"COBRA: 03.03 Customer Service Management
+L2: Resource Trouble Management Resource Activation & Configuration
+",,"11/07/2023: AML REFRESH - Updated as part of AML REFRESH
+05.05.2017 Marius: Added to support CR130A implementation",,7/11/2023
+GNM,Geographical Number Manager,,AE-368,"The Number Manager (a multi-tenant standalone solution) keeps the inventory of VF Ireland number blocks - It currently hosts 3 Tenants: SingleServe, Cable & Wireless & Equinox",Legacy (Retained),C,No,,"03.06 Customer Resource Management
+",,Vodafone IT,Vodafone IT,Vodafone Fixed,Vodafone Fixed,,,,,,,,,,,,No,No,No,No,,COBRA: 03.06 Customer Resource Management,,"11/07/2023: AML REFRESH - Updated short name to ""GNM"" and updated AML Rerfresh cols
+02.02.2023 | Barry Tighe: Updated ""Geographical Number Manager (GNM)"" Description as per request from Peter McQuillan
+23.04.2018 Colin: Added as part of Porting discussion we digged out from Paul Doyle in 2016",,7/11/2023
+GNP Number Portability,GNP Number Portability,OSB,AI-106,GNP Number Portability is a set of OSB services to support the Fixed Porting activities,Legacy (Retained),BI,Yes,,04.25 Number Portability,,Amdocs,Amdocs,Vodafone Fixed,Vodafone Fixed,,,,,,,,,,,,No,No,No,No,,L2: Resource Inventory & Pool Management,,"11/07/2023: AML REFRESH - Updated as part of AML REFRESH
+04.10.2016 Bredan: Update Application Vendor",,7/11/2023
+GNP Server,Geographic Number Portalbility Server,Geographic Number Portalbility Server,AI-359,Manages all fixed porting requests from all Irish Operators and orchestrates port-in/out requests between operators,Legacy (Retained),BA,Yes,,04.25 Number Portability,,Vodafone IT,Vodafone IT,Vodafone IT,Vodafone IT,,,,,,,,,,,,No,No,No,No,,L2: Resource Inventory & Pool Management,,"11/07/2023: AML REFRESH - Updated as part of AML REFRESH
+23.08.2016 JJ: added to support COP-19 E2E design",,7/11/2023
+Golden Gate,Golden Gate,Golden Gate,AI-213,Data replication tool used in conjunction with ODI to dristibute BSS data,New business systems,A,Yes,,02 Business Intelligence,,Amdocs,Amdocs,Oracle,Oracle,,,,,,,,,,,,No,No,No,No,,L1: Data Analytics & Machine Learning,,"11/07/2023: AML REFRESH - Updated as part of AML REFRESH
+04.10.2016 Bredan: Update Application Vendor",,7/11/2023
+GOMA,Global Order Management & Activation,Enterprise Overlay,AI-107,Order management and activation services to/from group for enterprises customers,Deleted,BI,No,Enterprise,03.13 Customer Order Fulfilment Coordination,,Vodafone Global,Vodafone Global,Vodafone Global,Vodafone Global,,,,,,,,,,,,,,,,,L2: Party Order Orchestration,,11/07/2023: AML REFRESH - flagged as deleted as this was not developed by Group,,7/11/2023
+Government,Government,,AE-033,Government,Deleted,BI,No,Enterprise,N/A,,N/A,Not Applicable,N/A,Not Applicable,,,,,,,,,,,,,,,,,,,"12/09/2023: AML REFRESH - flagged as ""Deleted"", as per session input",,9/12/2023
+Group IDM,Vodafone Group IDM,,AI-378,VF Group Identity Management System,VF GROUP Application,C,Yes,,"04.12 Identity & Access Management
+17.05 Identification and Authentication","04.12 Identity & Access Management
+17.05 Identification and Authentication",Vodafone,Vodafone,Oracle,Oracle,,,,,,,,,,,,,,,,"IDaaS, VFID, VF-ID, ID-as-a-Service","L2: Identity & Access Management
+L2: Identification and Authentication",,"12/09/2023: AML REFRESH - updated as per session input
+09.12.2019 Added as part of ITR-1694 Securenet converged",,9/12/2023
+Group Interactive Voice,Group Interactive Voice,,AE-398,"G-IV is a Portal/IN that allows traffic mgt of Inbound Voice Numbers from customers. 
+It replaces the current Contact Lite platform used to treat Inbound Voice and route to target numbers. Eg: Call Centres.
+Numbers include NGN sets eg 18XX, 0818 and Geo Numbers that act as an access number aka Area Call Numbers.",VF GROUP Application,E,No,,,,Vodafone Global,Vodafone Global,Vodafone Global,Vodafone Global,,,,,,,,,,,,,,,,,,,"12/09/2023: AML REFRESH - updated as per session input
+09.12.2019 Added as part of ITR-1694 Securenet converged",,9/12/2023
+Group Securenet Portal,Vodafone Group Securenet Portal,,AI-379,VF Group Securenet portal for customers,VF GROUP Application,C,Yes,,"05.03 eSales
+05.11 Online Self Care
+05.12 Online Targeting","05.03 eSales
+05.11 Online Self Care
+05.12 Online Targeting",Vodafone,Vodafone,Vodafone,Vodafone,,,,,,,,,,,,,,,,,"L2: Front-ends (UIs)
+L2: Party Account & Information Management
+L2: Always on Marketing",,"12/09/2023: AML REFRESH - updated as per session input
+09.12.2019 Added as part of ITR-1694 Securenet converged",,9/12/2023
+GSMA,GSMA,GSMA,AI-451,"This application maintains IMEI database globally for all operators
+AML REFRESH: ""Files send from EIR out to GSMA""",VF GROUP Application,A,Yes,CSDB upgrade,"04.12 Identity & Access Management
+17.05 Identification and Authentication","04.12 Identity & Access Management
+17.05 Identification and Authentication",Vodafone Global,Vodafone Global,Vodafone Global,Vodafone Global,,,,,,,,,,,,,,,,,"L2: Identity & Access Management
+L2: Identification and Authentication",,"13/09/2023: AML REFRESH - Changed ""Application ID"" from ""AI-397"" to ""AI-451"" due to duplication of number in ""AE-397"", which already is in use and has interfaces defined
+12/09/2023: AML REFRESH - updated as per session input
+23.07.2021 Added as part of CSDB upgrade project ",,9/13/2023
+HDM,Home Device Manager,,AI-108,"Device configuration for VoIP and TV and Broadband.  This is hosted on a multi-tenant instance based in the UK the application is from Nokia
+",OSS Application,C,Yes,,03.13 Customer Order Fulfilment Coordination,,Vodafone Networks,Vodafone Networks,Motive,Motive,,,DNOC ,robert.gleeson@vodafone.com,Yes,No,Yes,Yes,No,No,Yes,No,No,No,Yes,,L2: Party Order Orchestration,,"11/07/2023: AML REFRESH - Updated as part of AML REFRESH
+22/02/2018 [Colin] Updated description based on a conversation with Brendan",,7/11/2023
+Hermes,Hermes,Hermes,AG-416,Hermes is the data integration component of VIPOC and provides API access to customer VTV data,Deleted,A,No,,07.10 Service Gateway,07.10 Service Gateway,TED,VF GROUP - TED,TED,VF GROUP - TED,,,,,,,,,,,,,,,,,L2: API Manager,,"12/09/2023: AML REFRESH - flagged as ""Deleted"", as per session input from Aman Mehrota
+09.02.2022 - Ref: Gareth Gilhooly - Added as part of VTV program",,9/12/2023
+HGW (Cisco),HGW (Cisco),HGW (Cisco),AI-312,Network element,Network Application,BI,Yes,,12.01 Service Order Management,,Vodafone Networks,Vodafone Networks,Cisco,Cisco,,,Data Core Support,kevin.dowling@vodafone.com,Yes,No,Yes,Yes,No,No,Yes,No,No,No,Yes,,L2: Service Lifecycle Management,,"29/09/2023: AML REFRESH - Updated name to ""SGSN (Cisco)"" and changed SI to ""Cisco"" as per input from JohnP/Volkan
+11/07/2023: AML REFRESH - Updated as part of AML REFRESH
+23.08.2016 Satish, Colin, Sven: Change classification from C to BI",,9/29/2023
+HGW (Nokia),HGW (Nokia),HGW (Nokia),AI-454,Network element,Network Application,BI,Yes,,12.01 Service Order Management,,Vodafone Networks,Vodafone Networks,Nokia,Nokia,,,Data Core Support,kevin.dowling@vodafone.com,Yes,No,Yes,Yes,No,No,Yes,No,No,No,Yes,,L2: Service Lifecycle Management,,29/09/2023: AML REFRESH - Added as per input from John/Volkan,,9/29/2023
+HLR,Home Location Register,,AI-034,Subscriber database in the mobile network,Network Application,C,Yes,,12.02 Resource Order Management,,Ericsson,Ericsson,Ericsson,Ericsson,,,,,,,,,,,,,,,,,L2: Resource Lifecycle Management,,"12/09/2023: AML REFRESH - updated as per session input
+Identified in Solution Overview v25 (Baseline)",,9/12/2023
+HP BPM,HP BPM,,AI-109,"Operations Suite orchestration tool
+11/07/2023 AML Refresh: ""Part of the HP monitoring suite - could mirror some busines processes"" - TBC with Ops if still in use - Fintan to validate""",Legacy (Retained),E,No,,14.02 IT Systems Management,,HP,HP,HP,HP,,,,,,,,,,,,No,No,No,No,,COBRA: 14.02 IT Systems Management,,"11/07/2023: AML REFRESH - Updated as part of AML REFRESH
+Brendan: Out of scope as a direct interface",,7/11/2023
+HP OMI,HP Operations Manager Interface,,AI-110,Operations Manager Interface – Part of the HP BSM Suite,Legacy (Retained),E,No,,14.02 IT Systems Management,,HP/Perform IT,HP/Perform IT,HP,HP,,,,,,,,,,,,,,,,,COBRA: 14.02 IT Systems Management,,"04.10.2016 Bredan: Update Application Vendor
+Brendan: Out of scope as a direct interface",,10/4/2016
+HP Openview,HP Openview,,AI-060,This includes CMDB - Configuration Management Database,Deleted,BI,No,,14.02 IT Systems Management,,Perform IT,Perform IT,HP,HP,,,,,,,,,,,,,,,,,COBRA: 14.02 IT Systems Management,,"11/07/2023: AML REFRESH - flagged as deleted
+23.05.2017 Dadi, Sven: Added CMDB to description
+04.10.2016 Bredan: Update Application Vendor
+Identified in Solution Overview v25 (Baseline)",,7/11/2023
+HP RUM,HP Real User Monitoring,,AI-111,"Real User Monitoring – Part of the HP BSM Suite
+11/07/2023 AML Refresh: ""Part of the HP monitoring suite - TBC with Ops if still in use - Fintan to validate""",Legacy (Retained),E,No,,14.02 IT Systems Management,,HP/Perform IT,HP/Perform IT,HP,HP,,,,,,,,,,,,No,No,No,No,,COBRA: 14.02 IT Systems Management,,"11/07/2023: AML REFRESH - Updated as part of AML Refres
+04.10.2016 Bredan: Update Application Vendor
+Brendan: Out of scope as a direct interface",,7/11/2023
+HSS,Home Subscriber Server,,AI-035,Subscriber data base in the IMS network,Network Application,C,Yes,,12.02 Resource Order Management,,Ericsson,Ericsson,Ericsson,Ericsson,,,,,,,,,,,,,,,,,L2: Resource Lifecycle Management,,"12/09/2023: AML REFRESH - updated as per session input
+Identified in Solution Overview v25 (Baseline)",,9/12/2023
+Hyperion,Hyperion,,AI-336,"Multi dimensional OLAP tool. It is used for reporting analysis, consolidation, forecasting and planning.",Legacy (Retained),C,No,,02.01 Reporting,,Northdoor,Northdoor,Northdoor,Northdoor,,,,,,,,,,,,,,,,,L1: Data Analytics & Machine Learning,,,,
+ICCS,NetCracker Jupiter (ICCS),,AI-115,Legacy Mobile Billing System,Legacy (Retired),D,No,,"01.02 Billing Calculation
+01.11 Offline Rating","01.02 Billing Calculation
+01.11 Offline Rating",Netcracker,Netcracker,Netcracker,Netcracker,,,,,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,No,Yes,,"L2: Bill Calculation
+L2: Service Guiding,Charging & Balance Management  ",,"26/07/2023: AML REFRESH - updated as per session input
+27.09.2016 Bhavesh, Mary Gibney, Dary from IBM: Changed vendor from IBM ADM to Netcracker
+Identified in Solution Overview v25 (Baseline)",,7/26/2023
+Idiro,Idiro,,AE-287,"This external vendor does analytics & social networks , eg. Propensity to churn, calling circle size etc",Deleted,C,No,,02.02 Analytics,,TBD,To Be Defined,TBD,To Be Defined,,,,,,,,,,,,,,,,,L1: Data Analytics & Machine Learning,,"12/09/2023: AML REFRESH - flagged as ""Deleted"", as per session input",,9/12/2023
+IDOMO,IDOMO,,AI-221,Used for producing a personalised video bill for the first time bill of the customer,Deleted,BI,No,,05.04 eBill Presentment & Analysis,,TBD,To Be Defined,TBD,To Be Defined,,,,,,,,,,,,,,,,,L2: Bill Format and Distribution,,"12/09/2023: AML REFRESH - flagged as ""Deleted"", as per session input
+18.11.2016 Colin: Align Scope column with Julie's comment from below.
+Julie 30/6: The business have just this morning confirmed IDOMOO as out of scope. ",,9/12/2023
+IE-DXL,IE DXL,IE DXL,AI-457,Local IE DXL Implementation,Interface/Service,A,No,,,,Vodafone IT,Vodafone IT,Vodafone IT,Vodafone IT,,,,,,,,,,,,,,,,DXL,,,22/11/2023: B.TIGHE - Added as per Susan Dixon request re: ITR-7026,,11/22/2023
+IMEI NAC provider,IMEI NAC provider,,AE-274,provider of handset unlock codes,Legacy (Retained),C,Yes,,03.03 Customer Service Management,,Vodafone IT,Vodafone IT,Vodafone IT,Vodafone IT,,,,,,,,,,,,,,,,,COBRA: 03.03 Customer Service Management,,,,
+Infra,Infra,,AI-036,Hardware and OS alarms,Deleted,N/A,No,,,,TBD,To Be Defined,TBD,To Be Defined,,,,,,,,,,,,,,,,,,,Identified in Solution Overview v25 (Baseline),,
+InstantLink,Legacy service activation system (only relevant for TSP integration (Comptel),,AI-264,Legacy service activation system (only relevant for TSP integration (Comptel),Legacy (Retained),E,No,,12.02 Resource Order Management,,Comptel,Comptel,Comptel,Comptel,,,,,,,,,,,,No,No,No,No,,L2: Resource Lifecycle Management,,"11/07/2023: AML REFRESH - Updated as part of AML REFRESH
+Brendan: Legacy Service Activation Application. IBM ADM are the SI for interfacing to it.",,7/11/2023
+inTec,intTec,,AI-112,Interconnect Billling Platform,Deleted,E,No,,01.02 Billing Calculation,,inTec,inTec,inTec,inTec,,,,,,,,,,,,,,,,,L2: Bill Calculation,,"26/07/2023: AML REFRESH - flagged as deleted in the AML - ""Replaced by DWH solution""
+Identified in Solution Overview v25 (Baseline)",,7/26/2023
+Interact,Interact,,AE-341,System of the insurance company,Deleted,C,No,,01.06 Partner Billing,,Interact,Interact,Interact,Interact,,,,,,,,,,,,,,,,,L1: Party Charging & Revenue Share and Settlement,,"26/07/2023: AML REFRESH - flagged as deleted in the AML - ""now using a new insurance provider""",,7/26/2023
+Intercall,Intercall,,AE-300,External Call Centre for SOHO ,Deleted,C,No,Enterprise,02.10 Multi-Channel Campaign Management,,Intercall,Intercall,Intercall,Intercall,,,,,,,,,,,,,,,,,L2: Always on Marketing,,"26/07/2023: AML REFRESH - flagged as deleted in the AML - ""Not an application""
+26.09.2016 Vivek, Susan D., Barry: Only relevant for enterprise",,7/26/2023
+Intrum Justitia,Intrum Justitia,,AE-273,3rd party agencies then who we send the detail of customers eg 6 weeks or so after they have terminated ,Deleted,C,No,,01.03 Payments & Collections,,Intrum Justitia,Intrum Justitia,Intrum Justitia,Intrum Justitia,,,,,,,,,,,,,,,,,L2: Payment Management,,"12/09/2023: AML REFRESH - flagged as ""Deleted"", as per session input
+Input QS session from Colette Alcock 30-Jun-15",,9/12/2023
+Invoicing,Amdocs Invoicing,Amdocs Billing,AI-010,This is a module in the Amdocs Billing application - it takes all the accumulated charges for a bill period and puts them together on an invoice with the aid of AMDD for formatting and sends payment requests for direct debits.,New Amdocs BSS/OSS,A,Yes,,01.02 Billing Calculation,,Amdocs Core,Amdocs Core Delivery,Amdocs Core,Amdocs Core Delivery,,,,,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,No,Yes,"CES Billing, Amdocs Billing, Amdocs Invoicing",L2: Bill Calculation,,"13/09/2023: AML REFRESH - updated as per session input
+Identified in Solution Overview v25 (Baseline)",,9/13/2023
+IOT Billing,IOT Billing,,AI-377,VF Group billing system for customers billed at group level (Kenan Platform in VF-Group),Legacy (Retained),C,Yes,,01.02 Billing Calculation,,Vodafone,Vodafone,,,,,,,,,,,,,,No,No,No,No,"Global, VGE Billing",L2: Bill Calculation,,"11/07/2023: AML REFRESH - Renamed from ""Global"" to ""IOT Billing""
+15.10.2019 JD: Added as per TDA agreement to document existing interfaces with John P.",,7/11/2023
+IP works,IP works,,AI-209,VOIP activation,Network Application,BI,Yes,,12.02 Resource Order Management,,Ericsson,Ericsson,Ericsson,Ericsson,,,,,,,,,,,,,,,,eNUM,L2: Resource Lifecycle Management,,"12/09/2023: AML REFRESH - updated as per session input
+Also called ENUM",,9/12/2023
+IPTV VL,IPTV VL,IPTV,AI-346,,OSS Application,C,Yes,,12.01 Service Order Management,,Celfocus FSL,Celfocus FSL,Celfocus FSL,Celfocus FSL,,,,john.stangel@vodafone.com; gerard.rainsford@vodafone.com,Yes,No,No,Yes,Yes,No,Yes,No,No,No,Yes,IPTV Mediaroom,L2: Service Lifecycle Management,,"26/07/2023: AML REFRESH - updated as per session input
+04.10.2016 Colin: Changed application class to C",,7/26/2023
+Irish Regulator,Irish Regulator,,AI-361,Irish Regulator issuing new MSISDN resources to Irish Network operators,External,E,No,,"03.11 Customer Profile Management
+11.06 Resource Inventory",,Vodafone IT,Vodafone IT,Vodafone IT,Vodafone IT,,,,,,,,,,,,,,,,ComReg,"L2: Party Account & Information Management
+L2: Resource Inventory & Pool Management",,"12/09/2023: AML REFRESH - updated as per session input
+21.12.2016 Paul D., Sven: Added as Organization that provides new MSISDN resources",,9/12/2023
+Ironports (Email server),Ironports (Email server),,AI-245,Email platform used by the Oracle retail system to send emails to a shop agent,Legacy (Retained),BI,Yes,,03.01 Customer Contact Management,,Vodafone P&S,Vodafone P&S,Integrity,Integrity,,,,,,,,,,,,,,,,,L1: Party,,,,
+ISM,Intelligent SIM Management,,AI-396,ISM is a new application replacing the legacy SIM server.,New business systems,A,Yes,,03.06 Customer Resource Management,,Gemalto,Thales/Gemalto,Gemalto,Thales/Gemalto,,,,,No,No,Yes,No,No,Yes,Yes,No,No,No,No,,COBRA: 03.06 Customer Resource Management,,13/09/2023: AML REFRESH - updated as per session input,,9/13/2023
+IT Ops,IT Operational team,,AI-269,IT Operational team,Legacy (Retained),E,No,,14.02 IT Systems Management,,Vodafone IT,Vodafone IT,Vodafone IT,Vodafone IT,,,,,,,,,,,,,,,,,COBRA: 14.02 IT Systems Management,,"13/09/2023: AML REFRESH - Leaving ""As-Is"" for the moment - needs to be evaluated and re-categorised correctly",,9/13/2023
+IT Systems Monitoring,IT Systems Monitoring,,AI-113,Vodafone to provide description and confirmation regarding EQX scope,Deleted,N/A,No,,,,Perform IT,Perform IT,Perform IT,Perform IT,,,,,,,,,,,,,,,,,,,"Gareth: This is a bit generic and definitely not a system but a collection of applications , refer luke Bradley for more details",,
+iView Portal,iView Portal,,AG-390,VF Group Customer Portal,VF GROUP Application,C,Yes,,05.04 eBill Presentment & Analysis,,Vodafone,Vodafone,Vodafone,Vodafone,,,,,,,,,,,,,,,,,L2: Bill Format and Distribution,,12/09/2023: AML REFRESH - updated as per session input,,9/12/2023
+IVR - GVP,IVR - Genesys Voice Platform,Genesys Voice Platform,AI-114,General IVR except for CherryPoints and TopUps,Legacy (Retained),BI,Yes,,03.01 Customer Contact Management,,Eloyalty,eLoyalty,Genesys,Genesys,,,,,Yes,No,Yes,Yes,Yes,Yes,Yes,No,Yes,No,Yes,,L1: Party,,"13/09/2023: AML REFRESH - updated as per session input
+04.10.2016 Bredan: Update Application Vendor",,9/13/2023
+IW,Interaction Workspace (part of Genesys platform),,AI-261,Interaction Workspace (part of Genesis platform),Legacy (Retained),BA,Yes,,06.08 Multi Media Contact Centre Framework,,Eloyalty,eLoyalty,Genesys,Genesys,,,,,,,,,,,,No,No,No,No,,L2: Contact Centre Framework,,"26/07/2023: AML REFRESH - updated as per session input
+04.10.2016 Bredan: Update Application Vendor
+23.08.2016 Satish, Colin, Sven: Changed classification from E to BA",,7/26/2023
+Jinny,Jinny,,AI-207,Premium Text Alerts (e.g. alert for football results),OSS Application,C,Yes,,12.02 Resource Order Management,,Jinny Software,Jinny Software,Jinny Software,Jinny Software,,,,kevin.dowling@vodafone.com,No,No,No,No,No,No,No,No,No,No,No,,L2: Resource Lifecycle Management,,26/07/2023: AML REFRESH - updated as per session input,,7/26/2023
+Kiosk HAND,Kisok HAND,,AE-222,Payment files,Deleted,C,No,,01.03 Payments & Collections,,Kiosk HAND,Kiosk HAND,Kiosk HAND,Kiosk HAND,,,,,,,,,,,,,,,,,L2: Payment Management,,26/07/2023: AML REFRESH - Confirmed as Retired by Geraldine Burke (vi Rob Jones email @ 26/07) - flagging as deleted,,7/26/2023
+KN,KN,,AI-117,Not application,Deleted,N/A,No,,,,N/A,Not Applicable,N/A,Not Applicable,,,,,,,,,,,,,,,,,,,Brendan: Probably refer to the fieldforce management 3rd party that Eircom uses?,,
+KORE,"Retained MVNE application (integrated via Tibco Reverse Proxy) - formerly known as ""aSpider""",,AE-262,"Retained MVNE application (integrated via Tibco Reverse Proxy)
+UPDATE: AML REFRESH - ITR planned to replace with new MVNE provider",External,E,No,,N/A,,IBM ADM,IBM ADM,IBM ADM,IBM ADM,,,,,,,,,,,,,,,,aSpider,,,"14/11/2023: B.TIGHE - Renamed from ""aSpider"" to ""KORE"" as per JohnP input
+28/08/2023: AML REFRESH - updated as per session input
+Brendan 14/7: Aspider is the name of the SI for MVNE capability.",,11/14/2023
+Landscape,Landscape,,AI-302,"convert a geo location into an Eircom Exchange Code/MNA 
+Update 26/07/2023 (NoelQ): 
+""Landscape is used for the Fixed Broadband provisioning flow in the scenario where the customer orders VOIP.
+
+In order for our systems to know what number range to allocate the VOIP number from we call an API exposed by Landscape. 
+
+The API takes geo-coordinates as input (i.e. the geo-cordinates of the customers address) and returns the Eircom exchange code that covers that area. 
+
+We have reference data which maps Eircom exchange codes to MNA (i.e. number ranges).
+
+So that way we know to give a customer in Dublin a number from an 01 range""",OSS Application,C,Yes,,03.13 Customer Order Fulfilment Coordination,,DanuTech,DanuTech,DanuTech,DanuTech,,,,eamonn.aspell@vodafone.com,No,No,No,No,No,No,No,No,No,No,No,,L2: Party Order Orchestration,,26/07/2023: AML REFRESH - updated as per session input,,7/26/2023
+LBM ,LBM ,,AI-118,Vodafone to provide description and confirmation regarding EQX scope,Deleted,N/A,No,,,,TBD,To Be Defined,TBD,To Be Defined,,,,,,,,,,,,,,,,,,,,,
+LDR,DataRetain™ Legal Data Retention,,AI-188,System used to store data for legal purposes,Legacy (Retained),BI,Yes,,77.01 Legal Data Retention,,BAE Systems,BAE Systems Applied Intelligence,BAE Systems,BAE Systems Applied Intelligence,,,,,,,,,,,,,,,,,COBRA: 77.01 Legal Data Retention,,"21/07/2023: AML REFRESH - ""being replaced by a new LDR project, relatively soon - not yet completed. Need to enure correct decommissioning.""",,7/21/2023
+Leads Hub,Leads Hub,,AI-291,"This holds all potential leads, collected from various direct marketing contact points ",Deleted,C,No,,16.01 Lead Management,,TBD,To Be Defined,TBD,To Be Defined,,,,,,,,,,,,,,,,,L2: Lead Management,,26/07/2023: AML REFRESH - Flagged as Deleted as has now been D'commd,,7/26/2023
+Legacy Fixed Portal,Fixed Portal,,AI-337,The legacy self service portal used by fixed line customers,Legacy (Retired),D,No,,09.12 Retail Portal,,Vodafone Fixed,Vodafone Fixed,Vodafone Fixed,Vodafone Fixed,,,,,,,,,,,,No,No,No,No,Broadband.vodafone.ie ,COBRA: 09.12 Retail Portal,,"26/07/2023: AML REFRESH - updates as per session input - ""can be removed once the final Fixed Migration is complete (Nov' 23)""",,7/26/2023
+Legacy Mobile Portal,Mobile Portal,,AI-294,Vodafone online portal (eShop.eCare),Deleted,D,No,,"05.03 eSales
+05.04 eBill Presentment & Analysis
+05.10 Portal Framework / WEM (Web Experience Management)
+05.11 Online Self Care
+05.12 Online Targeting","05.03 eSales
+05.04 eBill Presentment & Analysis
+05.10 Portal Framework / WEM (Web Experience Management)
+05.11 Online Self Care
+05.12 Online Targeting",IBM ADM,IBM ADM,IBM ADM,IBM ADM,,,,,,,,,,,,,,,,,"L2: Front-ends (UIs)
+L2: Bill Format and Distribution
+L2: Personalization of content
+L2: Party Account & Information Management
+L2: Always on Marketing",,26/07/2023: AML REFRESH - flagged as deleted as per session input,,7/26/2023
+LFC,LFC,,AI-119,Lifecycle & contact management application – maintains customer marketing opt ins,Deleted,D,No,,03.11 Customer Profile Management,,LFC,LFC,LFC,LFC,,,,,,,,,,,,,,,,,L2: Party Account & Information Management,,"12/09/2023: AML REFRESH - flagged as ""Deleted"", as per session input",,9/12/2023
+LI,Lawful Intercept,,AI-325,Network platform that allows for real time call interception by law enforcement,Network Application,BI,Yes,,13.05 Service & Customer Monitoring,,BAE Systems,BAE Systems Applied Intelligence,BAE Systems,BAE Systems Applied Intelligence,,,,,Yes,No,Yes,Yes,No,No,No,No,No,No,No,,L2: Service Test & Problem Management (+),,"26/07/2023: AML REFRESH - updated as per session input
+22/05/2016 Amnon: Added according to Tamir's Legacy list",,7/26/2023
+LIG,Light Integration Gateway,,AI-120,Local Integration Gateway – integration platform for integration to/from VF Group hosted applications  Will Query EQX for the segment and tariff information - via Tibco?,Deleted,BI,No,,03.13 Customer Order Fulfilment Coordination,,Huawei,Huawei,Huawei,Huawei,,,,,,,,,,,,,,,,,L2: Party Order Orchestration,,"26/07/2023: AML REFRESH - flagged as deleted as per session input - ""unable to be booted up so now 'de facto' dead""
+Gareth: Not convinced its out of scope, still many group services interact with it to determine customer and segment – I believe this uses Tibco services today , LIG is sunset so would prefer not to develop against it so hoping the Tibco service is being made stack aware and abstracts the platform ",,7/26/2023
+Lithium,Lithium,,AI-239,Used toprovide forum services in the portal,Deleted,BI,No,,05.14 User Feedback,,Celfocus Portal,Celfocus Portal,TBD,To Be Defined,,,,,,,,,,,,,,,,,L2: User Feedback,,"26/07/2023: AML REFRESH - flagged as deleted as per session input
+04.10.2016 Brendan: Update Application Vendor
+Identified in Solution Overview v25 (Baseline)",,7/26/2023
+LiveChat,LiveChat (Genesys),,AI-240,Genesys Live chat application in the portal,Legacy (Retained),BI,Yes,,05.16 Online Assistance,,eLoyalty,eLoyalty,Genesys,Genesys,,,,,No,No,No,No,Yes,Yes,No,No,No,No,No,,L2: Interaction Lifecycle and Journey Management,,"03/10/2023: AML REFRESH - updated as per input from PaulK
+13/09/2023: AML REFRESH - updated as per session input
+Identified in Solution Overview v25 (Baseline)",,10/3/2023
+Loki,Loki,,AI-326,Loki Provisioning server for the new One net business solution also - part of the Broadsoft node,Deleted,BI,Yes,Enterprise,12.03 Configuration Management,,Broadsoft,Broadsoft,Broadsoft,Broadsoft,,,,,,,,,,,,,,,,,L2: Resource Configuration (+),,"12/09/2023: AML REFRESH - flagged as ""Deleted"", as per session input
+22/05/2016 Amnon: Added according to Tamir's Legacy list",,9/12/2023
+Lotus Notes,Misc enterprise applications (some of which will be retired) (IBM),,AI-267,"Misc enterprise applications (some of which will be retired) (IBM)
+Update 26/07/2023 (ref. Fionnuala Healy): "" Client will be removed from all laptops and only the web client will be available shortly"")",Legacy (Retained),E,No,Enterprise,04.03 Collaboration Tools,,Domino,Domino,DominoWorks,DominoWorks,,,,Stephen.Russell@vodafone.com,Yes,No,No,No,No,No,Yes,No,No,No,No,IE_LOTUSNOTES_1,L2: Unified Communications & Content Delivery,,"26/07/2023: AML REFRESH - updated as per session input
+04.10.2016 Bredan: Update Application SI Vendor",,7/26/2023
+LWS,Loki Web Services,,AI-327,Web Services for Broadworks,Deleted,C,Yes,Enterprise,12.03 Configuration Management,,TBD,To Be Defined,Broadsoft,Broadsoft,,,,,,,,,,,,,,,,,L2: Resource Configuration (+),,"12/09/2023: AML REFRESH - flagged as ""Deleted"", as per session input
+22/05/2016 Amnon: Added according to Tamir's Legacy list",,9/12/2023
+MADCALM,MADCALM,,AE-122,Used to create recommendations as to the best plan for a customer based on their actual usage profiles. Will be replaced by functionality in the BI system in conjunction with MCCM.,Deleted,D,No,,02.10 Multi-Channel Campaign Management,,MADCALM,MADCALM,MADCALM,MADCALM,,,,,,,,,,,,,,,,,L2: Always on Marketing,,"12/09/2023: AML REFRESH - flagged as ""Deleted"", as per session input",,9/12/2023
+Mariner,Mariner,,AI-320,"Web application to request line test on Siro network. In the context of this project, Mariner XVU will provide an existing integration to its Mariner xVu IPTV software platform. This integration will take the form of a Launch-In-Context which is already there for the converged NPT offering.",OSS Application,C,Yes,,13.08 Service & Resource Diagnosis,,TBD,To Be Defined,TBD,To Be Defined,,,,john.stangel@vodafone.com; gerard.rainsford@vodafone.com,No,No,No,No,No,No,No,No,No,No,No,MAR IPTV,L2: Service Test & Problem Management (+),,26/07/2023: AML REFRESH - updated as per session input,,7/26/2023
+Marketplace,Marketplace,Marketplace,AE-403,"Vodafone Group Marketplace is a B2B platform to allow back office agents or customers directly purchase SaaS products. 
+It is accessible from https://marketplace.vodafone.ie/en-IE/home",Legacy (Retained),BI,Yes,Enterprise,"05.03 eSales
+05.11 Online Self Care
+01.06 Partner Billing","05.03 eSales
+05.11 Online Self Care
+01.06 Partner Billing",Vodafone Global,Vodafone Global,Vodafone Global,Vodafone Global,,,,,,,,,,,,No,No,No,No,"MaaC, App Direct","L2: Front-ends (UIs)
+L2: Party Account & Information Management
+L2: Party Charging
+",,"26/07/2023: AML REFRESH - updated as per session input
+8.06.2021 - Added as part of EQX VBU Transformation",,7/26/2023
+Master Customer Data Hub,Master Customer Data Hub,Enterprise Overlay,AG-204,Customers over 50 subscribers are to be shared to the group level Customer hub,Deleted,BI,No,Enterprise,03.11 Customer Profile Management,,Vodafone Global,Vodafone Global,Vodafone Global,Vodafone Global,,,,,,,,,,,,,,,,,L2: Party Account & Information Management,,"12/09/2023: AML REFRESH - flagged as ""Deleted"", as per session input",,9/12/2023
+MasterClaw,Anritsu MasterClaw / Quest Server,,AI-229,"Cell site location data feed (from the network)
+Update 26/07/2023 Brian O'Reilly: ""We do currently use the Masterclaw feed for hourly reporting on Wangiri through reporting that the D&A team set up for us""",Network Application,E,No,,11.06 Resource Inventory,,TBD,To Be Defined,TBD,To Be Defined,,,,eamonn.aspell@vodafone.com,Yes,No,Yes,No,No,No,Yes,No,No,No,No,"Net Scout, NetScout",L2: Resource Inventory & Pool Management,,"26/07/2023: AML REFRESH - updated as per session input
+25.01.2017 Uday, Brendan, Noel G.: Updated description and renamed to MasterClaw",,7/26/2023
+Mavenir,Mavenir,,AI-123,Not a system - see comment,Deleted,N/A,No,,,,Mavenir,Mavenir,Mavenir,Mavenir,,,,,,,,,,,,,,,,,,,"Gareth: This is a vendor and not a system, they provide the Message Routers, SMPP GW  and the Diameter Edge Agent applications in the core , the only system EQX could possibly interface to is the SMPP GW but this is pending the outcome of the Notification Enabler conversations",,
+mCare API Layer,mCare App,mcare,AI-126,Application running the customers smart phone to provide visibilty of there services and accounts This is a layer to support the legacy mCare app and is hosted by the MyVodafone portal system,Deleted,D,No,,05.11 Online Self Care,,Vodafone IT,Vodafone IT,Vodafone IT,Vodafone IT,,,,,,,,,,,,,,,,,L2: Party Account & Information Management,,"26/07/2023: AML REFRESH - flagged as deleted as per session input
+30/05/2016 Colin: Changed application AI-126 from ""mCare App"" to ""mCare API Layer""",,7/26/2023
+mCare Mobile Application,mCare Mobile Application,mcare,AI-358,Vodafone mobile application. This will provide a frame to launch Portal pages in a mobile application,Deleted,BA,Yes,,05.11 Online Self Care,,Vodafone IT,Vodafone IT,Vodafone IT,Vodafone IT,,,,,,,,,,,,,,,,,L2: Party Account & Information Management,,"26/07/2023: AML REFRESH - flagged as deleted as per session input
+23.08.2016 Satish, Colin, Sven: Added to fix specific integration source for Portal",,7/26/2023
+MCCM,Multi Channel Campaign Management,MCCM,AI-020,"The system used to manage Campaigns, Next Best Activities, Deal Negogiator (Best Plan), Coupons, and Retention status",New business systems,BA,Yes,,02.10 Multi-Channel Campaign Management,,Amdocs,Amdocs,Amdocs,Amdocs,,,,,Yes,No,Yes,No,No,No,No,No,No,No,No,,L2: Always on Marketing,,"13/09/2023: AML REFRESH - updated as per session input
+09/02/2022: Barry Tighe - Changed Application SI & Vendor from IBM MCCM to Amdocs and Application Classification from A to BA
+23.08.2016 Sven: Added main application as MCCM
+Identified in Solution Overview v25 (Baseline)",,9/13/2023
+MCCM DataMart,MCCM DataMart,MCCM,AI-297,specific Oracle based DataMart that IBM-MCCM will design & build to hold the ‘flattened’ customer profile data required for fast data retrieval by MCCM. IBM-MCCM will also design the feeds required to populate the DataMart but the current expectation is that the EQX ETL work stream will actually deliver the feeds.,New business systems,A,Yes,,02.10 Multi-Channel Campaign Management,,IBM MCCM,IBM MCCM,IBM MCCM,IBM MCCM,,,,,Yes,No,Yes,No,No,No,No,No,No,No,No,,L2: Always on Marketing,,"13/09/2023: AML REFRESH - updated as per session input
+23.08.2016 Sven: Added main application as MCCM",,9/13/2023
+MCCM Silverpop,MCCM Silverpop,MCCM,AE-277,Marketing campaign notification system (part of the MCCM domain),New business systems,A,Yes,,02.10 Multi-Channel Campaign Management,,IBM MCCM,Silverpop,Silverpop,Silverpop,,,IT Ops,joey.phelan@vodafone.com,No,No,No,Yes,No,No,Yes,No,Yes,No,Yes,Silverpop,L2: Always on Marketing,,"31/07/2023: AML REFRESH - updated as per session input
+23.08.2016 Sven: Added main application as MCCM. Renamed application to MCCM Silverpop",,7/31/2023
+MCO,Mass Change Orchestrator,,AI-313,"Tool to define mass change processes, e.g. PAYG preactivation",New Amdocs BSS/OSS,A,Yes,,"03.01 Customer Contact Management
+03.03 Customer Service Management
+03.11 Customer Profile Management
+03.12 Customer Order Capture & Validation
+03.19 Operational CRM","03.01 Customer Contact Management
+03.03 Customer Service Management
+03.11 Customer Profile Management
+03.12 Customer Order Capture & Validation
+03.19 Operational CRM",Amdocs,Amdocs,Amdocs,Amdocs,,,,,No,No,No,No,No,No,No,No,No,No,No,,"L1: Party
+COBRA: 03.03 Customer Service Management
+L1: Party
+L2: Party Order Creation and Validation
+L2: Party Account & Information Management",,13/09/2023: AML REFRESH - updated as per session input,,9/13/2023
+MEC,Amdocs Master Enterprise Catalog,,AI-009,"This is an application that is used to define the product structure including all technical aspects needed for ordering, billing and rating for a product. The definitionsa are created in MEC and are distributed to other system such as ordering to ensure a consistant product view accross all systems.",New Amdocs BSS/OSS,A,Yes,,"03.09 Product Information Management
+11.02 Service Catalogue & Inventory","03.09 Product Information Management
+11.02 Service Catalogue & Inventory",Amdocs Core,Amdocs Core Delivery,Amdocs Core,Amdocs Core Delivery,,,,,,,,,,,,No,Yes,No,Yes,,"L2: Unified Product Catalogue
+L2: Service Inventory Management (+) Service Lifecycle Management",,"26/07/2023: AML REFRESH - updated as per session input
+Identified in Solution Overview v25 (Baseline)",,7/26/2023
+Medallia,Medallia,,AG-328,"Medallia is a software-as-a-service platform to collect, report and act on customer feedback. The Medallia TNPS solution, coupled with the “One Methodology” for TNPS will provide local markets with an enhanced approach to measuring and using TNPS as a driving force within the operation – allowing access to real-time TNPS data for closed-loop action to every level of the organisation. TNPS ‘One Methodology’ is a standard measurement approach for this key metric in all channels and all markets across Vodafone ",Legacy (Retained),BI,Yes,,05.14 User Feedback,,Vodafone Global,Vodafone Global,Vodafone Global,Vodafone Global,,,,,Yes,,,,,,Yes,No,No,No,No,,L2: User Feedback,,"26/07/2023: AML REFRESH - updated as per session input
+09.11.2016 Sven: Updated description as per CR096 blueprint
+22/05/2016 Amnon: Added according to Tamir's Legacy list",,7/26/2023
+MediaRoom,MediaRoom,,AI-211,IPTV activation,OSS Application,BI,Yes,,12.02 Resource Order Management,,Vodafone Networks,Vodafone Networks,Ericsson,Ericsson,,,,,Yes,No,No,Yes,Yes,No,Yes,No,No,No,Yes,,L2: Resource Lifecycle Management,,"26/07/2023: AML REFRESH - updated as per session input
+Brendan 14/7: IPTV platform. Accenture were the SI for legacy IPTV integration",,7/26/2023
+MediationZone,Digital Route - Mediation Zone,,AI-124,"This application gets usage events from various source (e.g. Networks, CCS, DCH etc) and enriches and distributes these to the consuming systems.",Legacy (Retained),BA,Yes,,01.10 Mediation,,Accenture MZ,Accenture MediationZone,Digital Route,Digital Route,,,,,Yes,Yes,Yes,Yes,No,No,Yes,Yes,Yes,No,Yes,MZ,COBRA: 01.10 Mediation,,"26/07/2023: AML REFRESH - updated as per session input
+04.10.2016 Bredan: Update Application Vendor
+Identified in Solution Overview v25 (Baseline)",,7/26/2023
+MEH,Master Event Handler,,AI-364,"PAYG solution component supports event triggering based on business rules decision logic, recharge flow and consumption as well as prepaid repository
+HIGHLIGHTS
+• Capability to handle different types of events:
+  - real-time events triggered by other systems
+  - batch-file events processing
+  - support for recurrence of events
+• Reports’ generation
+• Prepaid repository
+• Configurable rules engine for event eligibility validation
+• Storage of relevant business keys and event execution history enabling auditing and tracing capabilities
+• Error Handling",New business systems,A,Yes,PAYG,,,Celfocus MEH,Celfocus MEH,Celfocus MEH,Celfocus MEH,,,,,No,No,No,yes,No,No,Yes,No,Yes,No,Yes,,,,"26/07/2023: AML REFRESH - updated as per session input
+22.05.2017 Sven: Added new system as part of PAYG solution",,7/26/2023
+MFT,Oracle Managed File Transfer,,AI-223,Generic framework for handling file transfers,New Amdocs BSS/OSS,A,Yes,,07.09 Managed File Transfer,,Amdocs,Amdocs,Amdocs,Amdocs,,,,,,,,,,,,No,No,No,No,,COBRA: 07.09 Managed File Transfer,,"26/07/2023: AML REFRESH - updated as per session input
+in Solution outline, but in Amdocs' scope? Not in vendorlist",,7/26/2023
+Micro Strategy,Micro Strategy,,AI-242,System used by the business to create reports from the DWH,Legacy (Retained),E,No,,02.01 Reporting,,Avnet,Avnet - Client Solutions,MicroStrategy,MicroStrategy,,,,,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,No,Yes,,L1: Data Analytics & Machine Learning,,26/07/2023: AML REFRESH - updated as per session input,,7/26/2023
+MJ Ward,WARD Collection agency,,AE-271,3rd party agencies then who we send the detail of customers eg 6 weeks or so after they have terminated,Deleted,C,No,,01.03 Payments & Collections,,MJ Ward,MJ Ward,MJ Ward,MJ Ward,,,,,,,,,,,,,,,,,L2: Payment Management,,"12/09/2023: AML REFRESH - flagged as ""Deleted"", as per session input
+Input QS session from Colette Alcock 30-Jun-15",,9/12/2023
+MML,Master Migration List,,AI-038,Master migration list used during migration to control aspects of dual running etc. The customers migration status will be recorded in this list and will be then used during parralell running to direct requests and actions to the correct system (Gemini or Unify),Dual Run,A,Yes,,15.01 Domain Management & Automation,,Amdocs,Amdocs,Amdocs,Amdocs,,,,,,,,,,,,No,Yes,No,Yes,,COBRA: 15.01 Domain Management & Automation,,"26/07/2023: AML REFRESH - updated as per session input
+01.11.2016 Colin: Changed domain to dual run
+Identified in Solution Overview v25 (Baseline)
+Not in vendorlist",,7/26/2023
+MMSC,Multi Media Service Centre,,AI-039,Network component to provide customers the ability to send an MMS,Network Application,BI,Yes,,12.02 Resource Order Management,,Nokia,Nokia,Nokia,Nokia,,,,,Yes,No,Yes,No,Yes,No,Yes,No,No,No,No,,L2: Resource Lifecycle Management,,"26/07/2023: AML REFRESH - updated as per session input
+23.08.2016 Satish, Colin, Sven: Changed application categorization from C to BI
+Identified in Solution Overview v25 (Baseline)",,7/26/2023
+MNP DB,Mobile Porting Database,,AE-383,Mobile Porting Database HUB,External,C,Yes,,04.25 Number Portability,,Ward,Ward,Ward,Ward,,,,,No,No,No,Yes,No,No,Yes,No,Yes,No,Yes,,L2: Resource Inventory & Pool Management,,"26/07/2023: AML REFRESH - updated as per session input
+12.03.2020 Added as part of ITR-1547",,7/26/2023
+Movex BF,Movex BF,,AI-190,Legacy Billing (enterprise ECS & CWW),Deleted,D,No,Enterprise,01.01 Bill Formatting,,Movex,Movex,Movex,Movex,,,,,,,,,,,,,,,,,L2: Bill Formatting and Distribution,,26/07/2023: AML REFRESH - flagged as deleted based on session input,,7/26/2023
+Movex Bill Calculation,Movex Bill Calculation,,AI-129,Legacy Billing (enterprise ECS & CWW),Deleted,D,No,Enterprise,01.02 Billing Calculation,,Movex,Movex,Movex,Movex,,,,,,,,,,,,,,,,,L2: Bill Calculation,,"26/07/2023: AML REFRESH - flagged as deleted based on session input
+Identified in Solution Overview v25 (Baseline)",,7/26/2023
+MSC,Mobile Switching Centre,,AI-040,Netwwork component for switching voice calls in the mobile network,Network Application,E,No,,12.02 Resource Order Management,,N/A,Not Applicable,N/A,Not Applicable,,,,,,,,,,,,,,,,,L2: Resource Lifecycle Management,,12/09/2023: AML REFRESH - updated as per session input,,9/12/2023
+MSL,Mobile Subscriber Location,,AI-349,,Network Application,C,Yes,,11.06 Resource Inventory,,Vodafone Networks,Vodafone Networks,Vodafone Networks,Vodafone Networks,,,,,,,,,,,,No,No,No,No,,L2: Resource Inventory & Pool Management,,26/07/2023: AML REFRESH - updated as per session input,,7/26/2023
+mTAS,multi-media Telephony Application Server,,AI-130,OSS Application used to provision services into the HSS for Multimedia applications,Network Application,BI,Yes,,12.02 Resource Order Management,,Ericsson,Ericsson,Ericsson,Ericsson,,,,,,,,,,,,,,,,,L2: Resource Lifecycle Management,,"12/09/2023: AML REFRESH - updated as per session input
+23.08.2016 Satish, Colin, Sven: Changed application categorization from C to BI",,9/12/2023
+myVodafone,Legacy online SelfCare,,AI-253,Legacy online SelfCare,Legacy (Retired),D,No,,"05.03 eSales
+05.04 eBill Presentment & Analysis
+05.10 Portal Framework / WEM (Web Experience Management)
+05.11 Online Self Care
+05.12 Online Targeting","05.03 eSales
+05.04 eBill Presentment & Analysis
+05.10 Portal Framework / WEM (Web Experience Management)
+05.11 Online Self Care
+05.12 Online Targeting",IBM ADM,IBM ADM,IBM ADM,IBM ADM,,,,,,,,,,,,,,,,,"L2: Front-ends (UIs)
+L2: Bill Format and Distribution
+L2: Personalization of content
+L2: Party Account & Information Management
+L2: Always on Marketing",,"13/09/2023: AML REFRESH - Leaving ""As-Is"" for now - due to be D'Commd shortly",,9/13/2023
+NAV,NAV,NAV,AE-417,NAV is a handler for VTV Set Top Box boot requests; these requests are passed to the Virtualisation Layer which manages the interaction with Radius and FSL and passes back a boot response to the Set Top Box.,Network Application,A,Yes,,,,WIT,WIT,WIT,WIT,,,,,,,,,,,,,,,,,,,"12/09/2023: AML REFRESH - updated as per session input
+09.02.2022 - Ref: Gareth Gilhooly - Added as part of VTV program",,9/12/2023
+NCBI,National Council for the Blind,,AE-305,,External,Bi,Yes,,01.01 Bill Formatting,,NCBI,National Council for the Blind,NCBI,National Council for the Blind,,,,,,,,,,,,,,,,,L2: Bill Formatting and Distribution,,12/09/2023: AML REFRESH - updated as per session input,,9/12/2023
+NDD,National Directory Database,,AE-224,National Directory Database (external application),Legacy (Retained),C,Yes,,03.11 Customer Profile Management,,TBD,To Be Defined,TBD,To Be Defined,,,,,,,,,,,,No,No,No,No,,L2: Party Account & Information Management,,27/07/2023: AML REFRESH - updated as per session input,,7/27/2023
+network addons for mobile trafic mng,network addons for mobile trafic mng,,AI-131,Duplicate of AI-195 Optenet,Deleted,N/A,No,,,,N/A,Not Applicable,N/A,Not Applicable,,,,,,,,,,,,,,,,,,,,,
+Network Elements,Mobile Network Elements,,AI-128,Should be replaced by separate line items,Deleted,BI,No,,03.13 Customer Order Fulfilment Coordination,,Vodafone Networks,Vodafone Networks,Vodafone Networks,Vodafone Networks,,,,,,,,,,,,,,,,,L2: Party Order Orchestration,,"01.11.2016 Colin, Sven: Deleted as placeholder already overriden by detailed network elment applications",,11/1/2016
+NGIN,Legacy enterprise telephony app server (to be superseded for Broadsoft),,AI-252,Legacy enterprise telephony app server (to be superseded for Broadsoft),Deleted,D,No,Enterprise,06.08 Multi Media Contact Centre Framework,,Vodafone,Vodafone,Vodafone,Vodafone,,,,,,,,,,,,,,,,,L2: Contact Centre Framework,,"27/07/2023: AML REFRESH - flagged as Deleted, as per session input",,7/27/2023
+NGIN V2,Atos NGIN Version 2.,NGIN V2,AI-399,"Atos NGIN (Next Generation Intelligent Network) is a new instance of the NGIN platform which will host subscriptions for products such as Mobile & Fixed VPN services, OneNetExpress & OneNet Lite (aka Vodafone Office Number)",New business systems,A,Yes,,,,Atos,Atos,Atos,Atos,,,,,No,No,No,No,No,No,No,No,No,No,No,,,,"31/07/2023: AML REFRESH - updated as per session input & JohnP input
+30.08.2021 - Added as part of VBU PI4",,7/31/2023
+NGPD,National Porting DB - Geo,,AI-307,National Porting DB (NPD) for Fixed numbers,Deleted,C,No,,04.25 Number Portability,,Accuris,Accuris,Accuris,Accuris,,,,,,,,,,,,,,,,,L2: Resource Inventory & Pool Management,,,,
+NIFI,NIFI,NIFI,AI-418,Originally used to automate the data flow between data mart and Pega - has been expanded to include other data movement applications.,,A,Yes,,,,IBM,IBM,,,,,,,No,No,No,No,No, , ,No,No,No,No,,,,"27/07/2023: AML REFRESH - updated as per session input
+10.08.2022 - Added as an application to enable OTA IDEMIA interfaces to be added",,7/27/2023
+NIKIRA - FMS,NIKIRA - FMS,,AI-132,Fraud management system for monitoring unusual usage patterns,Deleted,BI,No,,04.14 Fraud Management,,Subex,Subex,Subex,Subex,,,,,,,,,,,,,,,,,L2: Fraud Management,,"27/07/2023: AML REFRESH - flagged as Deleted, as per session input",,7/27/2023
+NIM,Nice Interaction Management,Nice,AI-280,"This application is a call recording platform used to capture a voice recording from the customer - typically used to capture consent from the customer. This applicaction is not part of the original scope. The NIM platform is launched via URL.  The application runs as a runtime client (windows/activex based) and requires a the client to be installed on the desktop.  Authentication is based on VF SSO, so users manually input their Vodafone account details.  For recoding messages and their identification, NICE receives the CTI data from Genesys itself. Within the CTI data there is a ConnID which links back to the call id within Genesy. There is a 20 min delay for the CTI data to be fed into NIM for each call. Agents do not have access to NIM.  The tool is predominantly used by Team Leaders and Quality and Training teams. It is used to review recordings of customer calls for coaching and quality purposes. 
+",Deleted,C,No,,06.08 Multi Media Contact Centre Framework,,Nice,Nice,Nice,Nice,,,,,,,,,,,,,,,,,L2: Contact Centre Framework,,"27/07/2023: AML REFRESH - flagged as Deleted, as per session input
+07.11.2016 Emma Keenan (VFIE): Updated application description
+14.10.2016 Paul Mahon: Updated name, description and application (SI) vendor and application class",,7/27/2023
+Notification Enabler,Notification Enabler,,AG-133,System to transport messages to a customer over different delivery mechanisms,Deleted,C,No,,03.01 Customer Contact Management,,Vodafone Global - NE,Vodafone Global - NE,Vodafone Global - NE,Vodafone Global - NE,,,,,,,,,,,,,,,,,L1: Party,,"12/09/2023: AML REFRESH - flagged as ""Deleted"", as per session input - ""Urban Airship used for Push from PEGA via APIX""",,9/12/2023
+NOW PLUS LANDING SERVER,NOW PLUS LANDING SERVER,,AI-440,IOT E2E billing feeds come in to this server,OSS Application,BI,Yes,,,,,,,,,,,,,,,,,,,No,No,No,No,,,,"26/07/2023: AML REFRESH - added as new app based on session input - ""DaveT to look into discussion this with Anne Carroll - Should be migrating anything over to the ""File Landing Server"" (FLS)""",,7/26/2023
+NPD,National Porting DB - Mobile,,AE-281,National Porting DB (NPD) for Mobile numbers,Legacy (Retained),E,No,,04.25 Number Portability,,WARD,WARD,WARD,WARD,,,,,,,,,,,,No,No,No,No,,L2: Resource Inventory & Pool Management,,27/07/2023: AML REFRESH - updated as per session input,,7/27/2023
+NPT,Network Profile Tool,,AI-081,"This tool is used to look at and modify network settings - it is part of the Convergent Tools Program
+2 different versions/views of NPT (Mobile, Fixed/TV) are available - i.e. different landing screens depending on which URL is used to access it",Legacy (Retained),BA,Yes,,"03.03 Customer Service Management
+05.21 Service Assurance","03.03 Customer Service Management
+05.21 Service Assurance",IBM,IBM,IBM,IBM,,,IT Ops,joey.phelan@vodafone.com,Yes,No,No,No,No,No,Yes,No,No,No,No,,"COBRA: 03.03 Customer Service Management
+COBRA: 05.21 Service Assurance
+",,"27/07/2023: AML REFRESH - updated as per session input
+22/05/2016: Amnon - Changed from C to BA
+09/02/2022: Barry Tighe - Changed Application SI & Application Vendor from ERGO/iSite to IBM",,7/27/2023
+NRM,Legacy agent commissioning system,,AI-258,Legacy agent commissioning system,Legacy (Retired),D,No,,01.06 Partner Billing,,IBM ADM,IBM ADM,IBM ADM,IBM ADM,,,,,No,No,No,No,No, , ,No,No,No,No,New Reward Model,L1: Party Charging & Revenue Share and Settlement,,"27/07/2023: AML REFRESH - updated as per session input
+Brendan 14/7: Legacy Commissioning Application",,27-Jul
+NRTRD,Near Real Time Roaming Data Exchange,,AI-246,Fraud management system for roaming,Legacy (Retained),E,No,,04.14 Fraud Management,,IBM ADM,IBM ADM,Bassett,Bassett,,,,,No,No,No,No,No, , ,No,No,No,No,,L2: Fraud Management,,27/07/2023: AML REFRESH - updated as per session input,,27-Jul
+OAG,Oracle Access Gateway,,AI-196,"Strategic B2B gateway
+UPDATE 27/07/203: ""needs to be updated as it's very EOL - possible alternative solutions via Apache/HAProxy on R2 proxy as per DaveT & NoelG""",Legacy (Retained),BI,Yes,,03.13 Customer Order Fulfilment Coordination,,IBM ADM,IBM ADM,IBM ADM,IBM ADM,,,,debasis.panda1@vodafone.com,No,No,No,Yes,No,No,Yes,No,Yes,No,Yes,,L2: Party Order Orchestration,,27/07/2023: AML REFRESH - updated as per session input,,7/27/2023
+OB10,OB10,,AE-134,"Electronic bill data reformatting for Enterprise customers
+",Deleted,BA,No,Enterprise,01.01 Bill Formatting,,Tungsten,Tungsten,Tungsten,Tungsten,,,,,,,,,,,,,,,,,L2: Bill Formatting and Distribution,,"27/07/2023: AML REFRESH - flagged as Deleted, as per session input - no longer used from Aug/Sept 2023
+Identified in Solution Overview v25 (Baseline)
+Julie 14/7: it's an eInvoicing solution. As a I understand it they (Tungsten, OB10 company) format the bill/invoice data into a format that is automatically ingested into companies internal financial system. allows the recipient company do their finances in more streamlined fashion (and no manual data entry). so from EQX we will provide Tungsten with bill/invoice data & they will ""OB10"" it for our relevant corporate customers. VGE (vodafone global enterprise) and CSA (Corporate Spend Analytics) will also be in that space for Enterprise",,7/27/2023
+OCS,Outgoing Calls System,,AI-334,outbound calling application part of the Genesys suite ,Legacy (Retained),C,Yes,,03.03 Customer Service Management,,Eloyalty,eLoyalty,Eloyalty,eLoyalty,,,,,,,,,,,,No,No,No,No,,COBRA: 03.03 Customer Service Management,,27/07/2023: AML REFRESH - updated as per session input,,7/27/2023
+ODI,ETL data Extract,Oracle Data Integrator,AI-187,ETL tool used in conjunction with Golden Gate to distribute BSS data to BI and other systems,New business systems,A,Yes,,02 Business Intelligence,,Amdocs,Amdocs,Oracle,Oracle,,,,Amdocs (Uday),,,,,,,,No,No,No,No,,L1: Data Analytics & Machine Learning,,"27/07/2023: AML REFRESH - updated as per session input
+04.10.2016 Bredan: Update Application SI Vendor",,7/27/2023
+OE/MPPAE,Legacy master product catalogue,,AI-255,Legacy master product catalogue,Legacy (Retired),D,No,,"03.09 Product Information Management
+11.02 Service Catalogue & Inventory","03.09 Product Information Management
+11.02 Service Catalogue & Inventory",IBM ADM,IBM ADM,IBM ADM,IBM ADM,,,,,,,,,,,,,,,,,"L2: Unified Product Catalogue
+L2: Service Inventory Management (+) Service Lifecycle Management",,"27/07/2023: AML REFRESH - Due for Decomm
+Brendan 14/7: Legacy Product Catalogue Application",,7/27/2023
+OFCA,Amdocs Offline Charging Adaptor,,AI-011,This module provides offline convergent charging - similar functionality to the Acquisition and Formatting (A&F) module of the Amdocs billing system and will replace A&F.,New Amdocs BSS/OSS,A,Yes,,01.02 Billing Calculation,,Amdocs Core,Amdocs Core Delivery,Amdocs Core,Amdocs Core Delivery,,,,,,,,Yes,,,Yes,Yes,Yes,No,Yes,,L2: Bill Calculation,,"27/07/2023: AML REFRESH - updated as per session input
+Identified in Solution Overview v25 (Baseline)",,7/27/2023
+OLM,Online Mediation,OLM,AI-374,A network node which writes CDRs based on diameter requests. (Same functionality as EMM but these systems differ in how old they are).,Legacy (Retired),C,Yes,,01.10 Mediation,,Vodafone Networks,Vodafone Networks,Ericcson,Ericsson,,,,,,,,,,,,,,,,,COBRA: 01.10 Mediation,,10.10.2019 JD: Added as per TDA agreement to document existing interfaces with John P.,,10/10/2019
+OLO GNP inbox,OLO GNP inbox,,AI-308,Interaction between operators for geo-porting is by xls over email. This entry represents a mail target for each OLO,Deleted,BI,No,,04.25 Number Portability,,Vodafone IT,Vodafone IT,Vodafone IT,Vodafone IT,,,,,,,,,,,,,,,,,L2: Resource Inventory & Pool Management,,"27/07/2023: AML REFRESH - flagged as deleted, as per session input",,7/27/2023
+OLO MNP,OLO MNP,,AI-316,Interaction of MNP/OSM with other mobile operators for porting,Deleted,E,No,,04.25 Number Portability,,IBM ADM,IBM ADM,Vodafone IT,Vodafone IT,,,,,,,,,,,,,,,,,L2: Resource Inventory & Pool Management,,"27/07/2023: AML REFRESH - flagged as deleted, as per session input
+04.10.2016 Bredan: Update Application SI Vendor",,7/27/2023
+OMi/Ops Bridge,OMi/Ops Bridge,,AI-135,Part of HP Openview suite,Deleted,E,No,,15.03 QA Automation,,Perform IT,Perform IT,HP,HP,,,,,,,,,,,,,,,,,COBRA: 15.03 QA Automation,,"27/07/2023: AML REFRESH - flagged as deleted, as per session input
+04.10.2016 Bredan: Update Application Vendor",,7/27/2023
+Ominix,Ominix,,AI-329,"Omnix system is used as a workflow tool for managing the access networks site roll-out program and the associated estate management for rent payments.  Database server will store information on site configurations, landlord details of sites leased for mobile network.",Deleted,E,No,,11.06 Resource Inventory,,TBD,To Be Defined,TBD,To Be Defined,,,,,,,,,,,,,,,,,L2: Resource Inventory & Pool Management,,"12/09/2023: AML REFRESH - flagged as ""Deleted"", as per session input
+22/05/2016 Amnon: Added according to Tamir's Legacy list",,9/12/2023
+Omniture Analytics,Omniture Analytics,,AI-136,Duplicate of AI-184 Web Analytics,Deleted,N/A,No,,,,Omniture Analytics ,Omniture Analytics ,Omniture Analytics ,Omniture Analytics ,,,,,,,,,,,,,,,,,,,,,
+Omnivend,Omnivend,,AE-225,Payment files,Deleted,C,No,,01.03 Payments & Collections,,Omnivend,Omnivend,Omnivend,Omnivend,,,,,,,,,,,,,,,,,L2: Payment Management,,"12/09/2023: AML REFRESH - flagged as ""Deleted"", as per session input",,9/12/2023
+OMS,Amdocs Order Management System,,AI-012,"This application is used for order negotiation, including providing eligability checks and compatability checks, aquiring resource (e.g, telephone numbers) and ensuring other business logic require for order such as call out for credit checks etc. It then breaks the order down into order actions to drive the fufilment process down to networks etc and notifies billing to start chargin for the service.",New Amdocs BSS/OSS,BA,Yes,,"03.12 Customer Order Capture & Validation
+03.13 Customer Order Fulfilment Coordination
+09.11 Retail Store UFE","03.12 Customer Order Capture & Validation
+03.13 Customer Order Fulfilment Coordination
+09.11 Retail Store UFE",Amdocs Core,Amdocs Core Delivery,Amdocs Core,Amdocs Core Delivery,,,,,Yes,No,Yes,Yes,No,yes,Yes,No,Yes,No,Yes,,"L2: Sales Basket
+L2: Party Order Orchestration
+COBRA: 09.11 Retail Store UFE",,"13/09/2023: AML REFRESH - updated as per session input
+Identified in Solution Overview v25 (Baseline)
+09/02/2022: Barry Tighe - Changed Application Classification from A to BA",,9/13/2023
+One4All,One4All Gift cards,,AE-137,National Irish Gift Card System,Deleted,C,No,,01.03 Payments & Collections,,One4All,One4All,One4All,One4All,,,,,,,,,,,,,,,,,L2: Payment Management,,"12/09/2023: AML REFRESH - flagged as ""Deleted"", as per session input",,9/12/2023
+Online Maps,Celvision Maps,,AI-191,Online Maps accessed from the Portal,Deleted,C,No,,05.15 Maps,,Cellvision,Cellvision,Cellvision,Cellvision,,,,,,,,,,,,,,,,,"12/09/2023: AML REFRESH - flagged as ""Deleted"", as per session input
+L2: Front-ends (UIs)",,,,9/12/2023
+OOS,OOS,,AI-139,Vodafone to provide description and confirmation regarding EQX scope,Deleted,D,No,,,,Pontis,Pontis,Pontis,Pontis,,,,,,,,,,,,,,,,,,,,,
+Optenet,Optenet,,AI-195,When this service is activated data traffic is directed via this platform where several security checks can be applied such as blocking access to inappropriate content and checks for Viruses etc.,Deleted,BI,No,,12.02 Resource Order Management,,Optenet,Optenet,Optenet,Optenet,,,,,,,,,,,,,,,,,L2: Resource Lifecycle Management,,"12/09/2023: AML REFRESH - flagged as ""Deleted"", as per session input - ""It’s an old Product name for Clean Pipe/Classic Secure Network.  It is currently being shutdown as we have a new SNC (Secure Network Converged) Service now from Infoblox. The target to have it fully shutdown is October. Emily Reilly is the PM and they are currently migrating and disconnecting subscribers from this Service. """,,9/12/2023
+Oracle Retail Back Office,Oracle Retail Back Office,,AI-243,This is part of the Oracle retail solution - there is one instance of this application per shop,New business systems,A,Yes,,09.03 Retail Store Back Office Management,,IBM Retail,IBM Retail,Oracle,Oracle,,,,,,,,,,,,No,No,No,No,,L2: Store Back Office Management,,"27/07/2023: AML REFRESH - updated as per session input
+04.10.2016 Brendan: Update Application Vendor",,7/27/2023
+Oracle Retail Central Office,Oracle Retail Central Office,,AI-244,This is part of the Oracle retail solution - there is one instance of this application for all shops,New business systems,A,Yes,,09.04 Retail Central Office Management,,IBM Retail,IBM Retail,Oracle,Oracle,,,,,,,,,,,,No,No,No,No,,L2: Central Office Management,,"27/07/2023: AML REFRESH - updated as per session input
+04.10.2016 Brendan: Update Application Vendor",,7/27/2023
+ORPOS,Electronic Point of Sales,,AI-099,The application in used in retail outlets for taking payment in the shop - it is the application that will also be in control of the cash draw.,New business systems,A,Yes,,09.01 ePOS,,IBM Retail,IBM Retail,Oracle,Oracle,,,,,Yes,,Yes,Yes,,,Yes,Yes,Yes,No,Yes,,L2: Retail Financial Control,,"27/07/2023: AML REFRESH - updated as per session input
+04.10.2016 Brendan: Update Application Vendor",,7/27/2023
+ORSIM,Store Inventory Management,,AI-165,This application provides visibility over the movement of stock to/from and between the physical stores. It also provides a logical provides a logical separation of stock held in the Fonua wharehouse to be able to separate for example stock allocated to the online channel,New business systems,A,Yes,,"09.01 ePOS
+09.02 Store Stock Inventory Management","09.01 ePOS
+09.02 Store Stock Inventory Management",IBM Retail,Oracle,Oracle,Oracle,,,,,yes,,Yes,Yes,,,Yes,No,Yes,No,Yes,,"L2: Retail Financial Control
+L2: Store Stock Inventory",,"27/07/2023: AML REFRESH - updated as per session input
+04.10.2016 Brendan: Update Application Vendor",,7/27/2023
+OSB,Oracle Service Bus,,AI-226,Equinox Integration bus,New business systems,A,Yes,,"07.01 EAI/ESB
+07.08 SOA Governance
+07.10 Service Gateway","07.01 EAI/ESB
+07.08 SOA Governance
+07.10 Service Gateway",Amdocs,Amdocs,Oracle,Oracle,,,,,Yes,,,Yes,,,Yes,No,Yes,No,Yes,,"L2: ESB
+COBRA: 07.08 SOA Governance
+L2: API Manager",,"27/07/2023: AML REFRESH - updated as per session input
+04.10.2016 Brendan: Update Application Vendor",,7/27/2023
+OSM,OSM,,AI-333,,Deleted,BI,No,,04.25 Number Portability,,IBM ADM,IBM ADM,Oracle,Oracle,,,,,,,,,,,,,,,,,L2: Resource Inventory & Pool Management,,"27/07/2023: AML REFRESH - Flagged as Deleted, as per session input
+04.10.2016 Bredan: Update Application SI Vendor and Application Vendor",,7/27/2023
+OSM/MNP,Mobile Number Portability,Oracle OSM,AI-125,"Application to handle incoming and outgoing port requests. Implemented on Oracle OSM
+Update 31/07: AML Refresh - ""PST Port Routing"" is a component of MNP. ""Porting Snap Shot"" has been deleted as an application as this capability is handled by this application. ",Legacy (Retained),BI,Yes,,04.25 Number Portability,,IBM ADM,IBM ADM,Oracle,Oracle,,,,,Yes,,,,,,Yes,No,No,No,No,"OSM, MNP DB",L2: Resource Inventory & Pool Management,,"31/07/2023: AML REFRESH - updated description to reference that ""Porting Snap Shot"" has been deleted as an application as this funcitonalioty is handeld by ""OSM/MNP""
+04.10.2016 Bredan: Update Application SI Vendor and Application Vendor",,7/31/2023
+OSS Monitoring Solutions,OSS Monitoring Solutions,,AI-140,Too generic - not an application,Deleted,N/A,No,,,,DanuTech,DanuTech,DanuTech,DanuTech,,,,,,,,,,,,,,,,,,,Brendan: This does not look like an application to be,,
+OTA,OTA IDEMIA,OTA,AE-419,,External,E,No,,,,IDEMIA,IDEMIA,IDEMIA,IDEMIA,,,,,,,,,,,,,,,,,,,"12/09/2023: AML REFRESH - updated as per session input - OTA solution for updating SIM cards and sending out emergency notifications if needed - project is underway at present - if access to SIM Card keys was leaked, this could be used to update the keys via Idemia UI
+10.08.2022 - Added via Noel Gilchrist for IDEMIA OTA Programme",,9/12/2023
+OTT,Over The Top,IPTV,AI-348,Application allowing IPTV channels to be viewed on a registered mobile device.,Legacy (Retained),BI,Yes,,05 Online,,Celfocus IPTV,Celfocus Internet Protocol Television,Vodafone IT,Vodafone IT,,,,,No,No,No,No,Yes,Yes,,,,,,,COBRA: 05.Online,,"13/09/2023: AML REFRESH - updated as per session input
+08.11.2016: Colin  - CR126 updates, elaboration on description",,9/13/2023
+Payments?,Payments?,,AI-141,Vodafone to provide description and confirmation regarding EQX scope,Deleted,D,No,,01.03 Payments & Collections,,Dataflex,Dataflex,Dataflex,Dataflex,,,,,,,,,,,,,,,,,L2: Payment Management,,"01.11.2016 Satish, Sven: Deleted as not valid EQX architecture application",,11/1/2016
+Paypoint,Paypoint,,AE-227,Payment files,Deleted,C,No,,01.03 Payments & Collections,,Paypoint,Paypoint,Paypoint,Paypoint,,,,,,,,,,,,,,,,,L2: Payment Management,,"28/07/2023: AML REFRESH - flagged as Deleted, as per session input",,7/28/2023
+Payroll System,Payroll System,,AI-249,Target system for Callidus to reward employees,Legacy (Retained),C,Yes,,10.02 HR Management,,Vodafone HR,SAP,SAP,SAP,,,,,Yes,Yes,,,,,Yes,No,No,No,No,,COBRA: 10.02 HR Management,,28/07/2023: AML REFRESH - updated as per session input,,7/28/2023
+PayZone (Giftcard),Vodafone gift card,,AE-105,Vodafone system for managing gift cards,Deleted,C,No,,01.03 Payments & Collections,,Payzone,Payzone,Payzone,Payzone,,,,,,,,,,,,,,,,,L2: Payment Management,,"28/07/2023: AML REFRESH - flagged as Deleted, as per session input",,7/28/2023
+PayZone (Invoice),PayZone (Invoice),,AE-293,,Deleted,C,No,,01.03 Payments & Collections,,Payzone,Payzone,Payzone,Payzone,,,,,,,,,,,,,,,,,L2: Payment Management,,"12/09/2023: AML REFRESH - flagged as ""Deleted"", as per session input - ""SAP EVO now used instead""",,9/12/2023
+Payzone (Voucher),Payzone ,,AE-142,Vodafone to provide description and confirmation regarding EQX scope,External,C,Yes,PAYG,01.09 Voucher Management,,Payzone,Payzone,Payzone,Payzone,,,,,,,,,,,,,,,,,L2: Voucher Management,,"12/09/2023: AML REFRESH - updated as per session input
+04.04.2017 Sven, Lior: Added Phase
+30/05/2016 Amnon: needed in shop during Dual Run",,9/12/2023
+PCI & PSP,PCI & PSP,,AE-143,PCI Compliant Payment service platform used for all credit and debit card transactions,Legacy (Retained),A,Yes,,01.03 Payments & Collections,,Vesta,VESTA,Vesta,VESTA,,,,,,,,,,,,,,,,,L2: Payment Management,,"28/07/2023: AML REFRESH - as per session input - duplicate of PSP Vesta
+Competitor of TLG and VESTA in PCI RFP",,7/28/2023
+PCRF,Policy and Charging Rules Function,PCRF,AI-041,"In the legacy VF NL context, the PCRF plays a crucial role in data capping, throttling, and bundle query. ",Network Application,C,Yes,,12.02 Resource Order Management,,Vodafone Networks,Vodafone Networks,Vodafone Networks,Vodafone Networks,,,Data Core Support,kevin.dowling@vodafone.com,Yes,No,Yes,Yes,No,No,Yes,No,No,No,Yes,,L2: Resource Lifecycle Management,,"31/07/2023: AML REFRESH - updated as per session input
+Identified in Solution Overview v25 (Baseline)
+Not in vendorlist",,7/31/2023
+PEGA,PEGA,PEGA,AI-370,Pega Always on Marketing  uses decision management and analytics to determine the next right action for every customer.,New business systems,A,Yes,PAYG,02.10 Multi-Channel Campaign Management,,TCS,Tata Consultancy Services,PEGA,PEGA,,,,joey.phelan@vodafone.com,No,No,No,Yes,No,No,Yes,No,Yes,No,Yes,,L2: Always on Marketing,,"31/07/2023: AML REFRESH - updated as per session input
+11.09.2018 JD: Added as part of PEGA new interfaces meeting with Marius.",,7/31/2023
+Pega DataMart,Pega DataMart,PEGA,AI-369,"AoM Datamart contains all the customer information required by the PEGA business logic to be executed. It is refreshed at different speeds (batch, near real time or real time).",New business systems,A,Yes,PAYG,02.10 Multi-Channel Campaign Management,,TCS,Tata Consultancy Services,PEGA,PEGA,,,,,Yes,No,Yes,Yes,No,No,Yes,No,Yes,No,Yes,,L2: Always on Marketing,,"13/09/2023: AML REFRESH - updated as per session input
+11.09.2018 JD: Added as part of PEGA new interfaces meeting with Marius.",,9/13/2023
+PG,Provisioning Gateway,,AI-194,"Provisioning Gateway used in the provisioning flows to several network elements such as HLR, HSS etc",Network Application,BI,Yes,,03.13 Customer Order Fulfilment Coordination,,Ericsson,Ericsson,Ericsson,Ericsson,,,,,,,,,,,,,,,,,L2: Party Order Orchestration,,12/09/2023: AML REFRESH - updated as per session input,,9/12/2023
+Phonovation,Phonovation Bulk SMS provider for Vodafone VBU,Phonovation,AE-402,Phonovation are a 3rd party company who have direct binds to the Vodafone SMSC and provide Bulk SMS products to Vodafone VBU customers via their platform.. They provide a Vodafone branded Portal for Vodafone Customers to use to send Bulk SMS's.,Legacy (Retained),BI,Yes,Enterprise,"05.03 eSales
+05.04 eBill Presentment & Analysis
+05.10 Portal Framework / WEM (Web Experience Management)
+05.11 Online Self Care
+05.12 Online Targeting","05.03 eSales
+05.04 eBill Presentment & Analysis
+05.10 Portal Framework / WEM (Web Experience Management)
+05.11 Online Self Care
+05.12 Online Targeting",Phonovation,Phonovation,Phonovation,Phonovation,,,,,,,,,,,,No,No,No,No,,"L2: Front-ends (UIs)
+L2: Bill Format and Distribution
+L2: Personalization of content
+L2: Party Account & Information Management
+L2: Always on Marketing",,"31/07/2023: AML REFRESH - updated as per session input
+8.06.2021 - Added as part of EQX VBU Transformation",,7/31/2023
+Pontis,Legacy voucher / points management,,AE-260,Legacy voucher / points management,Deleted,BA,No,PAYG,01.09 Voucher Management,,Pontis,Pontis,Amdocs,Amdocs,,,,,,,,,,,,,,,,,L2: Voucher Management,,"12/09/2023: AML REFRESH - flagged as ""Deleted"", as per session input
+04.04.2017 Lior, Sven: Added phase, changed application type to BA
+04.10.2016 Bredan: Update Application SI Vendor and Application Vendor
+Brendan 14/7: Legacy Voucher Mgmt Application",,9/12/2023
+Portal,Vodafone Portal,Adobe AEM,AI-138,Vodafone online portal (eShop.eCare),New business systems,BA,Yes,,"05.03 eSales
+05.04 eBill Presentment & Analysis
+05.10 Portal Framework / WEM (Web Experience Management)
+05.11 Online Self Care
+05.12 Online Targeting","05.03 eSales
+05.04 eBill Presentment & Analysis
+05.10 Portal Framework / WEM (Web Experience Management)
+05.11 Online Self Care
+05.12 Online Targeting",Celfocus Portal,Adobe,Adobe,Adobe,,,IT OPs,joey.phelan@vodafone.com,Yes,No,Yes,Yes,Yes,No,Yes,No,Yes,No,Yes,,"L2: Front-ends (UIs)
+L2: Bill Format and Distribution
+L2: Personalization of content
+L2: Party Account & Information Management
+L2: Always on Marketing",,"31/07/2023: AML REFRESH - updated as per session input
+28/06/2023: AML REFRESH - Updated Main Application from ""Adobe AEM & Oracle ATG"" to ""Adobe AEM"" as ""Oracle ATG"" has been retired
+04.10.2016 Bredan: Update Application SI Vendor and Application Vendor
+09/02/2022: Barry Tighe - Changed Application Classification from A to BA",,7/31/2023
+Porting snap shot,Porting snap shot,,AI-282,"List of all ported numbers in Ireland implemented in VF1/ Tibco
+31/07/2023 - Update: AML Refresh ""not an application, used by MNP; snapshot of the NPD kept and replicated daily; more a DB containing listing for every port that ever happened - i.e if a number has ever ported, it would be held here""",Deleted,BI,No,,03.13 Customer Order Fulfilment Coordination,,IBM ADM,IBM ADM,IBM ADM,IBM ADM,,,,,,,,,,,,,,,,,L2: Party Order Orchestration,,"31/07/2023: AML REFRESH - flagged as Deleted based on session input; OSM/MNP entry has been updated to reflect that ""Porting Snap Shot"" capability is now handled by that application",,7/31/2023
+PortingXS,Fixed Porting System,,AI-382,Fixed Porting System - National database for fixed numbers.  Run by PortingXS on behalf of Comreg,External,C,Yes,,04.25 Number Portability,,PortingXS,PortingXS,PortingXS,PortingXS,,,,,,,,,,,,,,,,,L2: Resource Inventory & Pool Management,,"31/07/2023: AML REFRESH - updated as per session input & JohnP input
+12.03.2020 Added as part of ITR-1547",,7/31/2023
+PostPoint,PostPoint,,AE-228,PostPoint is the Retail payment channel of An Post. ,Deleted,C,No,,01.03 Payments & Collections,,PostPoint,PostPoint,PostPoint,PostPoint,,,,,,,,,,,,,,,,,L2: Payment Management,,"02.11.2016 Alcock, Colette, Vodafone Ireland: Consolidated with An Post",,11/2/2016
+PowerCurve,PowerCurve (formally Transact),,AI-052,System used to carry out the credit assessment for new and existing customers when purchasing new services,New business systems,A,Yes,,"03.01 Customer Contact Management
+99.02 Credit Vetting","03.01 Customer Contact Management
+99.02 Credit Vetting",Experian,Experian,Experian,Experian,,,,"David.Pursun@vodafone.com, Joey Phelan",Yes,No,No,Yes,No,No,Yes,No,Yes,No,Yes,"Power Curve, Experian","L1: Party
+COBRA: 99.02 Credit Vetting
+",,"31/07/2023: AML REFRESH - updated as per session input
+23.08.2016 Satish, Colin, Sven: Changed application categorization from BA to A
+Identified in Solution Overview v25 (Baseline)",,7/31/2023
+Print Shop,Print Shop,,AE-146,This is the printshop used to print and send the paper bills - RR Donnelly,Legacy (Retained),BI,Yes,,01.01 Bill Formatting,,RR Donnelley,RR Donnelley,RR Donnelley,RR Donnelley,,,,,,,,,,,,No,No,No,No,,L2: Bill Formatting and Distribution,,"31/07/2023: AML REFRESH - updated as per session input
+13.09.2016 Sven: Changed Vendor name from RR Donelly to RR Donnelley as per Deborah Simpson <deborah.j.simpson@rrd.com>",,7/23/2023
+Proxy Servers,Proxy Servers,Proxy Servers,AI-447,"HAProxy & Apache HTTPD proxies
+Non-Prod Proxies (SPOCS: AidanB & DaveT) with IBM, built out by Uday & CF (not security compliant) - Nuno/Joy SPOC for Production Proxies (SPOCS: Nuno & Joey & DaveT). 
+All proxies, apart from R2 has been handed over to VOIS; EPRS proxy to be handed over to VOIS too (also used by PostMobile and others - i.e. not jsut EPRS) - Proxy Details to be added to this entry (pending)",Proxy Server,,Yes,,,,,,,,,,,,,,,,,yes,Yes,No,No,No,No,,,,"28/07/2023: AML REFRESH - Added as new application, as per session input",,7/28/2023
+PSP IVR,IVR provided by the PCI compliant Payment Service Provider to capture credit card details,,AE-315,,External,A,Yes,,01.03 Payments & Collections,,Vesta,Vesta,Vesta,Vesta,,,,,,,,,,,,,,,,,L2: Payment Management,,"12/09/2023: AML REFRESH - updated as per session input
+04.07.2016 - updated for new PSP IVR Vendor per confirmation from Vendor Management",,9/12/2023
+PSP Realex,PCI & PSP (Realex),,AE-216,Payment service platform used for all credit and debit card transactions,Deleted,D,No,,"01.03 Payments & Collections
+10.06 Payment Gateways","01.03 Payments & Collections
+10.06 Payment Gateways",Realex,Realex,Realex,Realex,,,,,,,,,,,,,,,,,"L2: Payment Management
+COBRA: 10.06 Payment Gateways",,"28/07/2023: AML REFRESH - flagged as Deleted, as per session input - no active interfaces (IF201.01 already flagged as deleted)
+02.03.2017 Colin, Sven: Aligned module long name
+Competitor of TLG and Realex in PCI RFP",,7/31/2023
+PSP Vesta,PCI & PSP (Vesta),,AE-144,"PCI Compliant Payment service platform used for all credit and debit card transactions
+Payment service used by IVR for top-ups via EPRS including recurring scheduled top ups",External,D,No,,01.03 Payments & Collections,,VESTA,VESTA,VESTA,VESTA,,,,,,,,,,,,,,,,,L2: Payment Management,,"12/09/2023: AML REFRESH - updated as per session input
+02.03.2017 Colin, Sven: Aligned module long name
+Competitor of TLG and Realex in PCI RFP",,9/12/2023
+PTSB,Permanent Trustee Savings Bank,,AE-205,One of the banks used by VFEI for handling Payments,Interface/Service,C,Yes,,01.03 Payments & Collections,,PTSB,Permanent Trustee Savings Bank,PTSB,Permanent Trustee Savings Bank,,,,,,,,,,,,,,,,,L2: Payment Management,,12/09/2023: AML REFRESH - updated as per session input,,9/12/2023
+PTSB payments,Payment files from Permanent Trustee Savings Bank,,AI-148,,Deleted,N/A,No,,01.03 Payments & Collections,,PTSB,Permanent Trustee Savings Bank,PTSB,Permanent Trustee Savings Bank,,,,,,,,,,,,,,,,,L2: Payment Management,,Identified in Solution Overview v25 (Baseline),,
+Q&M,Q&M,,AI-149,Generic term (Gareth),Deleted,,No,,,,Q&M,Q&M,Q&M,Q&M,,,,,,,,,,,,,,,,,,,,,
+QAS,Quick Address Validation,PowerCurve,AI-150,Address validation service from Experian (original from QAS Ltd),Deleted,E,No,,,,Experian,Experian,Experian,Experian,,,,,,,,,,,,,,,,,,,not in scope,,
+Qualtrics,Qualtrics,,AI-351,Web Survey tool for NPS. Implemented on Tealium,Deleted,A,Yes,,05.14 User Feedback,,Vodafone IT,Vodafone IT,Vodafone IT,Vodafone IT,,,,,,,,,,,,,,,,,L2: User Feedback,,"28/07/2023: AML REFRESH - flagged as Deleted, as per session input",,7/31/2023
+R&R,Recycling and Repatriation system,,AI-256,Recycling and Repatriation system,Legacy (Retired),D,No,,11.06 Resource Inventory,,IBM ADM,IBM ADM,IBM ADM,IBM ADM,,,,,,,,,,,,,,,,,L2: Resource Inventory & Pool Management,,Brendan 14/7: Legacy Recycle & Repatriation Application,,
+Radius,Radius,,AI-127,Radius (Radius Server. Serves BB+TV products) - In VFIE Radius server for AAA is supported by a database (SISDB) and webservice layer (SIS ADM) maintained by Intersys. Intersys will have a new process to extract event records from SysDB to feed to Mediation Zone,OSS Application,BI,Yes,,12.02 Resource Order Management,,Intersys,Intersys,Cisco,Cisco,,,,,No,No,No,Yes,No,No,Yes,No,No,No,Yes,SISADM,L2: Resource Lifecycle Management,,"31/07/2023: AML REFRESH - added SISADM to AKA field and upadted new AML REFRESH cols
+03.05.2018 Colin, Vivek, Sven: Elaborated description and merged from SISADM, updated Application SI
+23.08.2016 Satish, Colin ,Sven: CR104 for CDR extracts changed application category from C to BI",,7/31/2023
+Radius/ SISDB,Radius/ SISDB,,AI-295,fixed broadband data CDR processing,Deleted,C,No,,12.02 Resource Order Management,,Intersys,Intersys,Intersys,Intersys,,,,,,,,,,,,,,,,,L2: Resource Lifecycle Management,,02/08/2016 Deleted as a duplicate of Radius AI-127,,8/2/2016
+RAID8,RAID8,,AG-288," This is a VF Group application, used by Revenue Assurance to determine if calls are getting rated as per prices stated on www.Vodafone.ie",Legacy (Retained),C,Yes,,01.12 Revenue Assurance,,Mobileum,#N/A,Mobileum,,,,,,,,,,,,,,,,,"Raid8, F&MA, WeDo, FMS, MAF",L2: Payment Management,,"13/07/2023: AML REFRESH - Updated name from ""WeDo"" to ""Raid8""
+27/06/2023: - Added Alternate Names ""RAID8"", ""F&MA""
+- Updated SI & AV name to ""Mobileum""",,7/13/2023
+RAS,Revenue Accounting System ,,AI-230,,Legacy (Retired),E,No,,01.03 Payments & Collections,,Vodafone BI,Vodafone BI,Vodafone BI,Vodafone BI,,,,,,,,,,,,,,,,,L2: Payment Management,,,,
+RDA,RDA,,AI-330,system and the hosted application build a comprehensive solution for policy based deployments and management of enterprise IT assets by dynamically collecting  hardware and software information from every device in the extended enterprise.,Deleted,E,No,,11.08 Tactical Planning,,TBD,To Be Defined,TBD,To Be Defined,,,,,,,,,,,,,,,,,L2: Resource Lifecycle Management,,"31/07/2023: AML REFRESH - flagged as Deleted, as per session input
+22/05/2016 Amnon: Added according to Tamir's Legacy list",,7/31/2023
+Realex,Realex,,AI-201,Duplicate,Deleted,N/A,No,,01.03 Payments & Collections,,Realex,Realex,Realex,Realex,,,,,,,,,,,,,,,,,L2: Payment Management,,Identified in Solution Overview v25 (Baseline),,
+Remedy,Remedy,,AI-043,"System for network problem management (tickets)
+31/07/2023: AML REFRESH UPDATE - Only used by Networks as IT has moved over to Group Remedy. All infra is EOL and due for D'comm",Network Application,BI,Yes,,"03.03 Customer Service Management
+13.09 Fault Management","03.03 Customer Service Management
+13.09 Fault Management",BMC/ Devoteam,BMC/ Devoteam,BMC/ Devoteam,BMC/ Devoteam,,,,,,,,,,,,,,,,,"COBRA: 03.03 Customer Service Management
+L2: Resource Trouble Management Resource Activation & Configuration
+",,"31/07/2023: AML REFRESH - updated as per session input
+Identified in Solution Overview v25 (Baseline)",,7/31/2023
+Robiga TAP IN,Bassett - Robiga Roaming TAP In,,AI-153,System that integrates to the DCH for TAP IN processing,Legacy (Retained),C,Yes,,"01.02 Billing Calculation
+01.04 Convergent Charging","01.02 Billing Calculation
+01.04 Convergent Charging",IBM ADM,Bassett,Bassett,Bassett,,,IT OPs,patrick.fogarty@vodafone.com,No,No,Yes,Yes,No,No,Yes,Yes,Yes,No,Yes,,"L2: Bill Calculation
+COBRA: 01.04 Convergent Charging",,31/07/2023: AML REFRESH - updated as per session input,,7/31/2023
+Robiga TAP OUT,Bassett - Robiga - Roaming TAP OUT,,AI-154,System that integrates to the DCH for TAP OUT processing,Legacy (Retained),BA,Yes,,01.02 Billing Calculation,,IBM ADM,Bassett,Bassett,Bassett,,,IT Ops,patrick.fogarty@vodafone.com,No,No,Yes,Yes,No,No,Yes,Yes,Yes,No,Yes,,L2: Bill Calculation,,"31/07/2023: AML REFRESH - updated as per session input
+Identified in Solution Overview v25 (Baseline)",,7/31/2023
+RPL,Amdocs Replenishment,CES,AI-155,"TOP UP and Balance Management System
+31/07/2023: AML REFRESH - Does not manage balances, this happens on CCS Surepay",New Amdocs BSS/OSS,A,Yes,PAYG,01.09 Voucher Management,,Amdocs Core,Amdocs Core Delivery,Amdocs Core,Amdocs Core Delivery,,,,,,,,Yes,,,Yes,No,Yes,No,Yes,,L2: Voucher Management,,"31/07/2023: AML REFRESH - updated as per session input
+04.04.2017 Sven, Lior: Added Phase",,7/23/2023
+RSA 2-FA,RSA 2-FA,RSA 2-FA,AI-449,This is the system for RSA. There is GUI on the server to allow configuration of the RSA tokens.,OSS Application,,Yes,,,,,,,,,,Cyber Security,gary.monks@vodafone.com,Yes,No,No,No,No,Yes,Yes,No,No,No,No,,,,"31/07/2023: AML REFRESH - Added as new app, as per session input",,7/31/2023
+SAAS,Software As A Service,,AI-156,Not a solution,Deleted,N/A,No,,,,N/A,Not Applicable,N/A,Not Applicable,,,,,,,,,,,,,,,,,,,Brendan: This does not look like an application to be,,
+SaF,Legacy Order Management System,,AI-254,"Legacy Order Management System
+31/07/2023: AML REFRESH - Due for Decommissioning after EQX",Legacy (Retired),D,No,,03.12 Customer Order Capture & Validation,,IBM ADM,IBM ADM,IBM ADM,IBM ADM,,,,,,,,,,,,,,,,,L2: Sales Basket,,"31/07/2023: AML REFRESH - updated as per session input
+Brendan 14/7: Legacy Order Fulfilment Application",,7/31/2023
+SAL,SMS Abstraction Layer,,AI-157,System for handling inbound SMS - it analyses the content and invokes appropriate APIs in other systems (e.g. Top Up). Ruse of legacy GISMSH ,Deleted,BA,No,,03.01 Customer Contact Management,,IBM ADM,IBM ADM,IBM ADM,IBM ADM,,,,,,,,,,,,,,,,,L1: Party,,"14.02.2017 Brendan: The concept of SAL did exist in 2015 but not as a legacy retired application – rather it was an aspiration application that was to be created by IBM ADM to service Equinox integration for SMS handling and dual run etc. Because it was marked as an IBM ADM application, that might be why it got designated Legacy Retired. However, since 2015 we have changed suppliers to CelFocus for SMS handling for Equinox.
+31.08.2016 Sven: Changed to Legacy (Retired) application class as per vendor replacement decision from IBM to CF
+Identified in Solution Overview v25 (Baseline)",,2/14/2017
+SAP Business1,SAP Business2,,AG-158,Bill Formatting for legacy enterprise ECS & CWW customers,Deleted,D,No,Enterprise,"01.01 Bill Formatting
+01.02 Billing Calculation","01.01 Bill Formatting
+01.02 Billing Calculation",SAP,SAP,SAP,SAP,,,,,,,,,,,,,,,,,"L2: Bill Formatting and Distribution
+L2: Bill Calculation",,"31/07/2023: AML REFRESH - flagged as Deleted, as per session input
+Identified in Solution Overview v25 (Baseline)",,7/31/2023
+SAP EVO,Evolution VF,Evolution VF,AG-031,Centralised SAP system deployed Group-wide for ERM & financial shared services,Legacy (Retained),BI,Yes,,"01.03 Payments & Collections
+10.03 Financial Management","01.03 Payments & Collections
+10.03 Financial Management",Vodafone Global - SAP/EVO,Vodafone Global - SAP/EVO,SAP,SAP,,,,,Yes,Yes,No,No,No,No,Yes,No,No,No,No,EVO (SAP),"L2: Payment Management
+COBRA: 10.03 Financial Management",,"01/08/2023: AML REFRESH - renamed as ""SAP EVO"" as per session input
+Identified in Solution Overview v25 (Baseline)",,8/1/2023
+Scrutinizer,Scrutinizer,Scrutinizer,AI-450,Hosted on VCI Managed Hardware,OSS Application,,Yes,,,,,,,,,,BSO,david.byrne2@vodafone.com,No,No,No,No,Yes,No,Yes,No,No,No,No,,,,"31/07/2023: AML REFRESH - Added as new app, as per session input",,7/31/2023
+SDP,Service Delivery Platform,,AI-231,Network application used to create advanced services,Deleted,E,No,,12.02 Resource Order Management,,Ericsson,Ericsson,Ericsson,Ericsson,,,,,,,,,,,,,,,,,L2: Resource Lifecycle Management,,"12/09/2023: AML REFRESH - flagged as ""Deleted"", as per session input",,9/12/2023
+Secure Net,Secure Net Converged Care Tool,Secure Net Converged Care Tool,AI-442,Group Hosted - integrates into OSB and Infoblox via VF proxy servers,,,Yes,,,,,,,,,,,"Jenny Power, Basma El-Sayed MousaIE,Ahmed Mohamed FayedIE,Mohamed Abdo",,,,,,,,No,No,No,No,,,,"28/07/2023: AML REFRESH - Added as new application, as per session input",,7/28/2023
+Secureserve,Secureserve - DataSAN,Data Sanitisation Application,AI-089,Application used to anonymise data before sending to an external partner and de-anonymising any responses that are received.,Deleted,BI,No,,77.01 Legal Data Retention,,BAE Systems,BAE Systems Applied Intelligence,BAE Systems,BAE Systems Applied Intelligence,,,,,,,,,,,,,,,,,COBRA: 77.01 Legal Data Retention,,"12/09/2023: AML REFRESH - flagged as ""Deleted"", as per session input",,9/12/2023
+Security,Security,,AI-160,Not a system,Deleted,N/A,No,,,,Vodafone,WARD,WARD,WARD,,,,,,,,,,,,,,,,,,,,,
+Security ?,Security ?,,AI-161,Covered by CIAM,Deleted,N/A,No,,,,Oracle IDM,Oracle IDM,Oracle IDM,Oracle IDM,,,,,,,,,,,,,,,,,,,,,
+SEPA HUB,Single Euro Payment Area HUB,,AG-162,Group level application providing SEPA compliant services for handling direct debit requests and responses,VF GROUP Application,BI,Yes,,"01.03 Payments & Collections
+10.06 Payment Gateways","01.03 Payments & Collections
+10.06 Payment Gateways",Vodafone Global - SEPA,Vodafone Global - SEPA,Vodafone Global - SEPA,Vodafone Global - SEPA,,,,,,,,,,,,,,,,,"L2: Payment Management
+COBRA: 10.06 Payment Gateways",,12/09/2023: AML REFRESH - updated as per session input,,9/12/2023
+Service Navigator ,Service Navigator ,,AG-048,"OSS-centric customer portal supporting managed IP VPN and similar products.
+31/07/2023: AML REFRESH UPDATE - In-flight project to move this to AWS",Legacy (Retained),BI,Yes,Enterprise,05.11 Online Self Care,,Celfocus BSP,Celfocus BSP,Celfocus BSP,Celfocus BSP,,,,cormac.llewlyn@vodafone.com,No,No,No,Yes,Yes,No,Yes,No,No,No,No,"BOP, Back Office Portal, BSP",L2: Party Account & Information Management,,"31/07/2023: AML REFRESH - updated as per session input
+13.01.23 | Updated SI & AV from ""VF NL"" to Celfocus as per request from Declan McArdle
+??.??.?? | Enterprise",,7/31/2023
+Setanta,Setanta,,AI-321,,Deleted,D,No,,03.03 Customer Service Management,,TBD,To Be Defined,TBD,To Be Defined,,,,,,,,,,,,,,,,,COBRA: 03.03 Customer Service Management,,"12/09/2023: AML REFRESH - flagged as ""Deleted"", as per session input",,9/12/2023
+SGSN (Cisco),Serving GPRS Support Node (Cisco),SGSN (Cisco),AI-049,"This is a main component of the GPRS network, which handles all packet switched data within the network, e.g. the mobility management and authentication of the users. The SGSN (Cisco) performs the same functions as the MSC for voice traffic.",Network Application,E,No,,12.02 Resource Order Management,,Vodafone Networks,Vodafone Networks,Cisco,Cisco,,,Data Core Support,kevin.dowling@vodafone.com,Yes,No,Yes,Yes,No,No,Yes,No,No,No,Yes,,L2: Resource Lifecycle Management,,"29/09/2023: AML REFRESH - Updated name to ""SGSN (Cisco)"" and changed SI to ""Cisco"" as per input from JohnP/Volkan",,9/29/2023
+SGSN (Nokia),Serving GPRS Support Node (Nokia),SGSN (Nokia),AI-455,"This is a main component of the GPRS network, which handles all packet switched data within the network, e.g. the mobility management and authentication of the users. The SGSN (Nokia) performs the same functions as the MSC for voice traffic.",Network Application,E,No,,12.02 Resource Order Management,,Vodafone Networks,Vodafone Networks,Nokia,Nokia,,,Data Core Support,kevin.dowling@vodafone.com,Yes,No,Yes,Yes,No,No,Yes,No,No,No,Yes,,L2: Resource Lifecycle Management,,29/09/2023: AML REFRESH - Added as per input from John/Volkan,,9/29/2023
+Shared Services team,Shared Services team,,AI-296,Bank Rec team (india) reconciles bank files with GL payments,Legacy (Retained),C,Yes,,01.03 Payments & Collections,,Vodafone Global - SAP/EVO,Vodafone,Vodafone,Vodafone,,,,,,,,,,,,,,,,,L2: Payment Management,,,,
+Shop Scanner,Shop Scanner,,AI-232,Scanner used in the shop - will need to be integrated into the Unified Front end to upload signed contracts,New business systems,BI,Yes,,09.01 ePOS,,Ricoh,Ricoh,Ricoh,Ricoh,,,,,,,,,,,,No,No,No,No,,L2: Retail Financial Control,,31/07/2023: AML REFRESH - updated as per session input,,7/31/2023
+Sierra ,Sierra ,,AI-164,"Not known to Vodafone (Brendan, Gareth)",Deleted,,No,,,,N/A,Not Applicable,N/A,Not Applicable,,,,,,,,,,,,,,,,,,,,,
+SIM Card Vendor,SIM Card Vendor,,AI-202,The SIM card manufacturer that wil create the SIM cards,Deleted,C,No,,,,Vodafone,Gemalto,Gemalto,Gemalto,,,,,,,,,,,,,,,,,,,Duplicate of Gemalto,,
+SIM Manufacturer,SIM Manufacturer,,AE-397,SIM Vendor,External,E,No,,03.06 Customer Resource Management,,Gemalto,Thales/Gemalto,Gemalto,Thales/Gemalto,,,,,,,,,,,,,,,,,COBRA: 03.06 Customer Resource Management,,"13/09/2023: AML REFRESH - Leave ""As-Is"" for the moment",,9/13/2023
+SIM Server,SIM Server,,AI-217,"31/07/2023: AML REFRESH - iSM (SIM SERVER Replacement)
+Application for ordering new SIM's",Legacy (Retained),BI,Yes,,03.06 Customer Resource Management,,Vodafone IT,Vodafone IT,Vodafone IT,Vodafone IT,,,IT Ops,joey.phelan@vodafone.com,No,No,No,Yes,No,No,Yes,No,No,No,No,,COBRA: 03.06 Customer Resource Management,,31/07/2023: AML REFRESH - updated as per session input,,7/31/2023
+SingleServe,SingleServe,,AI-166,"Legacy Billing (fixed)
+31/07/2023: AML REFRESH - Due for Deocommissioning",Legacy (Retired),D,No,,"01.01 Bill Formatting
+01.02 Billing Calculation","01.01 Bill Formatting
+01.02 Billing Calculation",Celfocus SingleServe,Celfocus SingleServe,Celfocus SingleServe,Celfocus SingleServe,,,,,,,,,,,,,,,,BZTK,"L2: Bill Formatting and Distribution
+L2: Bill Calculation",,"31/07/2023: AML REFRESH - updated as per session input
+27/06/2023: Added ""BZTK"" as alternate name for SingleServe
+Identified in Solution Overview v25 (Baseline)",,7/31/2023
+SIRO BSS,SIRO BSS,SIRO BSS,AI-443,,New business systems,,Yes,,,,,,,,,,SIRO,Rob Gleeson,Yes,No,No,No,No,No,Yes,No,No,No,No,,,,"28/07/2023: AML REFRESH - Added as new application, as per session input",,7/28/2023
+SIRO Gateway,SIRO (Formally JvCo),,AE-116,Fixed/IP Network Provider (originally called JvCo,Legacy (Retained),C,Yes,,03.13 Customer Order Fulfilment Coordination,,SIRO,SIRO,SIRO,SIRO,,,SIRO,robert.gleeson@vodafone.com,,,,,,,,No,No,No,No,SIRO PORT,L2: Party Order Orchestration,,31/07/2023: AML REFRESH - updated as per session input,,7/31/2023
+SIRO OSS,SIRO OSS,SIRO OSS,AI-444,,OSS Application,,Yes,,,,,,,,,,SIRO,Rob Gleeson,No,No,No,No,No,No,No,No,No,No,No,,,,"28/07/2023: AML REFRESH - Added as new application, as per session input",,7/28/2023
+SISADM,SISADM,,AI-318,fixed broadband provisioning,Deleted,C,No,,01.11 Offline Rating,,Intersys,Intersys,Intersys,Intersys,,,,,,,,,,,,,,,,,"L2: Service Guiding,Charging & Balance Management  ",,"28/07/2023: AML REFRESH - flagged as Deleted, as per session input (duplicate of ""Radius"" entry - no active SISADM interfaces)
+03.05.2018 Sven, Colin, Vivek: Cancelled as merged into Radius",,5/3/2018
+Smart Client,Smart Client,CES,AI-014,This is the client front end (GUI) for accessing the functionality of CES (CRM and Ordering etc) - used primarliy by call centre agents,Deleted,A,No,,"03.01 Customer Contact Management
+03.03 Customer Service Management
+03.11 Customer Profile Management
+03.12 Customer Order Capture & Validation
+03.19 Operational CRM","03.01 Customer Contact Management
+03.03 Customer Service Management
+03.11 Customer Profile Management
+03.12 Customer Order Capture & Validation
+03.19 Operational CRM",Amdocs Core,Amdocs Core Delivery,Amdocs Core,Amdocs Core Delivery,,,,,,,,,,,,,,,,,"L1: Party
+COBRA: 03.03 Customer Service Management
+L1: Party
+L2: Party Order Creation and Validation
+L2: Party Account & Information Management",,"31/07/2023: AML REFRESH - flagged as deleted; already covered by CRM entry (Smart Client added as an ""Alternate Name"")
+Identified in Solution Overview v25 (Baseline)",,7/31/2023
+SMSC,Short Message Service Centre,,AI-050,Network component to provide customers the ability to send an SMS,Network Application,BI,Yes,,12.02 Resource Order Management,,Vodafone Networks,Vodafone Networks,Vodafone Networks,Vodafone Networks,,,,,,,,,,,,,,,,,L2: Resource Lifecycle Management,,"12/09/2023: AML REFRESH - updated as per session input
+23.08.2016 Satish, Colin, Sven: Changed application categorization from C to BI
+Identified in Solution Overview v25 (Baseline)",,9/12/2023
+Soapbox,Legacy resource & inventory management system,,AI-257,Legacy resource & inventory management system,Deleted,D,No,,11.06 Resource Inventory,,IBM ADM,IBM ADM,IBM ADM,IBM ADM,,,,,,,,,,,,,,,,,L2: Resource Inventory & Pool Management,,"31/07/2023: AML REFRESH - Flagged as Deleted, as per session input
+Brendan 14/7: Legacy Resource Mgmt Application",,7/31/2023
+Soft Telecom,Soft Telecom,,AI-331,"This is part of the Enterprise billing solution - may need this in AML for Enterprise - documented in the Accenture MZ documents
+
+used for bill analytics for specific customers. (the list of customers is not ‘stable’ but is changing on weekly base)",Deleted,BA,No,Enterprise,01.02 Billing Calculation,,TBD,To Be Defined,TBD,To Be Defined,,,,,,,,,,,,,,,,,L2: Bill Calculation,,"31/07/2023: AML REFRESH - Flagged as Deleted as per session input; ECA now has ""Soft Telecom"" as an Alternate Name
+22/05/2016 Amnon: Added according to Tamir's Legacy list",,7/31/2023
+SOLR,SOLR,,AI-322,"Index engine, loads address files from WS providers to allow address lookup- Address Validation and Offers Catalogue
+Sub Application - Part of Amdocs BSS Core Stack
+
+",New business systems,A,Yes,,04.23 Address Validation,,Amdocs,Amdocs,Amdocs,Amdocs,,,,,,,,,,,,No,Yes,No,Yes,,L2: Party Account & Information Management,,31/07/2023: AML REFRESH - updated as per session input,,7/31/2023
+Solve Centurion ,Solve Centurion ,,AI-167,"Covered by PCI & PSP
+PCI and PSP (payment service provider)",Deleted,N/A,No,,01.03 Payments & Collections,,TLG,The Logic Group (TLG),TLG,The Logic Group (TLG),,,,,,,,,,,,,,,,,L2: Payment Management,,Identified in Solution Overview v25 (Baseline),,
+SOM,Service Order Manager,SOM,AI-168,Manage Service activation orchestration and service subscriber (USM),New Amdocs BSS/OSS,A,Yes,,03.13 Customer Order Fulfilment Coordination,,Amdocs Core,Amdocs Core Delivery,Amdocs Core,Amdocs Core Delivery,,,,,Yes,No,Yes,Yes,No,No,Yes,No,Yes,No,Yes,,L2: Party Order Orchestration,,13/09/2023: AML REFRESH - updated as per session input,,9/13/2023
+SON,Service Optimisation Node,SON,AI-375,Service optimisation in core network e.g. find overloaded network nodes based on consumption of raw CDRs.,Network Application,C,Yes,,02.02 Analytics,,Vodafone Networks,Vodafone Networks,Ericsson,Ericsson,,,EAS,eamonn.aspell@vodafone.com,No,No,Yes,No,No,No,Yes,No,No,No,No,,L1: Data Analytics & Machine Learning,,"31/07/2023: AML REFRESH - Updated as Network Application, as per session input
+15.10.2019 JD: Added as per TDA agreement to document existing interfaces with John P.",,7/31/2023
+Splunk (Group Instance),Splunk (Group Instance),,AI-170,IT Operations Security System used to analyse complex log files,VF GROUP Application,BI,Yes,,17.09 Systems and Information Integrity,,Integrity,Splunk,Splunk,Splunk,,,,,,,,,,,,,,,,,L2: Systems and Information Integrity,,"12/09/2023: AML REFRESH - updated as per session input - ""Local Instance is not up and running - ongoing Ongoing escalation to get back up and running - Dan Nutu workstream responsible - Local Instance to be added to the AML as new instance once back up and running""
+04.10.2016 Bredan: Update Application SI Vendor",,9/12/2023
+Stablenet,Stablenet,Stablenet,AI-448,31/07/2023: Added as per AML Refresh session input - Pending more details from FintanM,,,Yes,,,,,,,,,,,,,,,,,,,,,,,,,,"28/07/2023: AML REFRESH - Added as new application, as per session input",,7/28/2023
+Starhome,Starhome            ,,AG-171,Roaming Services application – send notifications to customers when roaming – like ‘welcome to the country – here are the roaming prices etc’. Prices are setup hardcoded  based on the base tariff.,VF GROUP Application,E,No,,03.11 Customer Profile Management,,Starhome,Starhome,Starhome,Starhome,,,,,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,,L2: Party Account & Information Management,,"31/07/2023: AML REFRESH - updated as per session input
+Brendan: Out of scope",,7/31/2023
+STB Self Care App,STB Self Care App,STB Self Care App,AE-414,"Application from WIT used to provide self-care services to VTV subscribers via the SetTopBox (upgrades, OTT access, offers, PPV events) ",External,A,No,,,,WIT,WIT,WIT,WIT,,,,,,,,,,,,,,,,,,,"12/09/2023: AML REFRESH - updated as per session input
+09.02.2022 - Ref: Gareth Gilhooly - Added as part of VTV program",,9/12/2023
+Success Factors,Success Factors,Success Factors,AI-445,Hosted in AWS,New business systems,,Yes,,,,,,,,,,,,,,,,,,,No,No,No,No,,,,"28/07/2023: AML REFRESH - Added as new application, as per session input",,7/28/2023
+Surepay (old),Surepay (old),,AI-054,Platform to handle prepaid services including  balance management,Deleted,N/A,No,,,,Alcatel Lucent,Alcatel/Lucent,Alcatel Lucent,Alcatel/Lucent,,,,,,,,,,,,,,,,,,,Identified in Solution Overview v25 (Baseline),,
+Switchers,Switchers,,AE-386,Price comparison site which collects leads,External,C,Yes,,16.01 Lead Management,,Switchers,Switchers,Switchers,Switchers,,,,,,,,,,,,,,,,,L2: Lead Management,,"12/09/2023: AML REFRESH - Leaving  ""As-Is"" for the moment
+19.03.2020 Added for ITR-2810",,9/12/2023
+Syniverse,Syniverse,,AI-233,Duplicate of DCH (Syniverse),Deleted,E,No,,,,TBD,To Be Defined,TBD,To Be Defined,,,,,,,,,,,,,,,,,,,,,
+Tangoe,Tangoe,,AE-388,To send Apple bill data to Apple Inc bill processor,External,C,No,,05.04 eBill Presentment & Analysis,,Apple,Apple,Tangoe,Apple,,,,,,,,,,,,No,No,No,No,,L2: Bill Format and Distribution,,31/07/2023: AML REFRESH - updated as per session input,,7/31/2023
+TC,Amdocs Turbo Charging,,AI-015,This is the a highly scalable real time convergant charging platform within the Billing applications - it can handle both online using diameter protocols and offline via traditional CDR/EDR feeds.,New Amdocs BSS/OSS,A,Yes,,"01.02 Billing Calculation
+18 Convergent Charging","01.02 Billing Calculation
+18 Convergent Charging",Amdocs Core,Amdocs Core Delivery,Amdocs Core,Amdocs Core Delivery,,,,,,,,Yes,,,Yes,Yes,Yes,No,Yes,,"L2: Bill Calculation
+COBRA: 01.04 Convergent Charging",,"31/07/2023: AML REFRESH - updated as per session input
+Identified in Solution Overview v25 (Baseline)",,7/31/2023
+Tealium,Tealium,,AI-350,"Real-time Customer Data Platform containing Qualtrics, SiteCatalyst, Adobe Target, SOASTA
+- AML REFRESH (PAULK): Dedicated instance for VF-IE; Hosted by Group",VF GROUP Application,BI,Yes,,05.23 Content Management,,Vodafone IT,Vodafone IT,Vodafone IT,Vodafone IT,,,,,,,,,,,,,,,,,L2: Content Management,,"29/09/2023: AML REFRESH - Updated as per PaulK input
+17.05.2017 Joana Cintra <joana.cintra@celfocus.com>; Fitzpatrick, Kyle, Vodafone Ireland <Kyle.Fitzpatrick@vodafone.com>; Fogarty, Leo, Vodafone Ireland <leo.fogarty@vodafone.com>, Vipul: Reverted back to insert Tealium JS into HTML as per VFIE decision.
+02.12.2016 Vipul, Fitzpatrick, Kyle, Vodafone Ireland: Changed from Tealium to DTM ",,9/29/2023
+Technotree,Technotree,,AI-212,Fixed Line Voicemail Platform,Network Application,BI,Yes,,12.02 Resource Order Management,,Vodafone Networks,Vodafone Networks,Vodafone Networks,Vodafone Networks,,,,,,,,,,,,,,,,,L2: Resource Lifecycle Management,,"12/09/2023: AML REFRESH - updated as per session input
+Brendan 14/7: IBM ADM were SI for legacy integration",,9/12/2023
+TeMip,TeMip,,AI-174,Alarming – Part of HP Openview is the application,Legacy (Retained),N/A,No,,14.02 IT Systems Management,,TeMip,TeMip,TeMip,TeMip,,,EAS,eamonn.aspell@vodafone.com,No,No,Yes,No,No,No,Yes,No,No,No,No,,COBRA: 14.02 IT Systems Management,,31/07/2023: AML REFRESH - updated as per session input,,7/31/2023
+Thales,Thales,,AE-104,Application used by the SIM Card Manufacturer - interchanges information to/from the SIM Server,Legacy (Retained),E,No,,03.06 Customer Resource Management,,Thales,Thales,Thales,Thales,,,,,,,,,,,,No,No,No,No,,COBRA: 03.06 Customer Resource Management,,"11/07/2023: AML REFRESH - Renamed from ""Gemalto"" to ""Thales""",,7/11/2023
+Tibco (old ESB),Tibco (old ESB),,AI-175,Middleware used in the legacy domain to integrate between applications,Legacy (Retained),BI,Yes,,07.01 EAI/ESB,,IBM ADM,IBM ADM,Tibco,Tibco,,,IT Ops,joey.phelan@vodafone.com,Yes,Yes,Yes,YEs,No,No,Yes,No,Yes,No,Yes,,"L2: 	ESB",,"31/07/2023: AML REFRESH - updated as per session input
+04.10.2016 Bredan: Update Application Vendor",,7/31/2023
+Tibco Reverse Proxy,Retained B2B gateway for legacy retained integration (eg MVNE),,AI-263,Retained B2B gateway for legacy retained integration (eg MVNE),Proxy Server,E,No,,07.10 Service Gateway,,IBM ADM,IBM ADM,Tibco,Tibco,,,,,,,,,,,,,,,,,L2: API Manager,,"12/09/2023: AML REFRESH - updated as per session input
+04.10.2016 Bredan: Update Application Vendor",,9/12/2023
+TIF Data Share,TIF Data Share - National interoperator Credit store (Credit Bureau),,AE-306,"Used for Credit vetting. Inter-operator store. TIF stands for “Telecommunications and Internet Federation”, a working group of IBEC, which is the “Irish Business and Employers Confederation”.)",Deleted,BI,No,,03.11 Customer Profile Management,,Experian,Experian,Experian,Experian,,,,,,,,,,,,,,,,,L2: Party Account & Information Management,,"31/07/2023: AML REFRESH - updated as per session input - service no longer exists - provided by an external company; interfaces were built to/from it but stopped once 3/O2 merged
+24.02.2017 Shay, Satish, Sven: Changed classification from E to BI",,7/31/2023
+TOBi,TOBi,TOBi,AE-406,TOBi provides an automated chatbot capability for our chat channel,New business systems,A,Yes,,03.01 Customer Contact Management,,Vodafone IT,Vodafone Digital and IT ,Vodafone IT,Vodafone IT,,,IT Ops,joey.phelan@vodafone.com,No,No,No,Yes,No,No,Yes,No,Yes,No,Yes,,L1: Party,,"31/07/2023: AML REFRESH - updated as per session input
+24.08.2022: Updated from IBM to Vodafone IT as per guidence from Darragh Murray
+9.07.2021  Added as part of TOBi project",,7/31/2023
+Tom2,Tom2 (Technotree UI),,AI-319,Technotree UI formally known as Technomen,Network Application,C,Yes,,13.08 Service & Resource Diagnosis,,TBD,To Be Defined,TBD,To Be Defined,,,,,,,,,,,,,,,,,L2: Service Test & Problem Management (+),,12/09/2023: AML REFRESH - updated as per session input,,9/12/2023
+TPV,Third Party Verification,,AI-176,"Third Party Verification, legacy service for fixed contracts in the contact centre",Deleted,E,No,,,,N/A,Not Applicable,N/A,Not Applicable,,,,,,,,,,,,,,,,,,,"14.10.2016 Paul Mahon: We used to hand calls off to s 3rd Party for Verification of signing of contract however this is no longer rhe case as the contract verification is completed internally and the call is recorded using NIM. 
+Gareth: Third Party Verification, legacy service for fixed contracts in the contact centre – this is not require with Equinox and as such no interface",,10/14/2016
+TransUnion,TransUnion,TransUnion,AE-412,TransUnion interacts with customers browsing the VF IE portal and OMS to perform fraud checks for online sales orders,External,A,No,,04.14 Fraud Management,04.14 Fraud Management,TransUnion,TransUnion,TransUnion,TransUnion,,,,,,,,,,,,,,,,,L2: Fraud Management,,"12/09/2023: AML REFRESH - Leaving  ""As-Is"" for the moment
+09.02.2022 - Ref: Gareth Gilhooly",,9/12/2023
+TSP,TSP,,AI-102,"Mobile VPN, Enterprise Only",Deleted,C,No,Enterprise,12.02 Resource Order Management,,Ericsson,Ericsson,Ericsson,Ericsson,,,,,,,,,,,,,,,,,L2: Resource Lifecycle Management,,"12/09/2023: AML REFRESH - flagged as ""Deleted"", as per session input",,9/12/2023
+UCM ?,Universal Content Management,,AI-177,Legacy online content management system,Deleted,D,No,,05.23 Content Management,,N/A,Not Applicable,N/A,Not Applicable,,,,,,,,,,,,,,,,,L2: Content Management,,"01/08/2023: AML REFRESH - Flagged as Deleted, as per session input",,8/1/2023
+UFE,Unified Front End,,AI-192,Unified UI to be used in retail for both sale and care activities,New business systems,A,Yes,,09.11 Retail Store UFE,,Celfocus UFE,Celfocus UFE,Celfocus UFE,Celfocus UFE,,,IT Ops,joey.phelan@vodafone.com,Yes,Yes,No,Yes,No,No,Yes,No,Yes,No,Yes,"EQUINOX UFE, EQX UFE",COBRA: 09.11 Retail Store UFE,,31/07/2023: AML REFRESH - updated as per session input,,7/31/2023
+UK C20 CDR File Delivery,UK C20 CDR File Delivery,,AG-389,To receive daily CDRs from VF UK SIP C20 switches for distribution (via MZ) to Crystal billing and the DWH. This is specifically for one customer Apple Inc.,Deleted,C,Yes,,01.02 Billing Calculation,,Vodafone,Vodafone,Vodafone,Vodafone,,,,,,,,,,,,,,,,,L2: Bill Calculation,,"01/08/2023: AML REFRESH - Flagged as Deleted, as confirmed by Liam @ Crystal - ""We haven’t received anything from the UK C20 since migrating all to Emerald – Apple had already moved away at that stage.
+- I don’t believe there is any connectivity in place from the C20 to Emerald servers – nor is it needed at moment.""",,8/1/2023
+Unica,Unica,,AI-178,"Legacy campaign management system
+UPDATE AML REFRESH 08/07: Dure for Decommissioning",Legacy (Retired),D,No,,02.10 Multi-Channel Campaign Management,,IBM MCCM,IBM MCCM,IBM MCCM,IBM MCCM,,,CVM,Karl.Cruise@vodafone.com,Yes,,,,,,Yes,No,No,No,No,Marketing WIKI,L2: Always on Marketing,,01/08/2023: AML REFRESH - updated as per session input,,8/1/2023
+Urban Airship,Urban Airship,,AI-394,Real time push events,New business systems,A,Yes,,02.10 Multi-Channel Campaign Management,,Accenture PEGA,Accenture PEGA,Airship,Airship,,,,,,,,,,,,No,No,No,No,,L2: Always on Marketing,,01/08/2023: AML REFRESH - updated as per session input,,8/1/2023
+Usage Monitor,Usage Monitor (Revenue Ass.),,AI-179,A revenue assurance application used to compare usage flowing through different system to detect potential lost revenue,Deleted,BI,No,,01.12 Revenue Assurance,,Cartesian,Cartesian,Cartesian,Cartesian,,,,,,,,,,,,,,,,,L2: Payment Management,,"27/06/2023: AML REFRESH - flagged as Deleted as per JohnP input - replaced by RAID8
+Identified in Solution Overview v25 (Baseline)",,6/27/2023
+USM,Unified Service Manangemt ,Service Inventory,AI-208,Amdocs servcie inventory store fixed line Customer Facing Services and logical resources,New Amdocs BSS/OSS,A,Yes,,03.06 Customer Resource Management,,Amdocs Core,Amdocs Core Delivery,Amdocs Core,Amdocs Core Delivery,,,,,,,,,,,,No,Yes,No,Yes,,COBRA: 03.06 Customer Resource Management,,01/08/2023: AML REFRESH - updated as per session input,,8/1/2023
+USSD,USSD,,AI-276,Get prepaid balance by typing code on handset,Deleted,BI,No,,03.03 Customer Service Management,,Ericsson,Ericsson,Ericsson,Ericsson,,,,,,,,,,,,,,,,,COBRA: 03.03 Customer Service Management,,"01/08/2023: AML REFRESH - Flagged as Deleted, as per session input",,8/1/2023
+VBOL,Vodafone Business Online,VBOL,AE-422,"VBOL is a digital front-end platform to enable VBU customers  with self-serve abilities or VF agents to create, view and manage orders & in-life requests (service requests) themselves for Mobile as well as Fixed products.",External,E,No,Enterprise,"05.03 eSales
+05.04 eBill Presentment & Analysis
+05.10 Portal Framework / WEM (Web Experience Management)
+05.11 Online Self Care
+05.12 Online Targeting","05.03 eSales
+05.04 eBill Presentment & Analysis
+05.10 Portal Framework / WEM (Web Experience Management)
+05.11 Online Self Care
+05.12 Online Targeting",_VOIS,_VOIS,_VOIS,_VOIS,,,,zubair.liaqat@vodafone.com,,,,,,,,No,No,No,No,,"L2: Front-ends (UIs)
+L2: Bill Format and Distribution
+L2: Personalization of content
+L2: Party Account & Information Management",,"01/08/2023: AML REFRESH - updated as per session input
+27.06.2023: Updated VBOL 'Application ID' from AE-399 to AE-422 | #399 already in use for NGIN V2 as AI-399
+13.04.2021 Added as part of VBU VBOL project",,8/1/2023
+VCAF?,VCAF?,,AI-180,Vodafone to provide description and confirmation regarding EQX scope,Deleted,E,No,,,,VCAF,VCAF,VCAF,VCAF,,,,,,,,,,,,,,,,,,,"01.11.2016 Colin, Sven: Removed as not confirmed as part of EQX architecture",,11/1/2016
+VCDS,Legacy identity management system (mobile) for non VF employees/ contractors,,AI-314,,Deleted,,No,,"04.12 Identity & Access Management
+17.05 Identification and Authentication","04.12 Identity & Access Management
+17.05 Identification and Authentication",TBD,To Be Defined,TBD,To Be Defined,,,,,,,,,,,,,,,,,"L2: Identity & Access Management
+L2: Identification and Authentication",,"01.11.2016 Colin, Sven: Removed as not confirmed as part of EQX architecture",,11/1/2016
+VConnect,Legacy Retail Front End,,AI-250,Legacy Retail Front End,Deleted,D,No,,03.03 Customer Service Management,,IBM ADM,IBM ADM,IBM ADM,IBM ADM,,,,,,,,,,,,,,,,,COBRA: 03.03 Customer Service Management,,"12/09/2023: AML REFRESH - flagged as ""Deleted"", as per session input",,9/12/2023
+VDMS/ Skywalker,VDMS/ Skywalker,,AI-289," Holds configuration settings for every handset, so these settings can be pushed down to a customer based on their handset/IMEI. Used for Over the Air (OTA) device configuration",VF GROUP Application,C,Yes,,03.09 Product Information Management,,Vodafone Global,Vodafone Global,Vodafone Global,Vodafone Global,,,,,,,,,,,,,,,,,L2: Resource Configuration,,12/09/2023: AML REFRESH - updated as per session input,,9/12/2023
+vEIR,vEIR,vEIR,AI-452,New virtualized EIR cloud Platform for maintain a blacklist for lost and stolen devices,Network Application,A,Yes,CSDB upgrade,"04.12 Identity & Access Management
+17.05 Identification and Authentication","04.12 Identity & Access Management
+17.05 Identification and Authentication",Vodafone Global,Vodafone Global,Vodafone Global,Vodafone Global,,,,,,,,,,,,,,,,EIR,"L2: Identity & Access Management
+L2: Identification and Authentication",,"13/09/2023: AML REFRESH - Changed ""Application ID"" from ""AI-398"" to ""AI-452"" due to duplication of number in ""AE-398"", which already is in use and has interfaces defined
+12/09/2023: AML REFRESH - updated as per session input
+23.07.2021 Added as part of CSDB upgrade project ",,9/13/2023
+Verifone,Verifone ,,AE-357,Payment application used by in shop POS systems for card present transactions,New business systems,A,Yes,,01.03 Payments & Collections,,Vesta,VESTA,Vesta,VESTA,,,,,,,,,,,,No,No,No,No,RETAIL PED,L2: Payment Management,,"01/08/2023: AML REFRESH - Updated as per session input
+23.08.2016 Satish, Colin, Sven: Added application category",,8/1/2023
+Vesta,Vesta,,AE-234,"PCI Compliant Payment service platform used for all credit and debit card transactions
+Payment service used by IVR for top-ups via EPRS including recurring scheduled top ups",External,C,Yes,PAYG,01.03 Payments & Collections,,Vesta,VESTA,Vesta,VESTA,,,,,,,,,,,,,,,,,L2: Payment Management,,"12/09/2023: AML REFRESH - updated as per session input
+04.04.2017 Lior, Sven: Added phase",,9/12/2023
+VF Protect,VF Protect,,AG-309,"Protect is a Group security app. There's an online self care 
+portal hosted by group and also a customer care portal. As these are Group hosted there's no impact on Equinox.
+",Deleted,E,No,,17.06 Media Protection,,Vodafone Global,Vodafone Global,Vodafone Global,Vodafone Global,,,,,,,,,,,,,,,,,L2: Media Protection,,"12/09/2023: AML REFRESH - flagged as ""Deleted"", as per session input",,9/12/2023
+VF1,VF1,,AI-235,"General purpose database used to hold bad debt history, NAC codes etc.",Legacy (Retained),BI,Yes,,01.03 Payments & Collections,,IBM ADM,Oracle,Oracle,Oracle,,,IT Ops,joey.phelan@vodafone.com,Yes,Yes,Yes,No,No,No,Yes,No,No,No,No,,L2: Payment Management,,01/08/2023: AML REFRESH - updated as per session input,,8/1/2023
+VGE,Vodafone Group Enterprise,,AG-022,Vodafone Group Enterprise Billing and Invoicing System,VF GROUP Application,BA,Yes,Enterprise,N/A,,Vodafone Global,Vodafone Global,Vodafone Global,Vodafone Global,,,,,,,,,,,,,,,,,,,"12/09/2023: AML REFRESH - updated as per session input
+Identified in Solution Overview v25 (Baseline)",,9/12/2023
+VIPOC,VIPOC,VIPOC,AG-415,"VIPOC is a Group (TED) application that provides operational insights and interactive features to VTV technical support teams; part of the VIP suite (comprising Cloudera, Kafka, Cibana and Hermes)",VF GROUP Application,A,No,,"01.01 Bill Formatting
+03.18 Customer Document Management","03.03 Customer Service Management
+05.21 Service Assurance",TED,VF GROUP - TED,TED,VF GROUP - TED,,,,,,,,,,,,,,,,,"L2: Bill Formatting and Distribution
+L2: 2: Party Document Management",,"12/09/2023: AML REFRESH - updated as per session input
+09.02.2022 - Ref: Gareth Gilhooly - Added as part of VTV program",,9/12/2023
+Virtual Hold,‘Virtual Hold’ ,,AI-061,Hosted contact centre application for managing inbound call waiting times – There is no interface to it as this is contact centre integration only,Legacy (Retained),E,No,,06.13 Outbound Voice Management,,Eloyalty,Eloyalty,Genesys,Genesys,,,,,,,,,,,,No,No,No,No,,L2: Outbound voice management,,"01/08/2023: AML REFRESH - updated as per session input
+04.10.2016 Bredan: Update Application Vendor
+Gareth: Hosted contact centre application for managing inbound call waiting times – There is no interface to it as this is contact centre integration only",,8/1/2023
+VisiMetrix,VisiMetrix,VisiMetrix,AI-446,"VisiMetrix is a tool hosted on VF PCS (Public Cloud Services ) on GCP (Google Cloud Platform). 
+It monitors Fixed traffic via WeatherMaps and provides alerts on changes in traffic levels",OSS Application,,Yes,,,,,,,,,,Service Assurance,Rob Gleeson,No,No,No,No,No,No,No,No,No,No,No,,,,"28/07/2023: AML REFRESH - Added as new application, as per session input",,7/28/2023
+VM,Amdocs Voucher Manager,CES,AI-181,Voucher Management application,New Amdocs BSS/OSS,A,Yes,,01.09 Voucher Management,,Amdocs Core,Amdocs Core Delivery,Amdocs Core,Amdocs Core Delivery,,,,,No,Yes,Yes,No,No,No,Yes,No,Yes,No,Yes,,L2: Voucher Management,,13/09/2023: AML REFRESH - updated as per session input,,9/13/2023
+Vodafone Backoffice Vouchers,Vodafone Backoffice Vouchers,,AI-317,,Deleted,BI,Yes,PAYG,01.09 Voucher Management,,Vodafone,Vodafone,Vodafone,Vodafone,,,,,,,,,,,,,,,,,L2: Voucher Management,,"12/09/2023: AML REFRESH - flagged as ""Deleted"", as per session input
+04.04.2017 Sven, Lior: Added Phase
+23.08.2016 Satish, Colin, Sven: Added application category",,9/12/2023
+Voice Engineer Ireland ,Voice Engineer Ireland ,,AI-182,Vodafone to provide description and confirmation regarding EQX scope,Deleted,N/A,No,,,,N/A,Not Applicable,N/A,Not Applicable,,,,,,,,,,,,,,,,,,,Brendan 14/7: I think we can delete this. This is the name of a project within VF ODP.,,
+VOLT,programme in Vodafone ireland to introduce 3TM in VF-IE. ,,AI-147,Vodafone to provide description and confirmation regarding EQX scope,Deleted,N/A,No,,,,TBD,TBD,TBD,To Be Defined,,,,,,,,,,,,,,,,,,,,,
+VRS,Hard Steering,,AG-304,Logon in roaming country will force customer to specific partner network. Customer can change the default for a charge,VF GROUP Application,C,No,,12.02 Resource Order Management,,Vodafone Global,Vodafone Global,Vodafone Global,Vodafone Global,,,,,,,,,,,,,,,,,L2: Resource Lifecycle Management,,12/09/2023: AML REFRESH - updated as per session input,,9/12/2023
+VS,VS,Charging System 3,AI-183,"Part of CS3/ASCS/VS/AIR (Ericsson) Current realtime prepay voucher server, refill, rating & charging platform.",Deleted,D,Yes,,01.04 Convergent Charging,,Ericsson,Ericsson,Ericsson,Ericsson,,,,,,,,,,,,,,,,,COBRA: 01.04 Convergent Charging,,"12/09/2023: AML REFRESH - updated as per session input
+11.10.2017 Sven: Modified EQX scope indicator to Yes bases on IEEQXCR-35
+Identified in Solution Overview v25 (Baseline)",,9/12/2023
+VTV,Kaltrua (VTV),Kaltrua (VTV),AG-413,"New IPTV hosting platform from Group, Kaltura is the product/vendor, VTV is the colloquial name. Will ultimately replace Media Room (AI-211)",Network Application,A,No,,12.02 Resource Order Management,,TED,VF GROUP - TED,TED,VF GROUP - TED,,,,,,,,,,,,,,,,,L2: Resource Lifecycle Management,,"12/09/2023: AML REFRESH - updated as per session input
+09.02.2022 - Ref: Gareth Gilhooly - Added as part of VTV program",,9/12/2023
+WAP GW,WAP GW,,AI-332,Legacy internet access for older mobile phones,Deleted,E,No,,12.01 Service Order Management,,Vodafone IT,Vodafone IT,Vodafone IT,Vodafone IT,,,,,,,,,,,,,,,,,L2: Service Lifecycle Management,,"12/09/2023: AML REFRESH - flagged as ""Deleted"", as per session input
+22/05/2016 Amnon: Added according to Tamir's Legacy list",,9/12/2023
+WCS,Web Content Server,,AI-241,Content platform for the online platform - No longer relevant as Celfocus is no longer the online provider,Deleted,N/A,No,,05.23 Content Management,,Celfocus Portal,Celfocus Portal,Celfocus Portal,Celfocus Portal,,,,,,,,,,,,,,,,,L2: Content Management,,Identified in Solution Overview v25 (Baseline),,
+Web Analytics,Web Analytics,,AI-184,"Appears as “Adobe SiteCatalys - Net Promoter Score (NPS)” in 4.2.Application Master List (5.14)
+Assumed as existing system  (legacy retained), need new integration into portal (accenture)
+Omniture Analytics is being considered for statistics collection according with Adobe SiteCatalyst Implementation playbook v1.9 for Vodafone. Vodafone must assure licenses and user accounts to support this feature",Legacy (Retained),BI,Yes,,05.05 Web Analytics,,Celfocus Portal,Celfocus Portal,Tealium,Tealium,,,,,,,,,,,,No,No,No,No,"wa.vodafone.ie, was.vodafone.ie",L2: Analytic Models,,01/08/2023: AML REFRESH - updated as per session input,,8/1/2023
+WebCC/PPS,Legacy Call Centre Care application,,AI-251,"Legacy Call Centre Care application
+01/08: AML REFRESH: TO Be Decomm'd post-EQX migration",Legacy (Retired),D,No,,03.03 Customer Service Management,,IBM ADM,IBM ADM,IBM ADM,IBM ADM,,,IT Ops,joey.phelan@vodafone.com,Yes,Yes,Yes,No,No,No,Yes,No,No,No,No,,COBRA: 03.03 Customer Service Management,,01/08/2023: AML REFRESH - updated as per session input,,8/1/2023
+Webgate,Webgate,,AI-338,This is a web proxy server that provides the user session management for the Equinox portal - it is part of the same suite of applications as CIAM.,New business systems,A,Yes,,05.10 Portal Framework / WEM (Web Experience Management),,Amdocs,Amdocs,Amdocs,Amdocs,,,,,,,,,,,,No,No,No,No,,"L2: Personalization of content
+L2: User Interface Orchestration",,01/08/2023: AML REFRESH - updated as per session input,,8/1/2023
+WFM,Workforce Management,,AI-185,Not applicable - It has been confirmed there is no workforce management in scope,Deleted,N/A,No,,,,Nice,Nice,,,,,,,,,,,,,,,,,,,,,04.10.2016 Bredan: Update Application SI Vendor,,10/4/2016
+WIAM,Workforce Identity & Access Management ,,AI-186,Group level application used to manage access to the Vodafone systems by employees and partners - it provides both authentication and authorisation control,Legacy (Retained),C,Yes,,"04.12 Identity & Access Management
+17.05 Identification and Authentication","04.12 Identity & Access Management
+17.05 Identification and Authentication",Vodafone Global - WIAM,Vodafone Global - WIAM,Vodafone Global - WIAM,Vodafone Global - WIAM,,,,,,,,,,,,No,No,No,No,,"L2: Identity & Access Management
+L2: Identification and Authentication",,01/08/2023: AML REFRESH - updated as per session input,,8/1/2023
+Workforce SSO,Workforce Single Sign On,,AI-051,Manages seamless login to the internal applications using WIAM services,Deleted,A,No,,"04.12 Identity & Access Management
+17.05 Identification and Authentication","04.12 Identity & Access Management
+17.05 Identification and Authentication",Vodafone Global,Vodafone Global,Vodafone Global,Vodafone Global,,,,,,,,,,,,,,,,,"L2: Identity & Access Management
+L2: Identification and Authentication",,"12/09/2023: AML REFRESH - flagged as ""Deleted"", as per session input
+Identified in Solution Overview v25 (Baseline)",,9/12/2023
+X360,X360,X360,AI-438,Wholesale Billing Solution for billing of MVNOs,New business systems,A,Yes,,,,Xpert360,Xpert360,Xpert360,Xpert360,,,,karim.kajani@vodafone.com,Yes,No,Yes,No,No,No,Yes,No,No,No,No,"X360, Xpert360","L2: Interconnect, Partner Billing and Settlement Management",,"13/09/2023: AML REFRESH - updated as per session input
+13.07.2023: Added as new Application - Ref: John.Prudhoe@vodafone.com | ITR-6609",,9/13/2023
+ZenPM,ZenPM,,AI-365,Performance and service management tool used to provide real-time analytics on the mobile and fixed networks,Legacy (Retained),BI,Yes,,13.10 Performance Management,,Sysmech,Systems Mechanics ,Sysmech,Systems Mechanics ,,,EAS,eamonn.aspell@vodafone.com,Yes,No,Yes,No,No,No,Yes,No,No,No,No,,"L2: Resource Trouble Management Resource Configuration (+)
+L2: Service Lifecycle Management",,"01/08/2023: AML REFRESH - updated as per session input
+23.05.2017 Dadi, Brendan, michael.renwick@sysmech.co.uk: Added for CR189",,8/1/2023

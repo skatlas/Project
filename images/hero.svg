@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360" role="img" aria-label="Abstract gradient banner">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e3a8a"/>
+      <stop offset="50%" style="stop-color:#5b21b6"/>
+      <stop offset="100%" style="stop-color:#be185d"/>
+    </linearGradient>
+    <linearGradient id="orb" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#fde68a"/>
+      <stop offset="100%" style="stop-color:#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="360" fill="url(#sky)"/>
+  <circle cx="620" cy="100" r="48" fill="url(#orb)" opacity="0.95"/>
+  <ellipse cx="200" cy="320" rx="280" ry="120" fill="#0f172a" opacity="0.35"/>
+  <path d="M0 240 Q200 180 400 220 T800 200 L800 360 L0 360 Z" fill="#0f172a" opacity="0.5"/>
+  <circle cx="120" cy="80" r="6" fill="#fff" opacity="0.6"/>
+  <circle cx="160" cy="60" r="4" fill="#fff" opacity="0.5"/>
+  <circle cx="200" cy="95" r="3" fill="#fff" opacity="0.45"/>
+</svg>

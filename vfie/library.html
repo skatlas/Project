@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VFIE architecture — document library</title>
+  <link rel="stylesheet" href="../css/site.css">
+</head>
+<body class="wiki-body">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="site-wrap wiki-site-wrap">
+    <header class="site-header wiki-site-header">
+      <div class="brand wiki-brand">
+        <a class="brand-link" href="../NewProject.html">
+          <span class="wiki-brand-title">Architecture Wiki</span>
+          <span class="wiki-brand-sub">Vodafone Ireland</span>
+        </a>
+      </div>
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="../NewProject.html">Overview article</a></li>
+          <li><a href="map.html">Repository map</a></li>
+          <li><a href="library.html" aria-current="page">Document library</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main" class="site-main wiki-main vfie-lib-main">
+      <h1 class="wiki-title" style="border: none; margin-bottom: 0.5rem">Document library</h1>
+      <p class="wiki-subtitle" style="margin-bottom: 1rem">
+        Search every file under the EQX Design folder. <strong>Open</strong> uses a local <code>file://</code> link (works when this page is opened from disk in Chromium-based browsers; if links are blocked, open files from Explorer).
+      </p>
+
+      <p id="lib-status" class="vfie-lib-status" role="status"></p>
+
+      <div class="vfie-lib-toolbar">
+        <label class="vfie-lib-search-label">
+          <span>Search path or filename</span>
+          <input type="search" id="lib-search" class="vfie-lib-search" placeholder="e.g. HLDs, HLIA, .vsd, ITR" autocomplete="off" spellcheck="false">
+        </label>
+        <label class="vfie-lib-check">
+          <input type="checkbox" id="lib-hide-archive" checked>
+          Hide <code>_ARCHIVE</code>
+        </label>
+        <p class="vfie-lib-meta">
+          Showing <strong id="lib-count">0</strong> matches of <strong id="lib-total">0</strong> indexed files.
+        </p>
+      </div>
+
+      <div class="wiki-table-wrap vfie-lib-table-wrap">
+        <table class="wikitable vfie-lib-table">
+          <thead>
+            <tr>
+              <th scope="col">Relative path</th>
+              <th scope="col">Type</th>
+              <th scope="col">Open</th>
+            </tr>
+          </thead>
+          <tbody id="lib-tbody"></tbody>
+        </table>
+      </div>
+      <p class="vfie-lib-more-wrap">
+        <button type="button" id="lib-load-more" class="vfie-lib-load-more" hidden>Load more rows</button>
+      </p>
+
+      <p class="vfie-lib-footnote">
+        Regenerate the index after you add or rename documents:
+        <code class="wiki-path-block" style="display: inline; padding: 0.2rem 0.45rem">powershell -File scripts\Export-VfieCatalog.ps1</code>
+      </p>
+    </main>
+
+    <footer class="site-footer wiki-footer">
+      <p>VFIE EQX Design document index — internal use.</p>
+    </footer>
+  </div>
+
+  <script src="data/files-index.js"></script>
+  <script src="library.js"></script>
+</body>
+</html>

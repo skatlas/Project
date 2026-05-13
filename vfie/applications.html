@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VFIE — Applications (COBRA domains)</title>
+  <link rel="stylesheet" href="../css/site.css">
+  <style>
+    .app-page { font-family: system-ui, "Segoe UI", sans-serif; }
+    .app-lead { margin: 0 0 0.9rem; color: #54595d; max-width: 72rem; }
+    .app-toolbar { display: flex; flex-wrap: wrap; gap: 0.75rem 1rem; align-items: flex-end; margin: 0.75rem 0; padding: 0.75rem 1rem; background: #f8f9fa; border: 1px solid #c8ccd1; }
+    .app-toolbar label { display: flex; flex-direction: column; gap: 0.25rem; font-size: 0.8rem; font-weight: 600; }
+    .app-toolbar input[type="search"] { min-width: 18rem; padding: 0.45rem 0.55rem; font: inherit; border: 1px solid #a2a9b1; }
+    .app-toolbar .app-meta { margin: 0; font-size: 0.85rem; color: #54595d; }
+
+    .app-layout { display: grid; grid-template-columns: minmax(320px, 1fr) minmax(320px, 520px); gap: 1rem; align-items: start; }
+    @media (max-width: 1100px) { .app-layout { grid-template-columns: 1fr; } }
+
+    .app-domains { display: grid; gap: 0.9rem; }
+    .app-domain-card { background: #fff; border: 1px solid #94a3b8; border-radius: 10px; box-shadow: 0 1px 2px rgba(15, 23, 42, 0.06); }
+    .app-domain-head { padding: 0.65rem 0.85rem; border-bottom: 1px solid #e2e8f0; display: flex; justify-content: space-between; align-items: baseline; gap: 0.5rem; }
+    .app-domain-title { margin: 0; font-size: 0.95rem; font-weight: 800; color: #0f172a; }
+    .app-domain-count { font-size: 0.82rem; font-weight: 650; color: #475569; }
+    .app-domain-body { padding: 0.65rem 0.85rem; }
+    .app-pillgrid { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 0.45rem; }
+    .app-pillgrid li { margin: 0; padding: 0; }
+    .app-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.35rem 0.6rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 999px;
+      background: #f8fafc;
+      color: #0f172a;
+      font-size: 0.85rem;
+      text-decoration: none;
+      cursor: pointer;
+      user-select: none;
+    }
+    .app-pill:hover { background: #eef2ff; border-color: #a5b4fc; }
+    .app-pill[aria-current="true"] { background: #1d4ed8; border-color: #1d4ed8; color: #fff; }
+    .app-pill small { opacity: 0.78; font-weight: 650; }
+
+    .app-detail { position: sticky; top: 0.75rem; background: #fff; border: 1px solid #94a3b8; border-radius: 10px; box-shadow: 0 1px 2px rgba(15, 23, 42, 0.06); }
+    @media (max-width: 1100px) { .app-detail { position: relative; top: auto; } }
+    .app-detail-head { padding: 0.75rem 0.95rem; border-bottom: 1px solid #e2e8f0; }
+    .app-detail-kicker { margin: 0 0 0.15rem; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #64748b; }
+    .app-detail-title { margin: 0; font-size: 1.05rem; font-weight: 900; color: #0f172a; line-height: 1.25; }
+    .app-detail-sub { margin: 0.35rem 0 0; font-size: 0.88rem; color: #475569; }
+    .app-detail-body { padding: 0.75rem 0.95rem 0.95rem; }
+
+    .app-kv { width: 100%; border-collapse: collapse; font-size: 0.82rem; line-height: 1.5; }
+    .app-kv td { border: 1px solid #e2e8f0; padding: 0.4rem 0.55rem; vertical-align: top; }
+    .app-kv .k { width: 14rem; max-width: 44%; background: #f1f5f9; font-weight: 700; color: #334155; }
+    .app-kv .v { color: #0f172a; word-break: break-word; }
+    .app-kv .v.multiline { white-space: pre-wrap; }
+
+    .app-empty { padding: 0.75rem 0.95rem; color: #64748b; font-size: 0.9rem; }
+    .app-error { margin: 0.75rem 0; padding: 0.75rem 0.95rem; border: 1px solid #fecaca; background: #fef2f2; color: #b91c1c; }
+    .app-note { margin: 0.55rem 0 0; font-size: 0.8rem; color: #64748b; }
+  </style>
+</head>
+<body class="wiki-body app-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="site-wrap wiki-site-wrap">
+    <header class="site-header wiki-site-header">
+      <div class="brand wiki-brand">
+        <a class="brand-link" href="../NewProject.html">
+          <span class="wiki-brand-title">Architecture Wiki</span>
+          <span class="wiki-brand-sub">Vodafone Ireland</span>
+        </a>
+      </div>
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../NewProject.html">Overview</a></li>
+          <li><a href="map.html">Repository map</a></li>
+          <li><a href="library.html">Document library</a></li>
+          <li><a href="applications.html" aria-current="page">Applications</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main" class="site-main wiki-main">
+      <h1 class="wiki-title" style="border: none; margin-bottom: 0.35rem">Applications</h1>
+      <p class="app-lead">
+        Analysis of the <strong>Applications</strong> tab from <cite>AML_IML_SMC v68</cite>, grouped by <strong>COBRA domain</strong>.
+        Click an application to view a consistent template of all non-empty fields from the sheet.
+      </p>
+
+      <div id="app-data-error" class="app-error" style="display:none" role="alert"></div>
+
+      <div class="app-toolbar" role="region" aria-label="Applications filters">
+        <label>
+          Search applications
+          <input type="search" id="app-search" placeholder="App name, vendor, domain, keyword…" autocomplete="off" spellcheck="false">
+        </label>
+        <p class="app-meta" id="app-meta" role="status"></p>
+      </div>
+
+      <div class="app-layout">
+        <section class="app-domains" aria-label="Applications grouped by COBRA domain">
+          <div id="app-domains"></div>
+        </section>
+
+        <aside class="app-detail" aria-label="Selected application details">
+          <div class="app-detail-head">
+            <p class="app-detail-kicker">Selected application</p>
+            <h2 class="app-detail-title" id="app-detail-title">—</h2>
+            <p class="app-detail-sub" id="app-detail-sub">Click an application pill to view details.</p>
+          </div>
+          <div class="app-detail-body" id="app-detail-body">
+            <div class="app-empty">
+              No application selected.
+              <p class="app-note">
+                If this page is empty, run <code>scripts\Build-ApplicationsData.ps1</code> to generate <code>vfie/data/applications-data.js</code>, then refresh.
+              </p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="site-footer wiki-footer">
+      <p>Applications catalogue — internal.</p>
+    </footer>
+  </div>
+
+  <script>
+    window.__appOnScriptErr = function (which) {
+      var el = document.getElementById('app-data-error');
+      if (!el) return;
+      el.style.display = 'block';
+      el.textContent = 'Failed to load ' + which + '. Generate data with scripts\\Build-ApplicationsData.ps1 and refresh.';
+    };
+  </script>
+  <script src="data/applications-data.js" onerror="__appOnScriptErr('vfie/data/applications-data.js')"></script>
+  <script src="applications.js?v=1"></script>
+</body>
+</html>
+
